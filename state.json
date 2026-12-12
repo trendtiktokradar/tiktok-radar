@@ -1,0 +1,9576 @@
+{
+ "coins": {
+  "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh": {
+   "ca": "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh",
+   "first_seen": 1796997040193,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh",
+    "dexscreener": "https://dexscreener.com/solana/CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh",
+    "pumpfun": "https://pump.fun/coin/CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh"
+   },
+   "metrics": {
+    "mc": 60960.1,
+    "fdv": 60960.1,
+    "liq": null,
+    "price": 6.096e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 642.11
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 9914.0
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 41,
+    "sells_h24": 5
+   },
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "pair": "GkA4wefAcNoKhb5bqiaXkSASHW43Kt3XiQceCtDLhUZh",
+   "dex": "meteoradbc",
+   "curve_seen": 1796997040193,
+   "pair_ts": 1796984935000,
+   "created": 1796984935000,
+   "ath_seen": 60960.1,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797016738794,
+   "ath": 60960.1,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "GkA4wefAcNoKhb5bqiaXkSASHW43Kt3XiQceCtDLhUZh",
+     "c": 29949748,
+     "s": [
+      [
+       29950438,
+       642,
+       41,
+       5
+      ],
+      [
+       29950955,
+       642,
+       41,
+       5
+      ],
+      [
+       29951054,
+       642,
+       41,
+       5
+      ],
+      [
+       29951083,
+       642,
+       41,
+       5
+      ],
+      [
+       29951122,
+       642,
+       41,
+       5
+      ],
+      [
+       29951137,
+       642,
+       41,
+       5
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.031,
+    "vol": 711.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 9,
+    "traders": 36,
+    "buys": 57,
+    "sells": 9,
+    "top10": 41.3,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 1,
+    "bundle": 9.505,
+    "at": 1797068279136
+   },
+   "rf_since": 1796997040193,
+   "rf": [
+    "fake_chart"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF": {
+   "ca": "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF",
+   "first_seen": 1796997040193,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF",
+    "dexscreener": "https://dexscreener.com/solana/BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF",
+    "pumpfun": "https://pump.fun/coin/BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF"
+   },
+   "metrics": {
+    "mc": 0.03,
+    "fdv": 0.03,
+    "liq": null,
+    "price": 2.588e-11,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": null
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": null
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 1,
+    "sells_h24": 0
+   },
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "pair": "75KKJdV5dtHwavzssnz23EdaPR66XUHH2bytmGnNY1kk",
+   "dex": "meteoradbc",
+   "pair_ts": 1796984676000,
+   "created": 1796984676000,
+   "ath_seen": 71472.0,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "curve_seen": 1796997040193,
+   "ath": 71472.0,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": true,
+   "vw": {
+    "3": null,
+    "8": null
+   },
+   "jup": {
+    "fees": 0.0169,
+    "vol": 333677.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 17,
+    "traders": 1666,
+    "buys": 2735,
+    "sells": 1335,
+    "top10": 17.9,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 2,
+    "bundle": 0.099,
+    "at": 1797068279136
+   },
+   "rf_since": 1796997040193,
+   "rf": [
+    "wash",
+    "rug"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6": {
+   "ca": "8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6",
+   "first_seen": 1796997040193,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6",
+    "dexscreener": "https://dexscreener.com/solana/8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6",
+    "pumpfun": "https://pump.fun/coin/8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6"
+   },
+   "metrics": {
+    "mc": null,
+    "fdv": null,
+    "liq": null,
+    "price": null,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": null
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": null
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 0,
+    "sells_h24": 0
+   },
+   "name": "Tik Tok",
+   "symbol": "TIKTOK",
+   "pair": "53zzMsBy59uRTz4utmezrjoWGSgYrY4Hg4fLJXtVKdke",
+   "dex": "pumpfun",
+   "curve_seen": 1796997040193,
+   "pair_ts": 1796999581000,
+   "created": 1796999581000,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": null,
+   "ath_src": null,
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": true,
+   "vw": {
+    "3": null,
+    "8": null
+   },
+   "jup": {
+    "fees": null,
+    "vol": 0,
+    "mc": null,
+    "liq": null,
+    "holders": 1,
+    "traders": null,
+    "buys": null,
+    "sells": null,
+    "top10": null,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 25,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump": {
+   "ca": "7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump",
+   "first_seen": 1796997040193,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump",
+    "dexscreener": "https://dexscreener.com/solana/7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump",
+    "pumpfun": "https://pump.fun/coin/7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump"
+   },
+   "metrics": {
+    "mc": 910.34,
+    "fdv": 910.34,
+    "liq": null,
+    "price": 9.103e-07,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 445.42
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": -42.94
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 65,
+    "sells_h24": 47
+   },
+   "name": "TIKTOKLIVEFARMERS",
+   "symbol": "FARMERS",
+   "pair": "77wRtrjwweguFeCwgLXPWkcCv9tnXsk6oWxe9SMRDSVm",
+   "dex": "pumpfun",
+   "curve_seen": 1796997040193,
+   "pair_ts": 1796981980000,
+   "created": 1796981980000,
+   "ath_seen": 910.34,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 910.34,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "77wRtrjwweguFeCwgLXPWkcCv9tnXsk6oWxe9SMRDSVm",
+     "c": 29949699,
+     "s": [
+      [
+       29950438,
+       445,
+       65,
+       47
+      ],
+      [
+       29950955,
+       445,
+       65,
+       47
+      ],
+      [
+       29951054,
+       445,
+       65,
+       47
+      ],
+      [
+       29951083,
+       445,
+       65,
+       47
+      ],
+      [
+       29951122,
+       445,
+       65,
+       47
+      ],
+      [
+       29951137,
+       445,
+       65,
+       47
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0217,
+    "vol": 502.0,
+    "mc": 912.0,
+    "liq": 823.0,
+    "holders": 3,
+    "traders": 12,
+    "buys": 69,
+    "sells": 51,
+    "top10": 58.5,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 10,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL": {
+   "ca": "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL",
+    "dexscreener": "https://dexscreener.com/solana/4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL",
+    "pumpfun": "https://pump.fun/coin/4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL"
+   },
+   "metrics": {
+    "mc": 61958.16,
+    "fdv": 61958.16,
+    "liq": null,
+    "price": 6.195e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": 2.48,
+     "h24": 627.28
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": 0.91,
+     "h24": 10064.0
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 1,
+    "sells_h6": 1,
+    "buys_h24": 45,
+    "sells_h24": 5
+   },
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "pair": "7Zcctj8gNkW64PBDjQokFM5A4H5NwfwY42tYA2wadtUa",
+   "dex": "meteoradbc",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797038377000,
+   "created": 1797038377000,
+   "ath_seen": 61958.16,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 61958.16,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "7Zcctj8gNkW64PBDjQokFM5A4H5NwfwY42tYA2wadtUa",
+     "c": 29950639,
+     "s": [
+      [
+       29950438,
+       627,
+       45,
+       5
+      ],
+      [
+       29950955,
+       627,
+       45,
+       5
+      ],
+      [
+       29951054,
+       627,
+       45,
+       5
+      ],
+      [
+       29951083,
+       627,
+       45,
+       5
+      ],
+      [
+       29951122,
+       627,
+       45,
+       5
+      ],
+      [
+       29951137,
+       627,
+       45,
+       5
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0025,
+    "vol": 627.0,
+    "mc": 62030.0,
+    "liq": 629.0,
+    "holders": 172,
+    "traders": 26,
+    "buys": 46,
+    "sells": 5,
+    "top10": 11.9,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 1,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "fake_chart"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP": {
+   "ca": "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP",
+    "dexscreener": "https://dexscreener.com/solana/2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP",
+    "pumpfun": "https://pump.fun/coin/2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP"
+   },
+   "metrics": {
+    "mc": 90257.0,
+    "fdv": 90257.0,
+    "liq": 0.0,
+    "price": 9.025e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 305606.96
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 620.0
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 3197,
+    "sells_h24": 2027
+   },
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "pair": "8zPs9Y6ThmAtBTjdKGT9LTCGma9uFF5m2d78LZfHwhTy",
+   "dex": "pumpswap",
+   "pair_ts": 1797026118000,
+   "created": 1797026118000,
+   "ath_seen": 90257.0,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 90257.0,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "8zPs9Y6ThmAtBTjdKGT9LTCGma9uFF5m2d78LZfHwhTy",
+     "c": 29950435,
+     "s": [
+      [
+       29950438,
+       305607,
+       3197,
+       2027
+      ],
+      [
+       29950955,
+       305607,
+       3197,
+       2027
+      ],
+      [
+       29951054,
+       305607,
+       3197,
+       2027
+      ],
+      [
+       29951083,
+       305607,
+       3197,
+       2027
+      ],
+      [
+       29951122,
+       305607,
+       3197,
+       2027
+      ],
+      [
+       29951137,
+       305607,
+       3197,
+       2027
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0276,
+    "vol": 313877.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 11,
+    "traders": 1123,
+    "buys": 3434,
+    "sells": 2082,
+    "top10": 100,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 198,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "fake_chart",
+    "wash"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP": {
+   "ca": "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP",
+    "dexscreener": "https://dexscreener.com/solana/BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP",
+    "pumpfun": "https://pump.fun/coin/BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP"
+   },
+   "metrics": {
+    "mc": 21555.0,
+    "fdv": 21555.0,
+    "liq": 0.0,
+    "price": 2.155e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 17164.94
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 72.35
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 256,
+    "sells_h24": 120
+   },
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "pair": "vz8TReJJrCtJqKYmVsgBqboCg63jUhQYuBPdh85SgxM",
+   "dex": "pumpswap",
+   "pair_ts": 1797025148000,
+   "created": 1797025148000,
+   "ath_seen": 21555.0,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 21555.0,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "vz8TReJJrCtJqKYmVsgBqboCg63jUhQYuBPdh85SgxM",
+     "c": 29950419,
+     "s": [
+      [
+       29950438,
+       17165,
+       256,
+       120
+      ],
+      [
+       29950955,
+       17165,
+       256,
+       120
+      ],
+      [
+       29951054,
+       17165,
+       256,
+       120
+      ],
+      [
+       29951083,
+       17165,
+       256,
+       120
+      ],
+      [
+       29951122,
+       17165,
+       256,
+       120
+      ],
+      [
+       29951137,
+       17165,
+       256,
+       120
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.006,
+    "vol": 30848.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 10,
+    "traders": 219,
+    "buys": 466,
+    "sells": 213,
+    "top10": 100,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 198,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "fake_chart",
+    "wash"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U": {
+   "ca": "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U",
+    "dexscreener": "https://dexscreener.com/solana/3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U",
+    "pumpfun": "https://pump.fun/coin/3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U"
+   },
+   "metrics": {
+    "mc": 7401.0,
+    "fdv": 7401.0,
+    "liq": 0.0,
+    "price": 7.4e-06,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 137574.88
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": -40.2
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 2019,
+    "sells_h24": 931
+   },
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "pair": "J59mA7PJSu3FFoohzKrDgsrQwBrCZQmoE5aFPJVJ9hv5",
+   "dex": "pumpswap",
+   "pair_ts": 1797022318000,
+   "created": 1797022318000,
+   "ath_seen": 7401.0,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 7401.0,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "J59mA7PJSu3FFoohzKrDgsrQwBrCZQmoE5aFPJVJ9hv5",
+     "c": 29950371,
+     "s": [
+      [
+       29950438,
+       137575,
+       2019,
+       931
+      ],
+      [
+       29950955,
+       137575,
+       2019,
+       931
+      ],
+      [
+       29951054,
+       137575,
+       2019,
+       931
+      ],
+      [
+       29951083,
+       137575,
+       2019,
+       931
+      ],
+      [
+       29951122,
+       137575,
+       2019,
+       931
+      ],
+      [
+       29951137,
+       137575,
+       2019,
+       931
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0178,
+    "vol": 147641.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 12,
+    "traders": 1143,
+    "buys": 2080,
+    "sells": 989,
+    "top10": 100,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 200,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "wash"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC": {
+   "ca": "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC",
+    "dexscreener": "https://dexscreener.com/solana/9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC",
+    "pumpfun": "https://pump.fun/coin/9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC"
+   },
+   "metrics": {
+    "mc": 14564.0,
+    "fdv": 14564.0,
+    "liq": 0.0,
+    "price": 1.456e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 4967.12
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 16.12
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 52,
+    "sells_h24": 35
+   },
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "pair": "CXwC9XEgPssgRmfZnWq5K8wMn7aE37kpUryKbEzqjsy2",
+   "dex": "pumpswap",
+   "pair_ts": 1797025883000,
+   "created": 1797025883000,
+   "ath_seen": 14564.0,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 14564.0,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "CXwC9XEgPssgRmfZnWq5K8wMn7aE37kpUryKbEzqjsy2",
+     "c": 29950431,
+     "s": [
+      [
+       29950438,
+       4967,
+       52,
+       35
+      ],
+      [
+       29950955,
+       4967,
+       52,
+       35
+      ],
+      [
+       29951054,
+       4967,
+       52,
+       35
+      ],
+      [
+       29951083,
+       4967,
+       52,
+       35
+      ],
+      [
+       29951122,
+       4967,
+       52,
+       35
+      ],
+      [
+       29951137,
+       4967,
+       52,
+       35
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0007,
+    "vol": 4968.0,
+    "mc": null,
+    "liq": 0.0,
+    "holders": 11,
+    "traders": 52,
+    "buys": 52,
+    "sells": 35,
+    "top10": 100,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 192,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "fake_chart"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump": {
+   "ca": "Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump",
+    "dexscreener": "https://dexscreener.com/solana/Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump",
+    "pumpfun": "https://pump.fun/coin/Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump"
+   },
+   "metrics": {
+    "mc": 1595.06,
+    "fdv": 1595.06,
+    "liq": null,
+    "price": 1.595e-06,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 2261.86
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": -26.38
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 24,
+    "sells_h24": 26
+   },
+   "name": "TikTok Banners",
+   "symbol": "Banners",
+   "pair": "GKu3WzGs47b2E4CsrHWwNeY9AkbGeAexyYA7ekqhcPV",
+   "dex": "pumpfun",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797027062000,
+   "created": 1797027062000,
+   "ath_seen": 1595.06,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 1595.06,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "GKu3WzGs47b2E4CsrHWwNeY9AkbGeAexyYA7ekqhcPV",
+     "c": 29950451,
+     "s": [
+      [
+       29950438,
+       2262,
+       24,
+       26
+      ],
+      [
+       29950955,
+       2262,
+       24,
+       26
+      ],
+      [
+       29951054,
+       2262,
+       24,
+       26
+      ],
+      [
+       29951083,
+       2262,
+       24,
+       26
+      ],
+      [
+       29951122,
+       2262,
+       24,
+       26
+      ],
+      [
+       29951137,
+       2262,
+       24,
+       26
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.2354,
+    "vol": 2262.0,
+    "mc": 1754.0,
+    "liq": 1712.0,
+    "holders": 1,
+    "traders": 22,
+    "buys": 24,
+    "sells": 26,
+    "top10": 9.7,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 14,
+    "bundle": 24.762,
+    "at": 1797068279136
+   },
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump": {
+   "ca": "65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:tiktok",
+     "d": "'tiktok' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump",
+    "dexscreener": "https://dexscreener.com/solana/65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump",
+    "pumpfun": "https://pump.fun/coin/65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump"
+   },
+   "metrics": {
+    "mc": 1594.22,
+    "fdv": 1594.22,
+    "liq": null,
+    "price": 1.594e-06,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 2203.26
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": -17.4
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 28,
+    "sells_h24": 39
+   },
+   "name": "TikTok Banners",
+   "symbol": "Banners",
+   "pair": "F5k4KnnzHc8B52X2qptnEFaVQ9FLdUsL4gzodvS9cfny",
+   "dex": "pumpfun",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797027972000,
+   "created": 1797027972000,
+   "ath_seen": 1594.22,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 1594.22,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "F5k4KnnzHc8B52X2qptnEFaVQ9FLdUsL4gzodvS9cfny",
+     "c": 29950466,
+     "s": [
+      [
+       29950438,
+       2203,
+       28,
+       39
+      ],
+      [
+       29950955,
+       2203,
+       28,
+       39
+      ],
+      [
+       29951054,
+       2203,
+       28,
+       39
+      ],
+      [
+       29951083,
+       2203,
+       28,
+       39
+      ],
+      [
+       29951122,
+       2203,
+       28,
+       39
+      ],
+      [
+       29951137,
+       2203,
+       28,
+       39
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.2851,
+    "vol": 2202.0,
+    "mc": 1698.0,
+    "liq": 1711.0,
+    "holders": 1,
+    "traders": 25,
+    "buys": 28,
+    "sells": 39,
+    "top10": 6.5,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 2,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump": {
+   "ca": "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:fyp",
+     "d": "'fyp' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump",
+    "dexscreener": "https://dexscreener.com/solana/27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump",
+    "pumpfun": "https://pump.fun/coin/27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump"
+   },
+   "metrics": {
+    "mc": 1616.87,
+    "fdv": 1616.87,
+    "liq": null,
+    "price": 1.616e-06,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": 4471.08,
+     "h24": 4471.08
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": -13.81,
+     "h24": -13.81
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 59,
+    "sells_h6": 59,
+    "buys_h24": 59,
+    "sells_h24": 59
+   },
+   "name": "Fuck You Pug",
+   "symbol": "FYP",
+   "pair": "J4X9j5xz2Rt6b1zzqj8PBJHVLbQSsyJ2r1h26zEbB5ax",
+   "dex": "pumpfun",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797047659000,
+   "created": 1797047659000,
+   "ath_seen": 1616.87,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 1616.87,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "J4X9j5xz2Rt6b1zzqj8PBJHVLbQSsyJ2r1h26zEbB5ax",
+     "c": 29950794,
+     "s": [
+      [
+       29950438,
+       4471,
+       59,
+       59
+      ],
+      [
+       29950955,
+       4471,
+       59,
+       59
+      ],
+      [
+       29951054,
+       4471,
+       59,
+       59
+      ],
+      [
+       29951083,
+       4471,
+       59,
+       59
+      ],
+      [
+       29951122,
+       4471,
+       59,
+       59
+      ],
+      [
+       29951137,
+       4471,
+       59,
+       59
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     344,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.2485,
+    "vol": 5033.0,
+    "mc": 1635.0,
+    "liq": 1755.0,
+    "holders": 1,
+    "traders": 52,
+    "buys": 68,
+    "sells": 63,
+    "top10": 7.8,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 57,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "rf_since": 1797026321411,
+   "rf": [
+    "wash"
+   ],
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq": {
+   "ca": "6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_name",
+     "k": "kw_name:fyp",
+     "d": "'fyp' en nombre/ticker",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_search"
+   ],
+   "links": {
+    "gmgn": "https://gmgn.ai/sol/token/6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq",
+    "dexscreener": "https://dexscreener.com/solana/6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq",
+    "pumpfun": "https://pump.fun/coin/6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq"
+   },
+   "metrics": {
+    "mc": 1606.8,
+    "fdv": 1606.8,
+    "liq": null,
+    "price": 1.606e-06,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 3.16
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": null,
+     "h24": 0.01
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 0,
+    "sells_h6": 0,
+    "buys_h24": 2,
+    "sells_h24": 2
+   },
+   "name": "FYP Mirror",
+   "symbol": "FYP",
+   "pair": "2iAHh275iAxX69wuc83hMDKBeNvpNjwDDUzwxscRRgMA",
+   "dex": "pumpfun",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797035550000,
+   "created": 1797035550000,
+   "ath_seen": 1606.8,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797068279136,
+   "ath": 1606.8,
+   "ath_src": "radar",
+   "score": 3,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": true,
+   "vh": [
+    {
+     "p": "2iAHh275iAxX69wuc83hMDKBeNvpNjwDDUzwxscRRgMA",
+     "c": 29950592,
+     "s": [
+      [
+       29950438,
+       3,
+       2,
+       2
+      ],
+      [
+       29950955,
+       3,
+       2,
+       2
+      ],
+      [
+       29951054,
+       3,
+       2,
+       2
+      ],
+      [
+       29951083,
+       3,
+       2,
+       2
+      ],
+      [
+       29951122,
+       3,
+       2,
+       2
+      ],
+      [
+       29951137,
+       3,
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     480,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 0.0022,
+    "vol": 3.0,
+    "mc": 1608.0,
+    "liq": 1724.0,
+    "holders": 1,
+    "traders": 2,
+    "buys": 2,
+    "sells": 2,
+    "top10": 0.1,
+    "bot": null,
+    "org": 0,
+    "dev_mints": 1,
+    "bundle": null,
+    "at": 1797068279136
+   },
+   "dex_paid": false,
+   "dex_status": null,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  },
+  "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump": {
+   "ca": "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump",
+   "first_seen": 1797026321411,
+   "reasons": [
+    {
+     "t": "kw_desc",
+     "k": "kw_desc:tiktok",
+     "d": "Menciona 'tiktok' en la descripción",
+     "w": 2,
+     "q": true
+    },
+    {
+     "t": "link_tiktok",
+     "d": "Link de TikTok en sus redes/descripción",
+     "w": 3,
+     "q": true
+    }
+   ],
+   "sources": [
+    "dexscreener_profiles"
+   ],
+   "links": {
+    "x": "https://x.com/tutu_runs",
+    "tiktok": [
+     "https://www.tiktok.com/@tutu_run"
+    ],
+    "gmgn": "https://gmgn.ai/sol/token/4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump",
+    "dexscreener": "https://dexscreener.com/solana/4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump",
+    "pumpfun": "https://pump.fun/coin/4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump"
+   },
+   "metrics": {
+    "mc": 23773.53,
+    "fdv": 23773.53,
+    "liq": null,
+    "price": 2.377e-05,
+    "vol": {
+     "m5": null,
+     "h1": null,
+     "h6": 37489.76,
+     "h24": 37489.76
+    },
+    "chg": {
+     "m5": null,
+     "h1": null,
+     "h6": 1319.0,
+     "h24": 1319.0
+    },
+    "buys_h1": 0,
+    "sells_h1": 0,
+    "buys_h6": 795,
+    "sells_h6": 459,
+    "buys_h24": 795,
+    "sells_h24": 459
+   },
+   "name": "Tutu",
+   "symbol": "Tutu",
+   "image": "https://cdn.dexscreener.com/cms/images/fyPhIhxPDWIVVB4g?width=800&height=800&quality=95&format=auto",
+   "desc": "Tutu, known as the world's fastest dog, is taking over TikTok with 180k followers and 400m+ views.",
+   "pair": "AzRFJPKg8Yw4rjagAQBtUT8ZFhXUET5F7ZU6J7B4AXsZ",
+   "dex": "pumpfun",
+   "curve_seen": 1797026321411,
+   "pair_ts": 1797048810000,
+   "created": 1797048810000,
+   "ath_seen": 23773.53,
+   "updated": 1797068279136,
+   "boosts_active": 0,
+   "last_match": 1797063839733,
+   "ath": 23773.53,
+   "ath_src": "radar",
+   "score": 5,
+   "momentum": 0.0,
+   "flags": [],
+   "dead": false,
+   "inactive": false,
+   "vh": [
+    {
+     "p": "AzRFJPKg8Yw4rjagAQBtUT8ZFhXUET5F7ZU6J7B4AXsZ",
+     "c": 29950813,
+     "s": [
+      [
+       29950438,
+       37490,
+       795,
+       459
+      ],
+      [
+       29950955,
+       37490,
+       795,
+       459
+      ],
+      [
+       29951054,
+       37490,
+       795,
+       459
+      ],
+      [
+       29951083,
+       37490,
+       795,
+       459
+      ],
+      [
+       29951122,
+       37490,
+       795,
+       459
+      ],
+      [
+       29951137,
+       37490,
+       795,
+       459
+      ]
+     ]
+    }
+   ],
+   "vw": {
+    "3": [
+     0,
+     0,
+     0,
+     180,
+     0
+    ],
+    "8": [
+     0,
+     0,
+     0,
+     324,
+     0
+    ]
+   },
+   "jup": {
+    "fees": 4.6791,
+    "vol": 70631.0,
+    "mc": 1273.0,
+    "liq": 171.0,
+    "holders": 56,
+    "traders": 733,
+    "buys": 1648,
+    "sells": 1287,
+    "top10": 6.7,
+    "bot": 1.7,
+    "org": 29.8,
+    "dev_mints": 1,
+    "bundle": 0.053,
+    "at": 1797068279136
+   },
+   "dex_paid": true,
+   "dex_status": "approved",
+   "dex_paid_at": 1797049858890,
+   "dex_fresh_at": 1797049858890,
+   "boost_total": 0,
+   "dev_hot": false,
+   "dev_count": 0,
+   "dev_mass": false
+  }
+ },
+ "trends_cache": {
+  "fetched": 1797067470333,
+  "items": [
+   {
+    "name": "nfl",
+    "country": "US",
+    "countries": [
+     "US"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 1602275,
+    "views": 1510602084,
+    "curve": [
+     0,
+     51.77072048431578,
+     76.71930489199612,
+     100.0,
+     79.3554975377619,
+     67.36340637126277,
+     65.6796100009307
+    ],
+    "creators": [
+     "nfl",
+     "rossmuchnick",
+     "thatguygarf"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/nfl"
+   },
+   {
+    "name": "justgolive",
+    "country": "US",
+    "countries": [
+     "US",
+     "MX",
+     "BR"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 19087,
+    "views": 17749975,
+    "curve": [
+     3.5279580564563116,
+     0,
+     0.07888918013781639,
+     80.23143782656021,
+     97.2678416602431,
+     100.0,
+     97.47476956866817
+    ],
+    "creators": [
+     "compamg2",
+     "selvinalfonsoa",
+     "jose.mata357"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/justgolive"
+   },
+   {
+    "name": "shopwithconfidence",
+    "country": "US",
+    "countries": [
+     "US"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 55958,
+    "views": 36603305,
+    "curve": [
+     6.05542168938479,
+     0.8631387125479157,
+     0.6881544094908723,
+     0,
+     73.37906834398012,
+     94.3580883374483,
+     100.0
+    ],
+    "creators": [
+     "redmoon9726",
+     "nomadicallyryan",
+     "tavigandhi"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/shopwithconfidence"
+   },
+   {
+    "name": "iworeatie",
+    "country": "GB",
+    "countries": [
+     "GB",
+     "CA",
+     "AU"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 9575,
+    "views": 15089944,
+    "curve": [
+     11.984108080502661,
+     90.40048295451331,
+     100.0,
+     60.65946224669837,
+     28.718717623126356,
+     14.379474494735723,
+     0
+    ],
+    "creators": [
+     "yungmentality",
+     "uh_i_wore_a_tie69",
+     "theworldslastcowboy"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/iworeatie"
+   },
+   {
+    "name": "brysontillertour",
+    "country": "GB",
+    "countries": [
+     "GB"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 6759,
+    "views": 10331687,
+    "curve": [
+     82.72582503094677,
+     38.91285419242778,
+     24.475472845022864,
+     2.791916433548695,
+     100.0,
+     0,
+     80.83312735484449
+    ],
+    "creators": [
+     "certim2403",
+     "c_dog00",
+     "aymxn_457"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/brysontillertour"
+   },
+   {
+    "name": "brysontiller",
+    "country": "GB",
+    "countries": [
+     "GB"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 10354,
+    "views": 28544743,
+    "curve": [
+     68.68342733904649,
+     30.289109401474366,
+     18.367525160772374,
+     0,
+     100.0,
+     3.898042938406912,
+     66.06031591090719
+    ],
+    "creators": [
+     "ciel4.4",
+     "laylaelenik",
+     "sboogie20"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/brysontiller"
+   },
+   {
+    "name": "chile",
+    "country": "ES",
+    "countries": [
+     "ES"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 5975,
+    "views": 18645344,
+    "curve": [
+     0.7639446597755731,
+     0,
+     12.996521073654458,
+     74.7636411818884,
+     92.9613844922429,
+     98.98806838873688,
+     100.0
+    ],
+    "creators": [
+     "fueradebeat",
+     "themusicnews_",
+     "user0719293020"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/chile"
+   },
+   {
+    "name": "velitas",
+    "country": "ES",
+    "countries": [
+     "ES"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 3684,
+    "views": 8876484,
+    "curve": [
+     0,
+     3.4031360151022123,
+     27.10578881863134,
+     96.89453165959083,
+     100.0,
+     53.93623537945994,
+     23.98058127360573
+    ],
+    "creators": [
+     "linagonzalezes",
+     "lamijitaaaa",
+     "pipedaza_g"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/velitas"
+   },
+   {
+    "name": "golivegrowfast",
+    "country": "ES",
+    "countries": [
+     "ES",
+     "BR"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 4136,
+    "views": 3982881,
+    "curve": [
+     0,
+     6.748106551074439,
+     8.262575401609098,
+     87.04063593112937,
+     100.0,
+     97.16518139422891,
+     93.78259458101778
+    ],
+    "creators": [
+     "tortu_edit",
+     "mustan19",
+     "javi_santander4.0"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/golivegrowfast"
+   },
+   {
+    "name": "ferrerorocher",
+    "country": "MX",
+    "countries": [
+     "MX"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 8308,
+    "views": 214258243,
+    "curve": [
+     0,
+     64.17610697380246,
+     97.54727627248995,
+     100.0,
+     96.66850969196602,
+     89.2334600507152,
+     83.7879767518528
+    ],
+    "creators": [
+     "imcesarlopez",
+     "carbajal.carbajall",
+     "papachango121"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/ferrerorocher"
+   },
+   {
+    "name": "sidehustlelive",
+    "country": "MX",
+    "countries": [
+     "MX"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 10197,
+    "views": 18356731,
+    "curve": [
+     0,
+     3.6941311978568114,
+     4.010408444013237,
+     82.21973907320155,
+     97.58893444652485,
+     99.15520090768074,
+     100.0
+    ],
+    "creators": [
+     "gamaneithor",
+     "armando.el_wuero",
+     "losmaldososdelnorte"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/sidehustlelive"
+   },
+   {
+    "name": "copadobrasil",
+    "country": "BR",
+    "countries": [
+     "BR"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 15444,
+    "views": 112939655,
+    "curve": [
+     0.7871960781346986,
+     28.095607572543567,
+     100.0,
+     90.67640846917625,
+     35.70499540137321,
+     8.867370640794107,
+     0
+    ],
+    "creators": [
+     "cazetv",
+     "espnbrasil",
+     "getv"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/copadobrasil"
+   },
+   {
+    "name": "joedwetfile",
+    "country": "FR",
+    "countries": [
+     "FR"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 4644,
+    "views": 12331600,
+    "curve": [
+     0,
+     33.44776928500961,
+     100.0,
+     64.7007198540819,
+     38.76298442506765,
+     20.67699469556697,
+     3.9245696183196213
+    ],
+    "creators": [
+     "_lolie77",
+     "pmcampanaottavi",
+     "drln91"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/joedwetfile"
+   },
+   {
+    "name": "animeclips",
+    "country": "FR",
+    "countries": [
+     "FR"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 14560,
+    "views": 7018236,
+    "curve": [
+     10.943296232512616,
+     10.974343385999335,
+     0,
+     10.464707925779143,
+     12.04057696534872,
+     33.37176852806141,
+     100.0
+    ],
+    "creators": [
+     "cherryboy_011",
+     "animecllipstv",
+     "maxplayezz1"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/animeclips"
+   },
+   {
+    "name": "fighting",
+    "country": "FR",
+    "countries": [
+     "FR"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 2299,
+    "views": 25135328,
+    "curve": [
+     0,
+     4.538602055023121,
+     7.319648158167309,
+     13.520154591405092,
+     84.4240387850637,
+     100.0,
+     38.090408807682714
+    ],
+    "creators": [
+     "persik_yaman",
+     "gingerhoodkid3",
+     "fighting0491"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/fighting"
+   },
+   {
+    "name": "nikolaus",
+    "country": "DE",
+    "countries": [
+     "DE"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 15442,
+    "views": 54466119,
+    "curve": [
+     29.74099043785256,
+     60.52696854400818,
+     100.0,
+     46.361689444594724,
+     19.05255322293364,
+     4.616567646317692,
+     0
+    ],
+    "creators": [
+     "aldisuedde",
+     "chaos_family2025",
+     "edeka"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/nikolaus"
+   },
+   {
+    "name": "sachsenanhalt",
+    "country": "DE",
+    "countries": [
+     "DE"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 7270,
+    "views": 74197163,
+    "curve": [
+     5.075567339231095,
+     4.091550433685116,
+     0,
+     29.91559928094474,
+     100.0,
+     82.93834069249345,
+     67.88424858352025
+    ],
+    "creators": [
+     "tagesschau",
+     "rtlaktuell",
+     "zeit"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/sachsenanhalt"
+   },
+   {
+    "name": "nikolaustag",
+    "country": "DE",
+    "countries": [
+     "DE"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 3007,
+    "views": 6128806,
+    "curve": [
+     38.38798755545857,
+     66.96437174631507,
+     100.0,
+     49.95506165390297,
+     18.38699470737737,
+     9.928778818701288,
+     0
+    ],
+    "creators": [
+     "smythstoys_de",
+     "hamzo.tv",
+     "herzenspost"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/nikolaustag"
+   },
+   {
+    "name": "immacolata",
+    "country": "IT",
+    "countries": [
+     "IT"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 4225,
+    "views": 10841924,
+    "curve": [
+     8.247905842183686,
+     14.196893250494735,
+     17.551455544135166,
+     59.83149165392331,
+     100.0,
+     40.40693046642572,
+     0
+    ],
+    "creators": [
+     "tonino2495",
+     "erreee_1",
+     "cmmaria73"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/immacolata"
+   },
+   {
+    "name": "8dicembre",
+    "country": "IT",
+    "countries": [
+     "IT"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 2785,
+    "views": 6842634,
+    "curve": [
+     11.039830320486747,
+     18.494214621036093,
+     23.967341319546907,
+     55.235126186052064,
+     100.0,
+     40.99284793946566,
+     0
+    ],
+    "creators": [
+     "bellobelloreal",
+     "linsindacabile",
+     "bustaia"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/8dicembre"
+   },
+   {
+    "name": "acquasanta",
+    "country": "IT",
+    "countries": [
+     "IT"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 1310,
+    "views": 7417699,
+    "curve": [
+     100.0,
+     63.52716005128459,
+     53.32069058106528,
+     45.9044134397215,
+     37.89115691668933,
+     24.826914532659735,
+     0
+    ],
+    "creators": [
+     "william74mb",
+     "_trapitaly_",
+     "donniixxx"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/acquasanta"
+   },
+   {
+    "name": "vlogmas",
+    "country": "CA",
+    "countries": [
+     "CA",
+     "US",
+     "GB"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 15581,
+    "views": 34521408,
+    "curve": [
+     100.0,
+     82.50325189072896,
+     71.2684564945311,
+     57.365114800511094,
+     39.34789080473483,
+     26.380762607172436,
+     0
+    ],
+    "creators": [
+     "rockyyyyyyyyy_",
+     "hisimpsy",
+     "donnie_darko111"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/vlogmas"
+   },
+   {
+    "name": "dontoliver",
+    "country": "CA",
+    "countries": [
+     "CA"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 1271,
+    "views": 9816516,
+    "curve": [
+     89.38721801433374,
+     100.0,
+     78.41150398917556,
+     29.02861424026187,
+     24.3021755821358,
+     0,
+     4.01558771564703
+    ],
+    "creators": [
+     "nfrpodcast",
+     "gl0balofficial",
+     "next_s0ng"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/dontoliver"
+   },
+   {
+    "name": "asaprocky",
+    "country": "AU",
+    "countries": [
+     "AU"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 5699,
+    "views": 13890606,
+    "curve": [
+     0,
+     80.3820257725159,
+     85.90713927714987,
+     81.85400021521372,
+     74.41926937615398,
+     88.670433629446,
+     100.0
+    ],
+    "creators": [
+     ".audio.mp4",
+     "lexcallibur",
+     "thomasellul"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/asaprocky"
+   },
+   {
+    "name": "grinch",
+    "country": "AU",
+    "countries": [
+     "AU"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 3265,
+    "views": 12135910,
+    "curve": [
+     48.1480940515714,
+     75.10859876481705,
+     100.0,
+     85.49269400720483,
+     52.830444755234986,
+     24.783259781408358,
+     0
+    ],
+    "creators": [
+     "jamescapener",
+     "uh...iworeatie",
+     "xallisonx._"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/grinch"
+   },
+   {
+    "name": "mlbbxatla",
+    "country": "PH",
+    "countries": [
+     "PH",
+     "ID"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 163193,
+    "views": 555403499,
+    "curve": [
+     40.29112626836059,
+     100.0,
+     95.2016866180502,
+     67.0294958855314,
+     49.25697750682846,
+     12.839691069313092,
+     0
+    ],
+    "creators": [
+     "mobilelegendsphofficial",
+     "yurimlbb11",
+     "srhxappleml"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/mlbbxatla"
+   },
+   {
+    "name": "farmpals",
+    "country": "PH",
+    "countries": [
+     "PH",
+     "ID"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 149551,
+    "views": 470623084,
+    "curve": [
+     49.71169719979611,
+     100.0,
+     96.65637267988922,
+     67.7975697223431,
+     46.90921005397511,
+     9.108621284721053,
+     0
+    ],
+    "creators": [
+     "mobilelegendsphofficial",
+     "yurimlbb11",
+     "srhxappleml"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/farmpals"
+   },
+   {
+    "name": "mlbbxspongebob",
+    "country": "PH",
+    "countries": [
+     "PH"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 48029,
+    "views": 198116957,
+    "curve": [
+     0,
+     57.83624331865198,
+     74.60323270287242,
+     61.42407779103053,
+     100.0,
+     82.78212264679063,
+     78.51542411799961
+    ],
+    "creators": [
+     "jcdcinutil",
+     "renji_122",
+     "fuegofanpage.02"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/mlbbxspongebob"
+   },
+   {
+    "name": "mlbbfriendfest",
+    "country": "ID",
+    "countries": [
+     "ID"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 471054,
+    "views": 2376755661,
+    "curve": [
+     4.381590882466429,
+     100.0,
+     72.26222408745593,
+     47.81471424608142,
+     27.200944684394436,
+     6.800392046451158,
+     0
+    ],
+    "creators": [
+     "mobilelegends_id",
+     "skymoskov16",
+     "clevclip_"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/mlbbfriendfest"
+   },
+   {
+    "name": "arboldenavidad",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 7,
+    "rank": 1,
+    "posts": 3134,
+    "views": 17026148,
+    "curve": [
+     0,
+     0.6125854356776663,
+     15.471754427871574,
+     28.67259744502228,
+     86.13306274662375,
+     100.0,
+     60.1163177582531
+    ],
+    "creators": [
+     "acrich.nazarena",
+     "juampitevezok",
+     "cleanpex.ar"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/arboldenavidad"
+   },
+   {
+    "name": "sonrisa",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 7,
+    "rank": 2,
+    "posts": 4446,
+    "views": 5387486,
+    "curve": [
+     0,
+     19.94552442161755,
+     53.32008596179707,
+     78.55083611774286,
+     95.78096506154891,
+     100.0,
+     91.85834935552765
+    ],
+    "creators": [
+     "agustta",
+     "dahlia.pin",
+     "pri_anahi17"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/sonrisa"
+   },
+   {
+    "name": "arbolitodenavidad🌲",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 7,
+    "rank": 3,
+    "posts": 2250,
+    "views": 7160205,
+    "curve": [
+     0,
+     7.0046815833003455,
+     15.340475255725302,
+     39.19300579338013,
+     76.60835968413146,
+     100.0,
+     71.34385267034673
+    ],
+    "creators": [
+     "agosriquelmeee",
+     "micaelaviva",
+     "kevinlallana5"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/arbolitodenavidad%F0%9F%8C%B2"
+   },
+   {
+    "name": "lunchinmycity",
+    "country": "US",
+    "countries": [
+     "US"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 769422,
+    "views": 962709399,
+    "curve": [
+     7.271653090570029,
+     8.412319468216404,
+     10.590272121245555,
+     11.270013363135106,
+     13.03229203869243,
+     12.40087949310212,
+     13.10040302425985,
+     11.065757645265002,
+     8.370587546783916,
+     10.25907094291965,
+     8.489437261398827,
+     9.97699635613573,
+     7.538244338155439,
+     9.5445388030038,
+     9.518421382695303,
+     0.9556774680339117,
+     0,
+     7.475093225461377,
+     10.134386087733622,
+     12.158141001096185,
+     76.73845145170323,
+     93.63436484444703,
+     95.4326140540786,
+     95.84403014489331,
+     98.59256827181142,
+     100.0,
+     98.46289657821308,
+     98.02905316251042,
+     98.64308776871651,
+     99.51872263279822
+    ],
+    "creators": [
+     "selenaeats2much",
+     "thefoodiesergio",
+     "bennyhuntereats"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/lunchinmycity"
+   },
+   {
+    "name": "spotifywrapped",
+    "country": "US",
+    "countries": [
+     "US",
+     "GB",
+     "ES",
+     "MX",
+     "FR",
+     "DE",
+     "IT",
+     "CA",
+     "AU"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 458805,
+    "views": 967460895,
+    "curve": [
+     0,
+     0.18108138864788864,
+     2.051258940576518,
+     5.4900948394467335,
+     5.667547232416998,
+     5.134881560615922,
+     7.25997501402895,
+     3.026804075947495,
+     0.743945725933963,
+     2.7116820980394385,
+     1.5285304052010538,
+     0.8477394121676591,
+     4.142804586099729,
+     5.935631301314098,
+     8.107625682957373,
+     10.93610468279792,
+     9.871736560958356,
+     11.120021726744632,
+     14.011321931013276,
+     23.43669985587605,
+     43.55427086243389,
+     96.59715203761426,
+     100.0,
+     86.10345630638787,
+     80.97792780945119,
+     82.86603490565172,
+     81.65599343008543,
+     74.83835395244259,
+     67.20602435297384,
+     62.933450116573155
+    ],
+    "creators": [
+     "arisomatic",
+     "alexandjessicaa",
+     "shocker.magazine"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/spotifywrapped"
+   },
+   {
+    "name": "gilla",
+    "country": "GB",
+    "countries": [
+     "GB"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 65117,
+    "views": 138994856,
+    "curve": [
+     0,
+     22.179437305138354,
+     37.07434213843389,
+     55.228359609573964,
+     67.59753506225319,
+     70.03720098271415,
+     74.76311509762047,
+     74.92711059974194,
+     72.54330029688767,
+     76.54614828463107,
+     86.099914044595,
+     91.33241781567656,
+     85.6851110823405,
+     85.62878431012415,
+     86.23087462892201,
+     86.05500845529906,
+     89.41784288559266,
+     97.18456564320503,
+     100.0,
+     93.29352228470533,
+     91.56679713287264,
+     90.76252892791665,
+     89.07851316209668,
+     89.67366668588703,
+     95.34886765460539,
+     99.77330537142652,
+     96.14177204916265,
+     95.07508860605031,
+     94.48880187539271,
+     94.78782777398116
+    ],
+    "creators": [
+     "ludi_vr",
+     "madrxi",
+     "skibblebobvr"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/gilla"
+   },
+   {
+    "name": "gtavi",
+    "country": "ES",
+    "countries": [
+     "ES"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 120788,
+    "views": 749748098,
+    "curve": [
+     0,
+     11.918152987978845,
+     10.620703923289655,
+     13.827933253633478,
+     21.982792361140923,
+     34.35324006693491,
+     48.59413961532667,
+     89.4441728211138,
+     100.0,
+     90.8112310702866,
+     83.61388043269467,
+     81.45671686531263,
+     74.06304926860571,
+     70.35877293337361,
+     63.83052535933139,
+     58.249739423800285,
+     53.72824716567045,
+     53.578680190265835,
+     52.39156754225833,
+     45.902733211978536,
+     45.5200863291796,
+     40.971167500920444,
+     41.63862839372286,
+     38.12274293789015,
+     36.69372604260908,
+     38.185357550124536,
+     37.79588334671089,
+     39.4883568756103,
+     32.9445594801381,
+     31.55297859264834
+    ],
+    "creators": [
+     "djmariioplus",
+     "jayandlucia",
+     "lamejorclaseyt"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/gtavi"
+   },
+   {
+    "name": "gta6",
+    "country": "ES",
+    "countries": [
+     "ES",
+     "IT",
+     "CA",
+     "AU"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 275235,
+    "views": 2141083992,
+    "curve": [
+     0,
+     9.741751988617606,
+     10.114598220475182,
+     14.018668359336639,
+     23.921296552519,
+     33.20059780781895,
+     48.755208544594936,
+     88.44770129346126,
+     100.0,
+     91.46980745549938,
+     86.7781446044956,
+     84.810378516724,
+     75.6702103528572,
+     70.36031725545881,
+     66.69269494970776,
+     61.578319840242216,
+     54.64828924037951,
+     54.289543120616514,
+     53.31250631569091,
+     43.753769887222674,
+     43.415606354515404,
+     40.8319654169807,
+     39.16636264358418,
+     35.684924625745396,
+     36.694690242605674,
+     39.09624548920243,
+     39.216677556742816,
+     40.00214070864479,
+     32.38713882600173,
+     29.53010075527336
+    ],
+    "creators": [
+     "besticlipsss",
+     "elchurchesoficial",
+     "borkast"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/gta6"
+   },
+   {
+    "name": "bs",
+    "country": "MX",
+    "countries": [
+     "MX"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 119834,
+    "views": 37311024,
+    "curve": [
+     15.713386875184424,
+     20.294752515798013,
+     8.432104033133657,
+     16.80651821964331,
+     13.548424232287898,
+     13.73115612620341,
+     10.065203254531584,
+     0,
+     9.93185235844906,
+     5.020142044714017,
+     6.7631397299722495,
+     14.544646156043193,
+     100.0,
+     92.65334771068,
+     88.84362500184399,
+     70.34410862888375,
+     49.712918117783495,
+     60.01472222307912,
+     77.26099414116922,
+     69.70619984815076,
+     82.22115543701479,
+     61.67250392924417,
+     59.397293322817035,
+     59.00924293731716,
+     60.0054454433885,
+     74.52460067964806,
+     46.62841192245307,
+     39.22729081614359,
+     38.35719918650653,
+     31.71656161598298
+    ],
+    "creators": [
+     "bloodstrikelatam",
+     "roswan.exe",
+     "funfearandwar_"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/bs"
+   },
+   {
+    "name": "reyquinto",
+    "country": "MX",
+    "countries": [
+     "MX"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 18229,
+    "views": 140292018,
+    "curve": [
+     0.6043995146412662,
+     0,
+     8.969238256711064,
+     8.832968399455693,
+     20.1603616492383,
+     11.824933076530506,
+     19.314765098225784,
+     16.05019532661041,
+     29.11757079633282,
+     60.89750103317705,
+     64.73330080716508,
+     78.91272348422036,
+     79.87158547216036,
+     84.88513315466338,
+     87.65031417826788,
+     90.10535111414438,
+     91.30307520342555,
+     99.73464225228919,
+     100.0,
+     95.30381250906842,
+     90.18416308744635,
+     96.48272417625778,
+     95.70711819056916,
+     96.71992968213311,
+     96.86808789288139,
+     95.5332750025773,
+     89.30063512703144,
+     95.439687736066,
+     93.69758284733264,
+     91.9012128785339
+    ],
+    "creators": [
+     "fiestabelica",
+     "alexgootz",
+     "danielsandovalg_"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/reyquinto"
+   },
+   {
+    "name": "thebody",
+    "country": "BR",
+    "countries": [
+     "BR"
+    ],
+    "period_days": 30,
+    "rank": 1,
+    "posts": 50707,
+    "views": 638996778,
+    "curve": [
+     93.10497729535845,
+     95.61904377644954,
+     76.09332793884602,
+     84.7793164176938,
+     96.09447648747957,
+     93.65424773463698,
+     97.04765257775065,
+     95.54262971611833,
+     100.0,
+     46.07136841834743,
+     92.48304923143084,
+     92.06899884359319,
+     97.87557860522865,
+     95.57649786439235,
+     93.52295877768287,
+     98.87897569239836,
+     99.61345342285908,
+     60.12933439002175,
+     94.49227931625698,
+     95.77973489674798,
+     98.21281233427551,
+     91.02211744979148,
+     97.52177070457239,
+     98.27854476290753,
+     92.69789833309947,
+     98.87341875078944,
+     91.14615278678805,
+     90.91210538965133,
+     0,
+     97.13241452389303
+    ],
+    "creators": [
+     "netflixbrasil",
+     "spelldream",
+     "jotaceditzbr"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/thebody"
+   },
+   {
+    "name": "gabrielfelix",
+    "country": "BR",
+    "countries": [
+     "BR"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 32286,
+    "views": 440629967,
+    "curve": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100.0,
+     96.86132726667019,
+     91.11794862392185,
+     86.28777383880919,
+     82.07587543202676,
+     79.68006530883855,
+     75.55179938961427,
+     74.47190284339976,
+     72.50705220139302,
+     70.07539786264434,
+     68.97974309014354,
+     68.88271860189121,
+     66.81572631706698,
+     65.23680946001778,
+     63.93377983636639,
+     63.61489606166333,
+     65.29432068058647,
+     65.37045773832786,
+     66.45670131899756,
+     64.92748421676002,
+     63.43720238244682
+    ],
+    "creators": [
+     "s3_amoriim",
+     "apaixonadamentee1",
+     "viral_cariri"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/gabrielfelix"
+   },
+   {
+    "name": "xsbel",
+    "country": "BR",
+    "countries": [
+     "BR"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 25033,
+    "views": 340030650,
+    "curve": [
+     0,
+     0,
+     0,
+     0,
+     28.567533669353633,
+     26.933222294939114,
+     0,
+     0,
+     0,
+     100.0,
+     94.64309107981916,
+     88.879877836265,
+     84.3602976100897,
+     80.19088860462573,
+     77.78561615234506,
+     74.40213267802223,
+     73.3117833731997,
+     71.55953456808732,
+     70.50709797934906,
+     68.19856713791125,
+     67.38667402981757,
+     64.67650279388982,
+     63.79041475640462,
+     62.98287025381,
+     62.57035676261843,
+     63.3601829614234,
+     62.543688503885605,
+     61.85590885764378,
+     60.463931403291326,
+     59.68126264804916
+    ],
+    "creators": [
+     "s3_amoriim",
+     "apaixonadamentee1",
+     "brina7z"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/xsbel"
+   },
+   {
+    "name": "lucia",
+    "country": "FR",
+    "countries": [
+     "FR",
+     "DE"
+    ],
+    "period_days": 30,
+    "rank": 1,
+    "posts": 55830,
+    "views": 388753912,
+    "curve": [
+     0,
+     14.812944021579675,
+     17.205985945092635,
+     28.93571798682656,
+     39.65265763882535,
+     43.508470715884215,
+     51.72213073047707,
+     85.45935461423856,
+     100.0,
+     99.64277150518728,
+     98.37233427333149,
+     97.14422077232346,
+     91.90568482681844,
+     87.10096459356707,
+     86.84793874325929,
+     79.13476695843028,
+     76.28820010158832,
+     76.46167465589892,
+     77.64324998094818,
+     69.28357963743386,
+     67.16944219106766,
+     61.8765467664313,
+     56.78210147045265,
+     53.42608268899025,
+     52.9814364655922,
+     53.67832686157574,
+     48.869192819540174,
+     44.48819986554614,
+     45.328482326421884,
+     42.61642911916753
+    ],
+    "creators": [
+     "gta6explicado1",
+     "gtanews.1",
+     "loreroom0"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/lucia"
+   },
+   {
+    "name": "mymoonmyman",
+    "country": "FR",
+    "countries": [
+     "FR",
+     "DE",
+     "IT"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 24734,
+    "views": 59928695,
+    "curve": [
+     34.85959153601018,
+     57.46235279894959,
+     69.72159623775065,
+     89.5659527167713,
+     100.0,
+     96.35151769695838,
+     91.47150295468697,
+     85.96862954097165,
+     81.72588479481209,
+     74.28390398959057,
+     74.48197340302346,
+     76.75620199905549,
+     59.07107276058514,
+     51.83983694285206,
+     53.56588895611576,
+     50.619365597972475,
+     41.519097813179265,
+     43.78436546601211,
+     52.405530142828596,
+     43.089431605337715,
+     31.92115589274121,
+     25.363785920337033,
+     19.334833473289343,
+     26.198185958118987,
+     22.04415469313749,
+     18.686077011619478,
+     6.320127749932055,
+     0,
+     5.762407713509777,
+     2.1726199499141456
+    ],
+    "creators": [
+     "aupiano.fr",
+     "emratatouilllle",
+     "music.balls700"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/mymoonmyman"
+   },
+   {
+    "name": "us",
+    "country": "AU",
+    "countries": [
+     "AU"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 61761,
+    "views": 53165842,
+    "curve": [
+     0,
+     54.46902540443278,
+     72.99350706071075,
+     86.18926378702403,
+     78.44830173415511,
+     71.73995031024435,
+     75.43315913089394,
+     80.39055551318178,
+     83.82591944542058,
+     94.167325633287,
+     91.6890309860951,
+     87.1891279208832,
+     81.54107499054807,
+     80.6608810476006,
+     81.94452168671125,
+     84.65319587781018,
+     93.8407269180518,
+     91.88001961497424,
+     90.39989724037312,
+     86.00768004820172,
+     81.52049116110422,
+     82.81773507441514,
+     86.37728280795625,
+     86.0175502856172,
+     85.2948798483091,
+     88.6862711618291,
+     85.7196973378716,
+     100.0,
+     95.6115471163831,
+     93.45609933884731
+    ],
+    "creators": [
+     "9news",
+     "7newsaustralia",
+     "10newsau"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/us"
+   },
+   {
+    "name": "mlbbnewmode",
+    "country": "PH",
+    "countries": [
+     "PH"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 143813,
+    "views": 784352807,
+    "curve": [
+     15.769172913823331,
+     10.569695954782473,
+     16.01961356508226,
+     14.250456569659512,
+     12.723440043159865,
+     7.810357582178784,
+     9.349180362251836,
+     9.958101997289852,
+     0,
+     87.29281241392263,
+     94.68808409807174,
+     92.79968667458616,
+     90.678832489407,
+     90.70804243258156,
+     92.21768416199558,
+     92.87645227047747,
+     98.31806441223,
+     100.0,
+     98.28195165190546,
+     97.76173133204593,
+     98.05678444067789,
+     97.96936860754012,
+     94.51027405530228,
+     90.22248386942368,
+     85.32800520573376,
+     80.66276887042882,
+     76.86077789399951,
+     76.02846957770856,
+     70.98528129154926,
+     74.04407173066227
+    ],
+    "creators": [
+     "bisaya.plays7",
+     "zukimlbb2",
+     "jodangaming"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/mlbbnewmode"
+   },
+   {
+    "name": "onthellife",
+    "country": "ID",
+    "countries": [
+     "ID"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 177893,
+    "views": 471173197,
+    "curve": [
+     0,
+     15.11409964484655,
+     19.267924312594,
+     42.10343317554519,
+     60.4959816674798,
+     62.54730092127092,
+     64.70455442275922,
+     68.30184965439172,
+     74.64461728890505,
+     80.04402030518135,
+     87.15922058957827,
+     92.66260552198402,
+     89.68821554097151,
+     91.83411119172165,
+     95.04243425419445,
+     94.50898226765516,
+     97.38254232338456,
+     99.51151389882949,
+     98.14106775638969,
+     91.90823008200546,
+     90.11191857814472,
+     88.89487421845355,
+     90.58091402745255,
+     97.50531271742565,
+     98.83744168034244,
+     100.0,
+     94.9886797354585,
+     94.07126984707709,
+     93.03040805824821,
+     94.52369019838824
+    ],
+    "creators": [
+     "panggilajahirez",
+     "malala.game",
+     "kiamanusyia2"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/onthellife"
+   },
+   {
+    "name": "promoguncang1212",
+    "country": "ID",
+    "countries": [
+     "ID"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 1665114,
+    "views": 2816268614,
+    "curve": [
+     0,
+     12.051499676866245,
+     20.467505401568033,
+     25.416199683030072,
+     29.60597130522538,
+     31.39810759298145,
+     33.70831987335788,
+     36.71499264679298,
+     38.56712561953133,
+     40.50830419101764,
+     42.34717831765507,
+     44.69581306664765,
+     47.89976981094569,
+     52.5092693793232,
+     58.635608145517146,
+     62.468130398321684,
+     65.41562085035696,
+     67.34342323438615,
+     69.25892077614488,
+     72.95400443330014,
+     89.6627744718776,
+     88.76289828062501,
+     90.55809780524496,
+     92.128615047955,
+     94.48680373163492,
+     94.35546157402511,
+     95.720074439264,
+     96.40630505832453,
+     98.76263164080711,
+     100.0
+    ],
+    "creators": [
+     "ryankrnawan_",
+     "amelisar_",
+     "zakkyasyqolani"
+    ],
+    "direction": "sube",
+    "tiktok_url": "https://www.tiktok.com/tag/promoguncang1212"
+   },
+   {
+    "name": "pochi",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 30,
+    "rank": 1,
+    "posts": 20728,
+    "views": 20190098,
+    "curve": [
+     0,
+     6.363602763995596,
+     24.895359021555283,
+     34.059523619246214,
+     51.506823651799394,
+     60.367129923296744,
+     80.1951031569873,
+     93.91010175344795,
+     100.0,
+     98.98916987827914,
+     95.60960455672839,
+     88.8483816537698,
+     89.3519150786527,
+     89.94961512892593,
+     89.61189054085344,
+     86.49636798705596,
+     78.68397506928866,
+     71.10738997383032,
+     66.8209907885257,
+     70.87288639965583,
+     76.01991051012578,
+     70.75656309611348,
+     62.20401944453061,
+     55.52000988787451,
+     55.18516969748393,
+     53.85397347598108,
+     57.37359970870959,
+     52.96144836062617,
+     52.15695530948143,
+     47.50172570927435
+    ],
+    "creators": [
+     "user9800745304981",
+     "maidanagustavo45",
+     "minegrito.4"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/pochi"
+   },
+   {
+    "name": "buenastardespochi",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 30,
+    "rank": 2,
+    "posts": 16239,
+    "views": 19072774,
+    "curve": [
+     0,
+     5.725285488950736,
+     1.0593964984343678,
+     15.013037818443633,
+     31.00348865799259,
+     41.605718808608266,
+     80.11674304929893,
+     89.13154630703406,
+     95.23170242620537,
+     99.34759950227696,
+     100.0,
+     98.21256242880585,
+     97.13485000441304,
+     93.48488273424913,
+     90.22843433106827,
+     86.533870670451,
+     83.46432527655459,
+     81.69580594546487,
+     83.5914255649605,
+     91.89069879432358,
+     85.27398091372167,
+     79.37953509357654,
+     76.53663007912097,
+     76.16325180486659,
+     78.03532675346794,
+     74.5013741604678,
+     77.41843721626881,
+     76.16287019075087,
+     75.85056225283802,
+     72.50682179857345
+    ],
+    "creators": [
+     "barbara_lombardo",
+     "svlqsz_73",
+     "__luisanaafflk"
+    ],
+    "direction": "estable",
+    "tiktok_url": "https://www.tiktok.com/tag/buenastardespochi"
+   },
+   {
+    "name": "uud",
+    "country": "AR",
+    "countries": [
+     "AR"
+    ],
+    "period_days": 30,
+    "rank": 3,
+    "posts": 13538,
+    "views": 36319162,
+    "curve": [
+     2.2492663021036323,
+     9.343655345128228,
+     30.22938423989377,
+     11.958479699004036,
+     0,
+     16.940038609117135,
+     23.012675691065525,
+     27.891150545835398,
+     37.93246244073651,
+     60.0357629446905,
+     49.9293924343921,
+     26.73989329618731,
+     25.28316764045791,
+     46.435315561165126,
+     61.404721872736864,
+     79.62003516139646,
+     100.0,
+     87.6384315643536,
+     65.87931931885683,
+     74.18333097729236,
+     76.28341998106308,
+     72.21344920276658,
+     80.64294887566209,
+     97.34175930074822,
+     85.10041078227523,
+     58.28861394911996,
+     45.745989663310205,
+     35.71183032951804,
+     36.05010408284153,
+     32.85999172319347
+    ],
+    "creators": [
+     "promo26__humanidades",
+     "promoarmenio26",
+     "tomisellooo"
+    ],
+    "direction": "baja",
+    "tiktok_url": "https://www.tiktok.com/tag/uud"
+   }
+  ]
+ },
+ "pump_last_created": 1796202517000,
+ "last_run": 1797068279136,
+ "last_trend_search": 1790937300757,
+ "dexpaid": {
+  "B5h4RHHrsF3mYkvYZ6qSXqcbqFmzrGkLaQeA8tzAwu2C": {
+   "checked": 1796834902349,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "28cpa86stTQPxLg4Y4Sc1NJF91tNfByxX6jn4Wcspump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "B7WEZ7FtDWsuPVnGKEfGhBeJLx2BZ1ExZ4rSgvQApump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "Cqm29Lrap14jCoPKk36y6G2tA6w4zKtZ9JnJYWwopump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "AfV5cmQ9yxtFW6gN1G3SyGmKUfTHkk4ocUCJCrDgpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "7Qs7tirdHfr7drb3A2yhqi7hEPYV8wrocGXVsBdqpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "UbcaCsDQjdZNaSriqkCFckVpCYReE3HRZ4w36EJpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "6gHPkDQKx8MD9dfRnRgHReFz2ke75ppbo41iKo7Vpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "Gi197MrUcjkQUmDD4iz9WvjSieiUVdC23JUJoR3npump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "8uweFaYU27v1AGzJ5cL9Gtw4V1nu4mGEr2zfU3tWpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "31yY6ipCEPQbLLTZVxCUKMSNsWkAsCBasMjDXGyLpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "H4YF9ZLm1xQbP28BzNBcr6MwW6hgBy2kDoAsmRrQXFjH": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "4fjFmTumKpNudzSxFxSo9Psm3hR6KictWCpEEekQpump": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "HSHsK7xZiSxk6TwpkeEYKdvmsWP1ND5h6jbtoRyRSKKK": {
+   "checked": 1796841472742,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "DjnEfuergaix3bE8Gebd861HJaxKPQviKzxPStDTRWkH": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "E6vnjh5ryCwVjobVhJwvXmMZuYB1ZVUY4sm2aDupump": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "H1c4PdPACLuBKWeBdnxm8zFji3EiAwF7ZAky4WTwpump": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "FmziSnt2HYWVaJJGH6WuPPWgLQwED3XRqi7yRqfKpump": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "DKW6P61pcQ9rMh6B6LPLJUuU7f9UQBRr1VUbqQWfhwdj": {
+   "checked": 1796920952185,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "8ueRQ64UZD87biWjjG13xqKjDqy3RXPzyuxq1GdcUbG1": {
+   "checked": 1796920952185,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "Gqf1gRJkke2a9NzhfqKXTyPGWJBYZSuePGp6GJsLpump": {
+   "checked": 1796950344421,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "47akWosF86egd2QMgTQhVXmUuLr84KsTBVxX6FuUpump": {
+   "checked": 1796950344421,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "92Kc2d7KXvvWF59gb2V4zN2NdjtRBXPHdPAgaM9KAdAU": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "C8JspWScTMQbRsb3HitJr7A2kMDQ4gwxas1tcQvm96vy": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "6cyQQeEpT3dLieSZc2jWBvgB8kedjGHrcATKpT84pump": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "ysupLEbcEfi4LyU3ExNJ3p1ABwmhVMfPfSGV2cgpump": {
+   "checked": 1796892905949,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "7TMdd2KNRCNGkP6zYwsixeoVVv65ju6fgsE7XUCNpump": {
+   "checked": 1796950344421,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "8Th1pfAACyBWu341D1QibtfDHsVp4SwFyf3MqAJypump": {
+   "checked": 1796950344421,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
+   "checked": 1796920952185,
+   "paid": true,
+   "status": "approved",
+   "paid_at": 1796920946234,
+   "via": "profiles",
+   "boost_total": 0
+  },
+  "51684rXJeYqCvb2hrDEM6DXbXqhkTWfu9yPxSim7Js6H": {
+   "checked": 1797026321411,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "F7wqAd5MHAtnUd8XyJUMziMyfGoLuiAkeFSMq77yeWBW": {
+   "checked": 1797016738794,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "BdThjDPmKcmD63rJEjyPAhHKjDpZrbKVdM8L5mWepump": {
+   "checked": 1796950344421,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "AMJfXqpKuFWvjRELAn65LtVVbqnWUSaxoBkSE86Xpump": {
+   "checked": 1797026321411,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "Con7iN54WYMP6E6agqU9SC37YN9Eao2y5vVhDjHSVxpc": {
+   "checked": 1797026321411,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "2MXZAGeu4kskSBzJWBE7iCXQoK3gC1uAzG56oMa8pump": {
+   "checked": 1797026321411,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump": {
+   "checked": 1797056870785,
+   "paid": true,
+   "status": "approved",
+   "paid_at": 1797049858890,
+   "boost_total": 0
+  },
+  "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  },
+  "6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq": {
+   "checked": 1797068279136,
+   "paid": false,
+   "status": null,
+   "boost_total": 0
+  }
+ },
+ "feedback_cache": {
+  "v": 1,
+  "updated": 0,
+  "marks": {},
+  "rules_off": [],
+  "log": []
+ },
+ "dev_lookup": {
+  "DKW6P61pcQ9rMh6B6LPLJUuU7f9UQBRr1VUbqQWfhwdj": {
+   "dev": null,
+   "checked": 1796920952185
+  },
+  "7TMdd2KNRCNGkP6zYwsixeoVVv65ju6fgsE7XUCNpump": {
+   "dev": null,
+   "checked": 1796950344421
+  },
+  "8Th1pfAACyBWu341D1QibtfDHsVp4SwFyf3MqAJypump": {
+   "dev": null,
+   "checked": 1796950344421
+  },
+  "Gqf1gRJkke2a9NzhfqKXTyPGWJBYZSuePGp6GJsLpump": {
+   "dev": null,
+   "checked": 1796950344421
+  },
+  "47akWosF86egd2QMgTQhVXmUuLr84KsTBVxX6FuUpump": {
+   "dev": null,
+   "checked": 1796950344421
+  },
+  "8ueRQ64UZD87biWjjG13xqKjDqy3RXPzyuxq1GdcUbG1": {
+   "dev": null,
+   "checked": 1796920952185
+  },
+  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
+   "dev": null,
+   "checked": 1796997040193
+  },
+  "AMJfXqpKuFWvjRELAn65LtVVbqnWUSaxoBkSE86Xpump": {
+   "dev": null,
+   "checked": 1797008036467
+  },
+  "51684rXJeYqCvb2hrDEM6DXbXqhkTWfu9yPxSim7Js6H": {
+   "dev": null,
+   "checked": 1797008036467
+  },
+  "F7wqAd5MHAtnUd8XyJUMziMyfGoLuiAkeFSMq77yeWBW": {
+   "dev": null,
+   "checked": 1797008036467
+  },
+  "BdThjDPmKcmD63rJEjyPAhHKjDpZrbKVdM8L5mWepump": {
+   "dev": null,
+   "checked": 1796950344421
+  },
+  "Con7iN54WYMP6E6agqU9SC37YN9Eao2y5vVhDjHSVxpc": {
+   "dev": null,
+   "checked": 1797026321411
+  },
+  "2MXZAGeu4kskSBzJWBE7iCXQoK3gC1uAzG56oMa8pump": {
+   "dev": null,
+   "checked": 1797008036467
+  },
+  "8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP": {
+   "dev": null,
+   "checked": 1797068279136
+  },
+  "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U": {
+   "dev": null,
+   "checked": 1797068279136
+  }
+ },
+ "dev_history": {},
+ "ath_lookup": {
+  "B5h4RHHrsF3mYkvYZ6qSXqcbqFmzrGkLaQeA8tzAwu2C": {
+   "checked": 1796920952185,
+   "nopump": true
+  },
+  "DKW6P61pcQ9rMh6B6LPLJUuU7f9UQBRr1VUbqQWfhwdj": {
+   "checked": 1796920952185,
+   "nopump": true
+  },
+  "8ueRQ64UZD87biWjjG13xqKjDqy3RXPzyuxq1GdcUbG1": {
+   "checked": 1796920952185,
+   "nopump": true
+  },
+  "Gqf1gRJkke2a9NzhfqKXTyPGWJBYZSuePGp6GJsLpump": {
+   "checked": 1796950344421,
+   "nopump": true
+  },
+  "47akWosF86egd2QMgTQhVXmUuLr84KsTBVxX6FuUpump": {
+   "checked": 1796950344421,
+   "nopump": true
+  },
+  "7TMdd2KNRCNGkP6zYwsixeoVVv65ju6fgsE7XUCNpump": {
+   "checked": 1796950344421,
+   "nopump": true
+  },
+  "8Th1pfAACyBWu341D1QibtfDHsVp4SwFyf3MqAJypump": {
+   "checked": 1796950344421,
+   "nopump": true
+  },
+  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "51684rXJeYqCvb2hrDEM6DXbXqhkTWfu9yPxSim7Js6H": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "F7wqAd5MHAtnUd8XyJUMziMyfGoLuiAkeFSMq77yeWBW": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "BdThjDPmKcmD63rJEjyPAhHKjDpZrbKVdM8L5mWepump": {
+   "checked": 1796977114487,
+   "nopump": true
+  },
+  "AMJfXqpKuFWvjRELAn65LtVVbqnWUSaxoBkSE86Xpump": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "Con7iN54WYMP6E6agqU9SC37YN9Eao2y5vVhDjHSVxpc": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "2MXZAGeu4kskSBzJWBE7iCXQoK3gC1uAzG56oMa8pump": {
+   "checked": 1797004840677,
+   "nopump": true
+  },
+  "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "8tyGBRbvCtom88dfb7Ta8ZGfX8AShbay9aCgUM9iDDU6": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "7w8S58eBQ8dGKApXzuna4z4MEok9EWy1WfDDn4FZpump": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "Cud1TtyfNA3QacjJh8jyDwErvBFp6TLZLuS8kXsApump": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "65fWxpz7i9nUH9KKqsCjMuXePioiEmJQ21CtXQ4Spump": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "6e97qpryGMH4Vpqrz8LdBMT6z5D9TEvRc6tAjPopzoHq": {
+   "checked": 1797057302166,
+   "nopump": true
+  },
+  "4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump": {
+   "checked": 1797057302166,
+   "nopump": true
+  }
+ },
+ "dev_profile": {},
+ "sol_usd": [
+  57.63556502969637,
+  1797068279136
+ ],
+ "antirug_log": [
+  {
+   "ca": "99MyMk7gwzvZekKntq3jTEDpENT2nNtWhafbkrbhpump",
+   "name": "CornyOnTheBob",
+   "symbol": "CORNYBOB",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 3428.0,
+   "ath": 80653.50560277875,
+   "fees": 18.0881,
+   "vol": 332549.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GPtY3WV6oyCXrBctwSLLbSKqT5tdMfNSwQjKbpv9pump",
+   "name": "High IQ Wojak",
+   "symbol": "HIGHIQ",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3279.08,
+   "ath": 8073.923184097167,
+   "fees": 0.2696,
+   "vol": 10210.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6bCPKJKAexQogkRhefUsPjzKtynGWHSrjto9pMhNW8Wb",
+   "name": "Tiktokers",
+   "symbol": "TIKTOKERS",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 176502.83,
+   "ath": 197076.0,
+   "fees": 0.0023,
+   "vol": 6.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5wRNycheAbuqufLjpYWaTUHqcKFK6jHXjEeBmNLppump",
+   "name": "Hama",
+   "symbol": "Hama",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 2523.0,
+   "ath": 113168.98730988434,
+   "fees": 19.1131,
+   "vol": 310998.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5ugTbTrE2Nc1uqX1pLkCJQACDwvz1QykAC3ySsApygqH",
+   "name": "TikTok",
+   "symbol": "抖音🔥",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 52019.74,
+   "ath": 76183.76992140744,
+   "fees": 0.0198,
+   "vol": 27711.0,
+   "jupiter": true
+  },
+  {
+   "ca": "G5nvGoboMq1D4pdxfCymZBmLRNyQuAoWndvmVXVrUCbf",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2093.0,
+   "ath": 534824.6733159513,
+   "fees": 0.9703,
+   "vol": 71694.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8fCjaqUYKDQFvjfFA4UvJ7Ymm6wNzFqhi8VJS3qor9Fh",
+   "name": "The King of Comedy",
+   "symbol": "Mr. Bean",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2080.0,
+   "ath": 398692.11189697013,
+   "fees": 0.9257,
+   "vol": 69987.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4PkokfEGUzxh1kmpunfdR75XkRCi67Bo9PKuuFAhecnL",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.05,
+   "ath": 149285.0,
+   "fees": 0.0609,
+   "vol": 4603.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HTBcSg9xXvmhkx7Vesh53yiFGvvq8YGUJVRmtzYGM7Mq",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2054.0,
+   "ath": 536550.1382109431,
+   "fees": 1.2228,
+   "vol": 75540.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CNACis7BuYkoWzbiKrNPykeJqz1VAMHCyXVH7yGPx8QJ",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.05,
+   "ath": 217702.0,
+   "fees": 0.0632,
+   "vol": 4245.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Ee6n87m4apnipHmegZB9TkcYERTXmX86xsjMKo6Npump",
+   "name": "State Property Cat",
+   "symbol": "SPC",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 3217.98,
+   "ath": 44106.647938339935,
+   "fees": 9.2816,
+   "vol": 144893.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DEARPip9NTe8Udx1iC4HGnesUYvbAUzM3TDqKJ6Hpump",
+   "name": "human",
+   "symbol": "human",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2116.0,
+   "ath": 121840.76521501108,
+   "fees": 1.3656,
+   "vol": 102330.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HGqeZWR9QMZDAsPyU8ixMURrb7d7ZqzDJ7ocK4r4qwU",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.05,
+   "ath": 406835.0,
+   "fees": 0.0604,
+   "vol": 4154.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HgskM93yBCQ3Xqqa1VjsGMcW5SieFwYwzJs5CP4p7JMA",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.05,
+   "ath": 145360.0,
+   "fees": 0.0589,
+   "vol": 4333.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BSY1RWTqn9B5Mys9ogNdZ5ap2T62M3hkKFDeAiWpump",
+   "name": "Andrew Cate",
+   "symbol": "CATE",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 3232.9,
+   "ath": 46169.60424635303,
+   "fees": 0.5021,
+   "vol": 19424.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CL3v8ptJCnNRkgsoYspTkuZ78BFmmLbzSC9AmJZFywiP",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2055.0,
+   "ath": 898538.1726897504,
+   "fees": 1.0702,
+   "vol": 116266.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7tweTogdr5K4Pp34CRfqPgU9x6MJgnAQcMGmF4ZYpump",
+   "name": "Oso",
+   "symbol": "Oso",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 2212.0,
+   "ath": 77980.38512143941,
+   "fees": 11.6542,
+   "vol": 232382.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FgCsrkx7Jy8QbxK1j25u8ajPft51QcZTV8VdiAzRpump",
+   "name": "Bikini Bottom",
+   "symbol": "BiBottom",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 13868.27,
+   "ath": 16081.643246718406,
+   "fees": 0.0016,
+   "vol": 295.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ZpmYmsQadhPYAWu1ygRx9KmgPzBHC4ssnLZ7m5vpump",
+   "name": "chronically on web ",
+   "symbol": "cow ",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 2530.0,
+   "ath": 49178.32279491018,
+   "fees": 11.347,
+   "vol": 192762.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3p4CpjEePpEdgmp3SSwBcJjuaGBt1wu29Zx3sw4WAD5N",
+   "name": "Jean Philanthrope Spirit Costume",
+   "symbol": "JEANSPIRIT",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3251.92,
+   "ath": 8314.2,
+   "fees": 0.1623,
+   "vol": 6494.0,
+   "jupiter": true
+  },
+  {
+   "ca": "k7dUWCVU938uRmnddhd9YMqaCJyf6XUcso44ncSpump",
+   "name": "AUGENT",
+   "symbol": "AUGENT",
+   "at": 1791458925839,
+   "why": [
+    "rug"
+   ],
+   "mc": 2383.0,
+   "ath": 52166.152550431114,
+   "fees": 14.1568,
+   "vol": 237016.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ph7P1omjdwmPAwSTN8qVJXYPum7Bb5uLHh57xjdpump",
+   "name": "AUGUNT",
+   "symbol": "Augent",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3251.4,
+   "ath": 7056.190861386721,
+   "fees": 0.124,
+   "vol": 5430.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Eautwcs1pKP3Q1kQj3LAQy57D7Ev9EYwd1VpRgRKspfB",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 120001.01,
+   "ath": 121449.89002102418,
+   "fees": 0.0044,
+   "vol": 1263.0,
+   "jupiter": true
+  },
+  {
+   "ca": "13UdHTBWQY9uDXTy4zcCAvg1sxvzsNLswQqoMByYpump",
+   "name": "Meowww",
+   "symbol": "Meowww",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3262.3,
+   "ath": 20775.421689624018,
+   "fees": 0.2344,
+   "vol": 15496.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D85765XoEPaTzqwSrmiJA7TGGpp3Lx86xRPgqbJpump",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2070.0,
+   "ath": 376821.40412738424,
+   "fees": 1.0707,
+   "vol": 56904.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9mZPp3WkvSZCibMW25i5HMD1wENspR8NyaJ6UJ3nBAGS",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 34494.42,
+   "ath": 34494.42,
+   "fees": 0.0,
+   "vol": 1.0,
+   "jupiter": true
+  },
+  {
+   "ca": "bosRwqU4LhgCrmGVW1EY531expAtjpbhGtqG1bNpump",
+   "name": "FakeCat",
+   "symbol": "FakeCat",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3214.45,
+   "ath": 12856.356809708988,
+   "fees": 0.3144,
+   "vol": 17673.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4SebowjnWyHmsgVWKRi3wjynxtoVa7rsbYJDXgXN7bgt",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2043.0,
+   "ath": 1115964.0,
+   "fees": 1.1063,
+   "vol": 127660.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6YnMT5Y9ND8CTC3kptrvqVCrNohoAhwyXZJUpz2MBAGS",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791458925839,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 34491.41,
+   "ath": 34494.80783193503,
+   "fees": 0.0,
+   "vol": 1.0,
+   "jupiter": true
+  },
+  {
+   "ca": "bi2n8JRnMYh61RQNDiSCNyxv4NdypwpCZcLvBnEpump",
+   "name": "girls",
+   "symbol": "girls",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3213.58,
+   "ath": 13104.661580044773,
+   "fees": 0.3583,
+   "vol": 19630.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Wn4eyqchSDzPzhfZHU5cajB5GDzUsfE3LV3yoTMpump",
+   "name": "echoes of creation",
+   "symbol": "eoc",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3210.81,
+   "ath": 10045.491331899708,
+   "fees": 0.135,
+   "vol": 5867.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HPoU7MP3GkNouZnyieqjWqN8oYUKSiBPHjqiNCbppump",
+   "name": "MrFlex",
+   "symbol": "MrFlex",
+   "at": 1791458925839,
+   "why": [
+    "wash"
+   ],
+   "mc": 3212.77,
+   "ath": 9164.836837325234,
+   "fees": 0.1436,
+   "vol": 5486.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2oNoraZ4nA7BqB9bXew46ppaJWvQqUv8APZvPeivdeW1",
+   "name": "Haaland The Meme King",
+   "symbol": "Haaland",
+   "at": 1791458925839,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2065.0,
+   "ath": 670551.4953557823,
+   "fees": 1.1249,
+   "vol": 101910.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3Zr3pTWfxiDt8hpHiPpsxp7v8KdPPpqLTSPHtkMzpump",
+   "name": "Gary The Goose",
+   "symbol": "GARY",
+   "at": 1791459794194,
+   "why": [
+    "wash"
+   ],
+   "mc": 3164.72,
+   "ath": 6821.224375008792,
+   "fees": 0.1471,
+   "vol": 5573.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6oe8kXqVi5SNUwfqNE1YSURg8DyboWRqtU5PwXUN3qjm",
+   "name": "Tiktok",
+   "symbol": "Tiktok",
+   "at": 1791467015334,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 56905.75,
+   "ath": 226248.3208327912,
+   "fees": 0.0146,
+   "vol": 36812.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7N8oGW2PjcS22SvggbUua7qguoB5ZZTrYxaCVr8PhFuA",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791469461325,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 235362.0,
+   "ath": 357350.74828750035,
+   "fees": 0.856,
+   "vol": 32149.0,
+   "jupiter": true
+  },
+  {
+   "ca": "kSRaNEnegwrYeaKFXZjofFYjnbqdwqLFLqmeEXEpump",
+   "name": "Ethans Clubhouse",
+   "symbol": "Clubhouse",
+   "at": 1791475675310,
+   "why": [
+    "wash"
+   ],
+   "mc": 3257.5,
+   "ath": 6505.333636982597,
+   "fees": 0.1945,
+   "vol": 7039.0,
+   "jupiter": true
+  },
+  {
+   "ca": "kSRaNEnegwrYeaKFXZjofFYjnbqdwqLFLqmeEXEpump",
+   "name": "Ethans Clubhouse",
+   "symbol": "Clubhouse",
+   "at": 1791478007720,
+   "why": [
+    "wash"
+   ],
+   "mc": 3257.5,
+   "ath": 6505.333636982597,
+   "fees": 0.1945,
+   "vol": 7039.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9bAyGmSUgnpH3akqyNptTX3UPQoVA6Rx2MhJ83yspump",
+   "name": "Grand Theft Israel 6",
+   "symbol": "GTI 6",
+   "at": 1791478007720,
+   "why": [
+    "wash"
+   ],
+   "mc": 16062.65,
+   "ath": 16544.705253655404,
+   "fees": 0.6354,
+   "vol": 26304.0,
+   "jupiter": true
+  },
+  {
+   "ca": "78RC2amNZmxdQu1uXMdpCvcquW7AnrKaLXHAWoepump",
+   "name": "Goy Theft Auto 6",
+   "symbol": "GTA6",
+   "at": 1791479348134,
+   "why": [
+    "wash"
+   ],
+   "mc": 5742.36,
+   "ath": 7002.330924439489,
+   "fees": 0.1774,
+   "vol": 6801.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FkkBSxghejgPhfjDALCd8bkJ1fJ43Xmt3Cqfix7bpump",
+   "name": "State Property Cat",
+   "symbol": "SPC",
+   "at": 1791480240718,
+   "why": [
+    "wash"
+   ],
+   "mc": 3250.23,
+   "ath": 10504.899434547155,
+   "fees": 0.1706,
+   "vol": 6039.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FkkBSxghejgPhfjDALCd8bkJ1fJ43Xmt3Cqfix7bpump",
+   "name": "State Property Cat",
+   "symbol": "SPC",
+   "at": 1791481642148,
+   "why": [
+    "wash"
+   ],
+   "mc": 3250.23,
+   "ath": 10504.899434547155,
+   "fees": 0.1706,
+   "vol": 6039.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FkkBSxghejgPhfjDALCd8bkJ1fJ43Xmt3Cqfix7bpump",
+   "name": "State Property Cat",
+   "symbol": "SPC",
+   "at": 1791482977988,
+   "why": [
+    "wash"
+   ],
+   "mc": 3250.23,
+   "ath": 10504.899434547155,
+   "fees": 0.1706,
+   "vol": 6039.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5EnBum1QT6oL5QygiEyonXt2FFhcrdCdZoc9UPcnpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791485696017,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.2330361273739412e-10,
+   "ath": 83204.0,
+   "fees": 0.0029,
+   "vol": 138.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CXzA2Eynd6JqKxpNhgoXhTmFAHA9uz7FuMJBQGvtEdsN",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791486604790,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 20745.0,
+   "ath": 20745.0,
+   "fees": 0.0098,
+   "vol": 78716.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8akrSdRWLwhRHNNLW3Bk1D1eXPtURxJkgrXHD37Nb1VP",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791486604790,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 11685.0,
+   "ath": 11685.0,
+   "fees": 0.0008,
+   "vol": 1154.0,
+   "jupiter": true
+  },
+  {
+   "ca": "37CBDD7Qj3ANk3zyRabqC17tkWbksyJgR6YPFE1ChF2V",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487494454,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 24720.0,
+   "ath": 24720.0,
+   "fees": 0.0048,
+   "vol": 199962.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2UWoxvRrgsQxyrF3PFfNaTaMSGyKn1D3Su7DUzeuH9sE",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487494454,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 48818.4,
+   "ath": 97314.4280435205,
+   "fees": 0.0138,
+   "vol": 19931.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D1L7pxTtoWeReEYEpmesfd6toUGJAi4LuZLprtyqpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487494454,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.2492816375083484e-10,
+   "ath": 84360.0,
+   "fees": 0.0027,
+   "vol": 161.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2e8ZJBkzbrNevUyDKdTczQYveJxbf4fuJsYAuY4Gmoon",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487494454,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.2468618723939556e-10,
+   "ath": 86458.0,
+   "fees": 0.0041,
+   "vol": 323.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6zEBsGGaPm5y6cQMKUDy5LuyG9J4tGpNKU8MhYvCiu2q",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 48741.06,
+   "ath": 51831.345576411026,
+   "fees": 0.005,
+   "vol": 7936.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FHrwGANtWcuNt1ApoWcJatR27WmBKHQY8aC4QruiLoz8",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 48752.46,
+   "ath": 166186.9281520956,
+   "fees": 0.0248,
+   "vol": 33219.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9bSoLFQANL5GURxdsZi1YYeeRbroHVei5DnPS7AZpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.248362815727179e-10,
+   "ath": 44257.0,
+   "fees": 0.0059,
+   "vol": 569.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ANrpgQtMStF9f3hjD89XREMXHYXCgcjrDUXyWgSu9P6y",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 49005.84,
+   "ath": 81765.87070570841,
+   "fees": 0.0133,
+   "vol": 17697.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4vGQ9VjfSoA48LjbZ3u6UuFxESyTqjaYuhKcKPWqQdTY",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 49002.82,
+   "ath": 61597.21217290249,
+   "fees": 0.0073,
+   "vol": 7930.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2o6YcsRtLnFwHWqMdzyKyMWRZyk5X76NnswYQraYh1uA",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 20516.0,
+   "ath": 20516.0,
+   "fees": 0.0088,
+   "vol": 241929.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6GoyXyEKWeaydV5jTfexNfTiJ4C7WoN1arX4PkKXh2ty",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 39414.37,
+   "ath": 41492.78,
+   "fees": 0.0045,
+   "vol": 6018.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FctLadAqRRq2tpMYyiRY86KvoN3LARjXTCdMU156aUe1",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791487967917,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 48505.05,
+   "ath": 48505.05,
+   "fees": 0.004,
+   "vol": 4986.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4DMdaaAm5NSQrdykpHLm2mE7ZQ6QV3C3fUF1ZRFC36HR",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488425071,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 1673068.0,
+   "ath": 1673068.0,
+   "fees": 0.0099,
+   "vol": 401018.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Hsf4r2rGizoUgBY4Kp2Nukp6XnGVTHZX3tPQv5TAPia3",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488425071,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.0628429358163595e-10,
+   "ath": 86686.0,
+   "fees": 0.0096,
+   "vol": 2393.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AkZ95nYoTriG7scFGAHtc1UMmPRUQq3aqDPoZ9yuBAGS",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488425071,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.2581322571332787e-10,
+   "ath": 43225.0,
+   "fees": 0.0035,
+   "vol": 189.0,
+   "jupiter": true
+  },
+  {
+   "ca": "71n7wyZjcdjRF3tSmYYG2fH1T2vdCEKx2pdEz2oM4EAc",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488425071,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 48415.73,
+   "ath": 48415.73,
+   "fees": 0.006,
+   "vol": 6332.0,
+   "jupiter": true
+  },
+  {
+   "ca": "EXA8DX97Z6mtbaWFnYdKbioAsv9ZB6XcpHTLdciNBVH9",
+   "name": "1000x Coin",
+   "symbol": "1000x",
+   "at": 1791488425071,
+   "why": [
+    "wash"
+   ],
+   "mc": 3207.51408113397,
+   "ath": 12101.85254839941,
+   "fees": 0.0469,
+   "vol": 6011.0,
+   "jupiter": true
+  },
+  {
+   "ca": "EGgwZU3SEgT3ggdceMnksFBymRibCtv2owi3RD7fbJGG",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 4476593.0,
+   "ath": 4742123.0,
+   "fees": 0.0174,
+   "vol": 739016.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D4R1bGWUeXfvcd1HjX9Fpicw8yc9jgdpho26zFr6pump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "rug"
+   ],
+   "mc": null,
+   "ath": 88863.0,
+   "fees": 0.0091,
+   "vol": 812.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FBQLJmNFkrh2KquR99Hd6ynQAAkFXztsViFCWbxKWyAW",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "rug"
+   ],
+   "mc": null,
+   "ath": 52041.0,
+   "fees": 0.014,
+   "vol": 1308.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CvR3rpjydxzdAZHFffZviPCbDMbhqMBhRsnHTAWa5msi",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 37263.0,
+   "ath": 37263.0,
+   "fees": 0.002,
+   "vol": 21448.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H9fNwQs49pB9DPRx7AkhQhykAKPxNs9FFPYWNAFqMSG",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 75227.0,
+   "ath": 75227.0,
+   "fees": 0.0151,
+   "vol": 775738.0,
+   "jupiter": true
+  },
+  {
+   "ca": "65Zgm1qLuTbp3rRSrU9URH8WPTdeoWR5SiYymV7tpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791488881596,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 2406.4715977980272,
+   "ath": 5170.159184490942,
+   "fees": 0.1729,
+   "vol": 21119.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FY65bBrb1sJGCHLdbDGfYxjhatLmZ7WQ6FRSdY7Jpump",
+   "name": "TikTok Cat",
+   "symbol": "CAT",
+   "at": 1791489388339,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 386.17132546979957,
+   "ath": 3301.7768382461286,
+   "fees": 0.0231,
+   "vol": 1131.0,
+   "jupiter": true
+  },
+  {
+   "ca": "rSJmvv93cJawQkhkqhKnvKQMFUVm4Z9bekP8SiLpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791489388339,
+   "why": [
+    "rug"
+   ],
+   "mc": null,
+   "ath": 87783.0,
+   "fees": 0.0072,
+   "vol": 813.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4MBxi8rXz5eVu4nc16B4NwRUstW864Ztf3iD56Wi1LEk",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791489388339,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 1674893.0,
+   "ath": 1674893.0,
+   "fees": 0.0065,
+   "vol": 303065.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H33EFjVPMWQqYpbV4gr2Cqn6D3YAaSzGDRtCCb5fpump",
+   "name": "Clapping Cat",
+   "symbol": "ClapCat",
+   "at": 1791489844498,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 3987.849486673336,
+   "ath": 4876.804311069253,
+   "fees": 0.3512,
+   "vol": 7773.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H3rivCoMTiWbD1MzqJ4XhxgTT3EEAVbjiKcAQap8pump",
+   "name": "Tiktok Tako",
+   "symbol": "Tako",
+   "at": 1791490298734,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 11203.837270880658,
+   "ath": 11203.837270880658,
+   "fees": 0.1353,
+   "vol": 4328.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H33EFjVPMWQqYpbV4gr2Cqn6D3YAaSzGDRtCCb5fpump",
+   "name": "Clapping Cat",
+   "symbol": "ClapCat",
+   "at": 1791490745690,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 3987.849486673336,
+   "ath": 4876.804311069253,
+   "fees": 0.3584,
+   "vol": 9774.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9LCo4gPyM7ELz8BFZH7z2sKrNgvx37cVqmEuvXsWNXwT",
+   "name": "Tiktok Made Me Buy It",
+   "symbol": "BUY",
+   "at": 1791490745690,
+   "why": [
+    "wash"
+   ],
+   "mc": 41576.15063264931,
+   "ath": 64203.34170113417,
+   "fees": 2.8373,
+   "vol": 103756.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H3rivCoMTiWbD1MzqJ4XhxgTT3EEAVbjiKcAQap8pump",
+   "name": "Tiktok Tako",
+   "symbol": "Tako",
+   "at": 1791492092702,
+   "why": [
+    "wash"
+   ],
+   "mc": 11203.837270880658,
+   "ath": 11203.837270880658,
+   "fees": 0.1713,
+   "vol": 6606.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2fLeop6ANo5gmszHzqVNeAx8CNckWsHp76s6zZWLpump",
+   "name": "Clockwork Orange",
+   "symbol": "Orange",
+   "at": 1791492543342,
+   "why": [
+    "wash"
+   ],
+   "mc": 3064.86,
+   "ath": 5546.157229240612,
+   "fees": 0.3413,
+   "vol": 13280.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Cp1hr6dc9Zkp9KKuD8yG9kretudDrVtneLfkRb7o7kBj",
+   "name": "#CRYPTO",
+   "symbol": "#CRYPTO",
+   "at": 1791493055696,
+   "why": [
+    "wash"
+   ],
+   "mc": 4875.401846013791,
+   "ath": 7481.017748070149,
+   "fees": 0.1375,
+   "vol": 5053.0,
+   "jupiter": true
+  },
+  {
+   "ca": "57xu971ktW6Phw8USFxBUrcZpSgWhq7HC21URr5gpump",
+   "name": "Jean Phil",
+   "symbol": "JEANPHIL",
+   "at": 1791494390925,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 24309.66410230908,
+   "ath": 25569.820391003774,
+   "fees": 0.5644,
+   "vol": 17525.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AUxWEUsfEaQYecBWNEwchvd3rC7gDcvRR4CrZirGpump",
+   "name": "Kangaroo Tok",
+   "symbol": "KANGAROO",
+   "at": 1791494390925,
+   "why": [
+    "wash"
+   ],
+   "mc": 3073.25,
+   "ath": 5780.544535766533,
+   "fees": 0.1359,
+   "vol": 5358.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FNVpZVEh9hMKgFtyyEw981riddrkg1NkKBmdjyoJ6SKQ",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791497119364,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 372937.0,
+   "ath": 380291.3930160043,
+   "fees": 0.921,
+   "vol": 26116.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B82Ro3D3rNwYRHVNyVZF7ALPbXyvA4ZpA9kA8dLHFJTq",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791499848480,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 43087.84,
+   "ath": 45312.547692678236,
+   "fees": 0.004,
+   "vol": 2941.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2fRNsk65Gzx5hMNQDvuGYSxbVygdZiAe2UwmkwnVpump",
+   "name": "TikTok dog",
+   "symbol": "tok",
+   "at": 1791500796845,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 143250.0,
+   "ath": 153380.75427791875,
+   "fees": 0.0771,
+   "vol": 136664.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AnK7YockCdD2HRYjCoRJ86ypd3niRfzU1kLV7kGtpump",
+   "name": "TIKTOK GALAXY",
+   "symbol": "GALAXY",
+   "at": 1791501237666,
+   "why": [
+    "wash"
+   ],
+   "mc": 3044.46,
+   "ath": 9163.188907455233,
+   "fees": 0.1113,
+   "vol": 5102.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HZuFyF6GeropRDRkb7q1FosUijumPpLh3sDLYaL1M5Qf",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791503459166,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 54137.44,
+   "ath": 54875.39170650338,
+   "fees": 0.0046,
+   "vol": 7640.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8gKuqP5BadKAnZLyxdBfyetvHrVvwfrVpsHfDjSpwnwg",
+   "name": "Lucky Leaf",
+   "symbol": "Leaf",
+   "at": 1791503459166,
+   "why": [
+    "wash"
+   ],
+   "mc": 5600.73,
+   "ath": 5870.4993205613455,
+   "fees": 0.1185,
+   "vol": 5431.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9LCo4gPyM7ELz8BFZH7z2sKrNgvx37cVqmEuvXsWNXwT",
+   "name": "Tiktok Made Me Buy It",
+   "symbol": "BUY",
+   "at": 1791542884891,
+   "why": [
+    "wash"
+   ],
+   "mc": 9168.802785168626,
+   "ath": 64203.34170113417,
+   "fees": 3.5894,
+   "vol": 131119.0,
+   "jupiter": true
+  },
+  {
+   "ca": "58AjqoVv6i3V5T2R9BRe9uNzA4hXRtnUCJAtpmb895Ma",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791542884891,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 118196.23,
+   "ath": 121044.30165844232,
+   "fees": 0.0074,
+   "vol": 1213.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9LCo4gPyM7ELz8BFZH7z2sKrNgvx37cVqmEuvXsWNXwT",
+   "name": "Tiktok Made Me Buy It",
+   "symbol": "BUY",
+   "at": 1791543790535,
+   "why": [
+    "wash"
+   ],
+   "mc": 9168.802785168626,
+   "ath": 64203.34170113417,
+   "fees": 3.5901,
+   "vol": 131307.0,
+   "jupiter": true
+  },
+  {
+   "ca": "38Ezc9mbrqmpbK8za8q4KpGhqDGd3xMfXzwfCuPTpump",
+   "name": "CAT CLAP",
+   "symbol": "CATCLAP",
+   "at": 1791543790535,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 3481.0,
+   "ath": 136742.83450658203,
+   "fees": 2.1206,
+   "vol": 103322.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FDo84QyBpr57wSDLGxXUFYAmjK6Zd9MXw5QkKaZX2q6n",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791547653787,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 117191.26,
+   "ath": 117191.26,
+   "fees": 0.0227,
+   "vol": 1200.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HJgCbJ2rUDUpd3WPhrno8KdT7DZ392G75oomHjYpump",
+   "name": "Reserve Currency of Socialcom",
+   "symbol": "RCSC",
+   "at": 1791550614590,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 1010208.0,
+   "ath": 1012860.1423003294,
+   "fees": 0.4259,
+   "vol": 55900.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9LCo4gPyM7ELz8BFZH7z2sKrNgvx37cVqmEuvXsWNXwT",
+   "name": "Tiktok Made Me Buy It",
+   "symbol": "BUY",
+   "at": 1791552806917,
+   "why": [
+    "wash"
+   ],
+   "mc": 2100.1631888958314,
+   "ath": 64203.34170113417,
+   "fees": 3.592,
+   "vol": 131639.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7pAzSwxR1ok1iWN4E1LoCnwnQxmWzm3PSiP4nxcUpump",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791553226300,
+   "why": [
+    "wash"
+   ],
+   "mc": 3111.087034490627,
+   "ath": 11541.81128342848,
+   "fees": 0.0698,
+   "vol": 6082.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Avcqb9cbyoPZVHz7dk6SRkq5NdgR8FmHST35r7cgpump",
+   "name": "DramaWave",
+   "symbol": "DRAMA",
+   "at": 1791553671556,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 15759.01,
+   "ath": 30746.061124892385,
+   "fees": 0.0073,
+   "vol": 1176.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Dmi3tC2WQJPsMMMXHLdyYnZqebbXoFFrzJdKRj3Npump",
+   "name": "SQUISHY",
+   "symbol": "SQUISHY",
+   "at": 1791554095494,
+   "why": [
+    "wash"
+   ],
+   "mc": 943.44,
+   "ath": 5420.994742062219,
+   "fees": 0.0467,
+   "vol": 6686.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Avcqb9cbyoPZVHz7dk6SRkq5NdgR8FmHST35r7cgpump",
+   "name": "DramaWave",
+   "symbol": "DRAMA",
+   "at": 1791554530462,
+   "why": [
+    "rug"
+   ],
+   "mc": 1077.64,
+   "ath": 30746.061124892385,
+   "fees": 0.0127,
+   "vol": 1747.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9LCo4gPyM7ELz8BFZH7z2sKrNgvx37cVqmEuvXsWNXwT",
+   "name": "Tiktok Made Me Buy It",
+   "symbol": "BUY",
+   "at": 1791556700626,
+   "why": [
+    "wash"
+   ],
+   "mc": 2100.1631888958314,
+   "ath": 64203.34170113417,
+   "fees": 3.5966,
+   "vol": 132157.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DqPL3Dm99XW12pQb7tQVJUngzzzkGS2wNPR1WPTibbkk",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791556700626,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 408701.0,
+   "ath": 410363.30012809223,
+   "fees": 0.8586,
+   "vol": 27634.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8duEr3NNBxb7xpXZmF84Cir9M4maLzcdjzEyzvwG7ymo",
+   "name": "GopherCoin",
+   "symbol": "GOPHER",
+   "at": 1791557135187,
+   "why": [
+    "wash"
+   ],
+   "mc": 3394.04,
+   "ath": 8135.029836663361,
+   "fees": 0.0935,
+   "vol": 6552.0,
+   "jupiter": true
+  },
+  {
+   "ca": "J8N7hjkw5nm8gfs1Poy5y4PGsxw9UhEn3naLVpj2pump",
+   "name": "MuskratCoin",
+   "symbol": "Muskrat",
+   "at": 1791557135187,
+   "why": [
+    "wash"
+   ],
+   "mc": 3080.36,
+   "ath": 10977.56328370365,
+   "fees": 0.296,
+   "vol": 10977.0,
+   "jupiter": true
+  },
+  {
+   "ca": "U3yTgdSF6ViYJWvGxcAYaWoK3qAwdKF6RPQgTBvpump",
+   "name": "Beavercoin",
+   "symbol": "BEAVER",
+   "at": 1791557979787,
+   "why": [
+    "wash"
+   ],
+   "mc": 3082.36,
+   "ath": 9425.00302116882,
+   "fees": 0.4217,
+   "vol": 15455.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BSdNVzdJNNVLvxQnnquLpGaC25vkoofMzMBS7WDw4zJs",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791558889380,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 360275.0,
+   "ath": 398851.9153240938,
+   "fees": 0.8635,
+   "vol": 29356.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8Ay16b69QA4vRoGry4sG6HvgnkZfAPBsLPkEEEkppump",
+   "name": "JADE ORLHABIT ",
+   "symbol": "JADE",
+   "at": 1791561023482,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 19369.669559733145,
+   "ath": 22063.459872763855,
+   "fees": 0.0785,
+   "vol": 9662.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7LyFe93dTQbmC9P54S4xSbs5W27mobbmZG5FBMDCpump",
+   "name": "NexFundAI",
+   "symbol": "NEXF",
+   "at": 1791562341393,
+   "why": [
+    "wash"
+   ],
+   "mc": 3070.85,
+   "ath": 12203.378366230394,
+   "fees": 0.3067,
+   "vol": 13703.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8DRXUB8gJnLzwUoQYX1hJwuWaqws3zK9yq5pTBdHpump",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791568037633,
+   "why": [
+    "wash"
+   ],
+   "mc": 3073.95,
+   "ath": 20401.867374820707,
+   "fees": 0.0969,
+   "vol": 9590.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7VoqK5UbhBc4tDVMgt13aHJU4HiVdu2RaXXuGCoWniUN",
+   "name": "Starlink Memeboard",
+   "symbol": "Memeboard",
+   "at": 1791568458661,
+   "why": [
+    "wash"
+   ],
+   "mc": 3407.4470017785247,
+   "ath": 6725.594231537958,
+   "fees": 0.1271,
+   "vol": 6762.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HQwXnmXScN7aP1kuJtgFist4Qgcj7hMKdzxx2ATp72Fq",
+   "name": "Lucky Duck",
+   "symbol": "DUCK",
+   "at": 1791568889089,
+   "why": [
+    "wash"
+   ],
+   "mc": 3363.07,
+   "ath": 7542.63151878345,
+   "fees": 0.062,
+   "vol": 5129.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GDHtDjQBa9LADaTauSWBLEcCkPd9wkvmxNfvDDYkpump",
+   "name": "MuskratCoin",
+   "symbol": "Muskrat",
+   "at": 1791570166135,
+   "why": [
+    "wash"
+   ],
+   "mc": 3109.22,
+   "ath": 5030.227673058818,
+   "fees": 0.3184,
+   "vol": 16746.0,
+   "jupiter": true
+  },
+  {
+   "ca": "JBy2HcHLpwReDDUrVNU2XRBpw71iUZKRBC42GBCr45Lb",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791570166135,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 395484.0,
+   "ath": 401877.44398228667,
+   "fees": 0.8589,
+   "vol": 27457.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HucmmrMZjbheehuZgw7spCb6gMj8ovxhCBfGtTQapump",
+   "name": "Starlink Beaver",
+   "symbol": "BEAVER",
+   "at": 1791572317393,
+   "why": [
+    "wash"
+   ],
+   "mc": 3175.64,
+   "ath": 24172.39955905791,
+   "fees": 0.2418,
+   "vol": 15001.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AY48kQrqHWD8U6n2FvAAngQ3SbZtHBznoYzszZKnpump",
+   "name": "Starlink Beaver",
+   "symbol": "BEAVER",
+   "at": 1791572317393,
+   "why": [
+    "wash"
+   ],
+   "mc": 3353.61,
+   "ath": 24815.34792413935,
+   "fees": 0.1585,
+   "vol": 8806.0,
+   "jupiter": true
+  },
+  {
+   "ca": "1GFxFCqMuNDtSRSkho5dv2aM51Woyxt3BtFjvRdpump",
+   "name": "Tiktok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791572740720,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 12291.24,
+   "ath": 16316.403690579145,
+   "fees": 0.2996,
+   "vol": 7367.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Cenm9xYRdVXXjLUbUkqwWDYMLh4dtB4J5Ttjh6W9pump",
+   "name": "Starlink Beaver",
+   "symbol": "BEAVER",
+   "at": 1791572740720,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 24513.42,
+   "ath": 41412.94003075516,
+   "fees": 0.1558,
+   "vol": 11159.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ZZgxAwhU82TVWDgqFqVRNCBaqtseKX3SSX6eQaFpump",
+   "name": "Mr Lean",
+   "symbol": "MRLEAN",
+   "at": 1791574028429,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 277086.0,
+   "ath": 287476.4951257592,
+   "fees": 0.4043,
+   "vol": 22846.0,
+   "jupiter": true
+  },
+  {
+   "ca": "arpap2g1esVbZmndRBktvsm9215gjeEoSiWk8ohpump",
+   "name": "Mr Lean",
+   "symbol": "MRLEAN",
+   "at": 1791574028429,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 215247.0,
+   "ath": 310193.40923508967,
+   "fees": 0.5222,
+   "vol": 29803.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5EEYt7uHDbxoSwdMn3r7HUa8zwbo8EW1T4qhnRRgSxFn",
+   "name": "tiktok.lol",
+   "symbol": "TIKTOKPAD",
+   "at": 1791577895882,
+   "why": [
+    "wash"
+   ],
+   "mc": 1035.34,
+   "ath": 15660.052098502261,
+   "fees": 0.0096,
+   "vol": 15541.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6JWxdxZy4LwQYKzsvbDXDKTWEUzEYCgJBUqWaAQGZGEB",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791577895882,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 150641.0,
+   "ath": 150641.0,
+   "fees": 0.2064,
+   "vol": 18659598.0,
+   "jupiter": true
+  },
+  {
+   "ca": "QN1VRDtvGzhXVeUFQAkMd3TvNt6Fmd83NZ2zu9EMZyX",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791577895882,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 804128.0,
+   "ath": 804128.0,
+   "fees": 0.0003,
+   "vol": 3024.0,
+   "jupiter": true
+  },
+  {
+   "ca": "J72RRSpUr18QseQuWqKi5tahANBUYD439Kun3GPvpump",
+   "name": "Tiktok Coin",
+   "symbol": "Tiktok",
+   "at": 1791578339673,
+   "why": [
+    "wash"
+   ],
+   "mc": 3062.07,
+   "ath": 36686.203475486785,
+   "fees": 1.3364,
+   "vol": 50164.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7Rv5RYuHjDXE6PTH9NGJ1NyXiRtXiyjmysKEbK4d9onr",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791578761915,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 2603662.0,
+   "ath": 2603662.0,
+   "fees": 0.0226,
+   "vol": 1013692.0,
+   "jupiter": true
+  },
+  {
+   "ca": "52wQ7ymuAQSEFcFG7bH3F19TTE2MYsy1YdJnDdxSpump",
+   "name": "Bill-Smith-Prince",
+   "symbol": "BILLSMITH",
+   "at": 1791579199310,
+   "why": [
+    "wash"
+   ],
+   "mc": 194534.0,
+   "ath": 196982.4106965404,
+   "fees": 9.8316,
+   "vol": 357526.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4MBh1MmUqEjKHM6R3cKdQKd99ohZXfWttZb13LLYKr2M",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791580049250,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 2779685.0,
+   "ath": 2779685.0,
+   "fees": 0.0202,
+   "vol": 994332.0,
+   "jupiter": true
+  },
+  {
+   "ca": "J8MstGtUGLWUYJiXgJHPJGxER22GNgMJV5V2y3AinihJ",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791580049250,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 2963505.0,
+   "ath": 2963505.0,
+   "fees": 0.0127,
+   "vol": 632628.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8SieNfFoq6UfHAuuBzzLVkJzk5tSMRtRg6KbA62n1dAA",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791582188665,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 423082.0,
+   "ath": 427833.49297527346,
+   "fees": 0.8659,
+   "vol": 27651.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GXaGYvgWufVBZ1DTibpoxpd2CTiXryZ5TebkckB5pump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791582188665,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 1992.0,
+   "ath": 3510780.1425319333,
+   "fees": 1.443,
+   "vol": 246453.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6YpLYWJa93VXd4SSFoRSViHAb98J15Qdz9jgVde3pump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791582188665,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 1961.0,
+   "ath": 1466525.2410546083,
+   "fees": 1.2117,
+   "vol": 139484.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DgmjkKBVypVYefvHH8Uf9qEwu4GYx7pEEF6ZXdJ9dFF6",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791583041833,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 1980.0,
+   "ath": 797429.3659310284,
+   "fees": 1.1735,
+   "vol": 99605.0,
+   "jupiter": true
+  },
+  {
+   "ca": "52wQ7ymuAQSEFcFG7bH3F19TTE2MYsy1YdJnDdxSpump",
+   "name": "Bill-Smith-Prince",
+   "symbol": "BILLSMITH",
+   "at": 1791583464686,
+   "why": [
+    "wash"
+   ],
+   "mc": 19930.0,
+   "ath": 213009.56482611422,
+   "fees": 11.4003,
+   "vol": 423024.0,
+   "jupiter": true
+  },
+  {
+   "ca": "s2vPe7krwXtrtZTiDBx246mrtEwiByUWhbGSX3upump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791583464686,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2019.0,
+   "ath": 367358.37860243395,
+   "fees": 1.0862,
+   "vol": 61947.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9YwxcdBFPeQzYnsuoefZooAgu1zH9t7izQ4tSruf5TPH",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791585577935,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 1933.0,
+   "ath": 504351.6394901567,
+   "fees": 1.0812,
+   "vol": 62176.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DZ6Q25aaSMouxURPHr1zfffHwkDEHPsnCcLPhu2Cpump",
+   "name": "Swimothy The Crocodile",
+   "symbol": "SWIMOTHY",
+   "at": 1791586018453,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 10641.790935731986,
+   "ath": 10641.790935731986,
+   "fees": 0.0472,
+   "vol": 2628.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2Z8EnniueJHJ5CcKuFzVVTQ5KxEtjNxUGefDFTbrpump",
+   "name": "Cao Zhen",
+   "symbol": "CZ",
+   "at": 1791586018453,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 372275.0,
+   "ath": 395333.96880694205,
+   "fees": 0.8954,
+   "vol": 36793.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ETWSKDohJ4qAJ48przXX5zFoRtaTEcyhyjmL6qJXWwqH",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791586441325,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2020.0,
+   "ath": 402920.6534610869,
+   "fees": 1.0475,
+   "vol": 81927.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DZ6Q25aaSMouxURPHr1zfffHwkDEHPsnCcLPhu2Cpump",
+   "name": "Swimothy The Crocodile",
+   "symbol": "SWIMOTHY",
+   "at": 1791589032462,
+   "why": [
+    "wash"
+   ],
+   "mc": 10610.12685209415,
+   "ath": 20478.670216639646,
+   "fees": 0.6104,
+   "vol": 22219.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8gw5Sq38CHUFQeJCo2C7jdWEuzw9sWyiDHtHgpHQpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791594085512,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 9801.0,
+   "ath": 549050.383440629,
+   "fees": 0.9892,
+   "vol": 77879.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3d91843KdiYsEB79paGrkQUVmDY66sQbtNzR3bn4pump",
+   "name": "BeatboxCat",
+   "symbol": "BeatboxCat",
+   "at": 1791597330358,
+   "why": [
+    "wash"
+   ],
+   "mc": 3059.27,
+   "ath": 8896.674267720517,
+   "fees": 0.1357,
+   "vol": 5003.0,
+   "jupiter": true
+  },
+  {
+   "ca": "xGh6YJmn8ygahpNArKrFA72nzSNEaX4qyYHJexYpump",
+   "name": "CLAPPING CAT",
+   "symbol": "CCAT",
+   "at": 1791599152625,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 52955.0,
+   "ath": 64437.00380748295,
+   "fees": 1.1239,
+   "vol": 46147.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3aTDysXH38ufrgtbHBZkZsKJPfdS7YvTzzQqvWXmpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791600886354,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 1950.0,
+   "ath": 468229.1056645404,
+   "fees": 1.0095,
+   "vol": 71790.0,
+   "jupiter": true
+  },
+  {
+   "ca": "PS88MitFtGtaaj2RbeCvUSgcwvV2KDkB5P39w6ppump",
+   "name": "Disc dog",
+   "symbol": "DiscDog",
+   "at": 1791602777955,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 45057.12,
+   "ath": 80304.14672738784,
+   "fees": 1.2656,
+   "vol": 64867.0,
+   "jupiter": true
+  },
+  {
+   "ca": "yrxWGtPwb2BXJTYiQZYidZwPw14QEBGocqnnyp4pump",
+   "name": "Huggy Wuggy",
+   "symbol": "Huggy",
+   "at": 1791608232360,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 32549.3,
+   "ath": 53567.743786550396,
+   "fees": 1.3235,
+   "vol": 52192.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Hbn6z1L9bbJGmNs9E17MpZ4zVeuMQ3sqTCCN4vxPQE3T",
+   "name": "The King of Comedy",
+   "symbol": "Mr. Bean",
+   "at": 1791608232360,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 90721.0,
+   "ath": 442971.0315876055,
+   "fees": 0.9361,
+   "vol": 94709.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DZ6Q25aaSMouxURPHr1zfffHwkDEHPsnCcLPhu2Cpump",
+   "name": "Swimothy The Crocodile",
+   "symbol": "SWIMOTHY",
+   "at": 1791611144550,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 10610.12685209415,
+   "ath": 20478.670216639646,
+   "fees": 0.8617,
+   "vol": 32800.0,
+   "jupiter": true
+  },
+  {
+   "ca": "U3yTgdSF6ViYJWvGxcAYaWoK3qAwdKF6RPQgTBvpump",
+   "name": "Beavercoin",
+   "symbol": "BEAVER",
+   "at": 1791612078278,
+   "why": [
+    "wash"
+   ],
+   "mc": 3063.08,
+   "ath": 9425.00302116882,
+   "fees": 0.4217,
+   "vol": 15456.0,
+   "jupiter": true
+  },
+  {
+   "ca": "896UhWBoT3wBmvL2mjNg7K1sE8rFoC5T6pgHrCRJw7M9",
+   "name": "Harold Puddington",
+   "symbol": "HAROLD",
+   "at": 1791619111994,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75027.4733498964,
+   "ath": 129822.11568366962,
+   "fees": 0.9632,
+   "vol": 22394.0,
+   "jupiter": true
+  },
+  {
+   "ca": "NVGMjmiPgc39yv7JoMDW4BCsWdrCVBVD5d5Mwyjpump",
+   "name": "Freddy",
+   "symbol": "Freddy",
+   "at": 1791619111994,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 153810.0,
+   "ath": 1103126.3215847048,
+   "fees": 3.2149,
+   "vol": 956032.0,
+   "jupiter": true
+  },
+  {
+   "ca": "U3yTgdSF6ViYJWvGxcAYaWoK3qAwdKF6RPQgTBvpump",
+   "name": "Beavercoin",
+   "symbol": "BEAVER",
+   "at": 1791620301236,
+   "why": [
+    "wash"
+   ],
+   "mc": 3071.2,
+   "ath": 9425.00302116882,
+   "fees": 0.4218,
+   "vol": 15456.0,
+   "jupiter": true
+  },
+  {
+   "ca": "66wS9H8sfVhw83MkVq4kobWL43CU9ome9weFWHqpump",
+   "name": "Brockodile",
+   "symbol": "Brockodile",
+   "at": 1791623608560,
+   "why": [
+    "wash"
+   ],
+   "mc": 3118.14,
+   "ath": 22917.59450253087,
+   "fees": 0.4015,
+   "vol": 23427.0,
+   "jupiter": true
+  },
+  {
+   "ca": "uiXLsoqmWaw7JbNZNSMjMWxT4jP4DxHw1zWLXf6pump",
+   "name": "Brockodile",
+   "symbol": "Brockodile",
+   "at": 1791623608560,
+   "why": [
+    "wash"
+   ],
+   "mc": 3098.5,
+   "ath": 14995.204483096859,
+   "fees": 0.2794,
+   "vol": 13699.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6eBZPEeUFEGn6wbqzpCoKH3SRGf57PHLjG2qWjFppump",
+   "name": "TikTok US",
+   "symbol": "TikTok",
+   "at": 1791624725478,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 527882.0,
+   "ath": 535850.6607532548,
+   "fees": 1.0233,
+   "vol": 39542.0,
+   "jupiter": true
+  },
+  {
+   "ca": "U3yTgdSF6ViYJWvGxcAYaWoK3qAwdKF6RPQgTBvpump",
+   "name": "Beavercoin",
+   "symbol": "BEAVER",
+   "at": 1791625704169,
+   "why": [
+    "wash"
+   ],
+   "mc": 3071.2,
+   "ath": 9425.00302116882,
+   "fees": 0.4218,
+   "vol": 15456.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3gFLhhJiuma8Ly3zNJMahekjXDgF5T2aiLNTtqcGPRV1",
+   "name": "TikTok US",
+   "symbol": "TikTok",
+   "at": 1791627968327,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 20108.0,
+   "ath": 20108.0,
+   "fees": 0.0139,
+   "vol": 104180.0,
+   "jupiter": true
+  },
+  {
+   "ca": "896UhWBoT3wBmvL2mjNg7K1sE8rFoC5T6pgHrCRJw7M9",
+   "name": "Harold Puddington",
+   "symbol": "HAROLD",
+   "at": 1791636813395,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75027.4733498964,
+   "ath": 129822.11568366962,
+   "fees": 1.0945,
+   "vol": 25974.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6fZACorUbnJy3nhM1wEdkB3hVoajzA795o3Z5GYMoNvB",
+   "name": "FYPAD",
+   "symbol": "FYP",
+   "at": 1791645871960,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 16527.0,
+   "ath": 16527.0,
+   "fees": 0.0059,
+   "vol": 106381.0,
+   "jupiter": true
+  },
+  {
+   "ca": "896UhWBoT3wBmvL2mjNg7K1sE8rFoC5T6pgHrCRJw7M9",
+   "name": "Harold Puddington",
+   "symbol": "HAROLD",
+   "at": 1791649487090,
+   "why": [
+    "rug"
+   ],
+   "mc": 75027.4733498964,
+   "ath": 129822.11568366962,
+   "fees": 1.1079,
+   "vol": 27370.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6NCuQ7v1smgvRTR3ygsrou1q3WbFQPq1vruohJnxNWPq",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791653720638,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.26089956e-10,
+   "ath": 82189.0,
+   "fees": 0.0301,
+   "vol": 3530.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3oiWnws5pDtbmDzfpqEmNA4mV91jXRjo1oPob4Bap2qP",
+   "name": "SOLANITE",
+   "symbol": "SLNT",
+   "at": 1791654814442,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 10638.0,
+   "ath": 12657.0,
+   "fees": 0.1525,
+   "vol": 2433.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5w3mp4oZuuAnWQhe5aeNA5VSi9MAfbtCndzQXrEser5D",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1791657600645,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.05,
+   "ath": 101836.0,
+   "fees": 0.0146,
+   "vol": 977.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3HthKjcGd94fNKE8NZqgN6vr974ihsyQBB5ByP5ghtQt",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791657600645,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.01,
+   "ath": 68033.0,
+   "fees": 0.0217,
+   "vol": 2356.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5TxhZwELx6WwUDG6yLPL1XmSBrLyw2rGuyTkX4dDyZRN",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791657600645,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.26736352e-10,
+   "ath": 64404.0,
+   "fees": 0.0189,
+   "vol": 2058.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BkfkX5QDyikJ23z14Wikc9rwC4ex6YpbK7J9QQqfpump",
+   "name": "Air Strike 1s",
+   "symbol": "AS1",
+   "at": 1791658438998,
+   "why": [
+    "wash"
+   ],
+   "mc": 3067.14,
+   "ath": 7009.065522966081,
+   "fees": 0.0755,
+   "vol": 5122.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FV8fzQvgDM2jxL8mzmneFAC24rDhzPR5W8ZFydeXpump",
+   "name": "Jean phil's wife",
+   "symbol": "brigitte",
+   "at": 1791658438998,
+   "why": [
+    "wash"
+   ],
+   "mc": 45394.04,
+   "ath": 76345.13941839684,
+   "fees": 9.6984,
+   "vol": 357478.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GgJJK6cJG55hQuRQmpeFz522zSrQGAt4m5xf9vLU1Tcs",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791662613521,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 115612.59,
+   "ath": 115612.59,
+   "fees": 0.0005,
+   "vol": 1185.0,
+   "jupiter": true
+  },
+  {
+   "ca": "E4Bjx7iproJmfFpteKKh6qKnUgXC4dHd5ry81czVmC8X",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791668343496,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 198258.0,
+   "ath": 774548.9241661547,
+   "fees": 0.9455,
+   "vol": 92920.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2CqsgKY9VQP1TbhT56Cz1PykjZj11qFrhB58RQ4Epump",
+   "name": "Tiktok Coin",
+   "symbol": "TIKTOK",
+   "at": 1791670045181,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 10678.0,
+   "ath": 286134.3135887318,
+   "fees": 0.0562,
+   "vol": 647.0,
+   "jupiter": true
+  },
+  {
+   "ca": "88KCRYrEBe2yELuc7FaNUofExvinZzjfQoTmUxotVjAB",
+   "name": "The Meme King",
+   "symbol": "Haaland",
+   "at": 1791696147725,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 407690.0,
+   "ath": 409461.3034939059,
+   "fees": 0.8661,
+   "vol": 27546.0,
+   "jupiter": true
+  },
+  {
+   "ca": "E3K1dqLN4q9ZfmHH6JwRCKSZND48AuesbmPWKvEDpump",
+   "name": "The Smol Kangaroo",
+   "symbol": "JOEY",
+   "at": 1791696147725,
+   "why": [
+    "wash"
+   ],
+   "mc": 3188.21,
+   "ath": 23715.267846320898,
+   "fees": 0.9219,
+   "vol": 73296.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4tJVeSNVfCZ5EwiCWLPSP3kNLAak1Ey6uwExZ188pump",
+   "name": "Just a Bebeh",
+   "symbol": "Bebeh",
+   "at": 1791700269682,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 3062.74,
+   "ath": 44917.220646890564,
+   "fees": 0.1059,
+   "vol": 19250.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3EHqkZCsWKFDaTy4kpHuU54STXekt9NKmMu66Asv9GPB",
+   "name": "TIKTOK AI",
+   "symbol": "TIKTOK AI",
+   "at": 1791701888206,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 29292.0,
+   "ath": 29292.0,
+   "fees": 0.0029,
+   "vol": 22511.0,
+   "jupiter": true
+  },
+  {
+   "ca": "51fxM3zAjfjmKQqbupDjrumtN66mJ26KcRQNQ4tiyUJZ",
+   "name": "TIKTOK AI",
+   "symbol": "TIKTOK AI",
+   "at": 1791703204304,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 32678.0,
+   "ath": 32678.0,
+   "fees": 0.0082,
+   "vol": 50388.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BRd7FX1ou92W4gcPTRn1qpqKHz1i7gfkemG4QSMzVnGT",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791704603095,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2019.0,
+   "ath": 820747.9433962217,
+   "fees": 1.0793,
+   "vol": 86711.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GV1ECFBu1DzgC4pqefRFRy3c1GjaJZZiaKjfyX9V8CVK",
+   "name": "TIKTOK AI",
+   "symbol": "TIKTOK AI",
+   "at": 1791704603095,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 30227.0,
+   "ath": 30227.0,
+   "fees": 0.006,
+   "vol": 36385.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4qcYeBPXaCUHuKJdxiU7GzdfXaqvLg4hJW6n4wmPC3WB",
+   "name": "TIKTOK AI",
+   "symbol": "TIKTOK AI",
+   "at": 1791708952818,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 44522.0,
+   "ath": 45454.0,
+   "fees": 0.0139,
+   "vol": 122590.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3aJ8kpAPkXEKtBtAyLFSSw2VFeekhhGRsZPyaRufGo5P",
+   "name": "dog in heels",
+   "symbol": "dih",
+   "at": 1791714971719,
+   "why": [
+    "wash"
+   ],
+   "mc": 3060.67,
+   "ath": 6418.3274910840055,
+   "fees": 0.1537,
+   "vol": 6256.0,
+   "jupiter": true
+  },
+  {
+   "ca": "C942Qcjf68zKX8EhWtWFsKp9XHUXpQxxa9A2buUgJUta",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791730338782,
+   "why": [
+    "rug"
+   ],
+   "mc": 2.2652146680951846e-10,
+   "ath": 55367.0,
+   "fees": 0.0121,
+   "vol": 1237.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3FrDsYrH196W4i6F7m7dy3X3AsNMWKJx2gByNdHFpump",
+   "name": "Sapijiju",
+   "symbol": "SAPIJIJU",
+   "at": 1791730338782,
+   "why": [
+    "wash"
+   ],
+   "mc": 21533.38,
+   "ath": 31657.594626583483,
+   "fees": 2.9198,
+   "vol": 109534.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GFGnyNAHKwnrTJ9kA4qYcagUTugfmDMmxcuAZpXv34gs",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791735088897,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 55213.64,
+   "ath": 215109.3833387742,
+   "fees": 0.0396,
+   "vol": 33889.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Kf7Hyyn8yDbn7hGfESSsV4pCUJqFLYmBtM4FVDFpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791737190253,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 411159.0,
+   "ath": 418355.46930914104,
+   "fees": 0.7076,
+   "vol": 28552.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GyedZxgKySNPFCGvM7jhNgbbhzfwBUKWAtvngazqpump",
+   "name": "calling",
+   "symbol": "calling",
+   "at": 1791747672159,
+   "why": [
+    "wash"
+   ],
+   "mc": 3477.09,
+   "ath": 6952.879624186795,
+   "fees": 0.1937,
+   "vol": 9155.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3qMx2ZFFxFBjYPrwCyngGXNizeAFnNBrimhPQZcjpump",
+   "name": "Wednesday Adams",
+   "symbol": "WEDNESDAY",
+   "at": 1791750215774,
+   "why": [
+    "wash"
+   ],
+   "mc": 69202.0,
+   "ath": 94894.45178134878,
+   "fees": 7.7007,
+   "vol": 362442.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6QMR27fjVRGKiVnHhbyBeGqsp9S9C2jQzHKtC8ebDH4c",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1791785411019,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 119038.59,
+   "ath": 119224.49298799077,
+   "fees": 0.0006,
+   "vol": 1218.0,
+   "jupiter": true
+  },
+  {
+   "ca": "LpyuRZC6vZPyRxVMhiSW3gnokUSvv7cr3NN77K3qgU9",
+   "name": "Douyin Reggie",
+   "symbol": "REGGIE",
+   "at": 1791785411019,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 111147.7161585,
+   "ath": 111147.7161585,
+   "fees": 0.0166,
+   "vol": 3740.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B8FuBQy2YigYWej7pKzqxisDsxCoJvf6Xrie3uvmVMtA",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791785411019,
+   "why": [
+    "rug"
+   ],
+   "mc": 0.01,
+   "ath": 50868.0,
+   "fees": 0.0074,
+   "vol": 756.0,
+   "jupiter": true
+  },
+  {
+   "ca": "A8JUiZLzjGAsKxE74evdspHcuW4hvhPbvryDhaDZpump",
+   "name": "Token Battles",
+   "symbol": "FIGHT",
+   "at": 1791785411019,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 183285.0,
+   "ath": 252955.08880336213,
+   "fees": 1.3022,
+   "vol": 441216.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GtcZuRzgp8U4qCkF2sBeihrnTsfYUrQiJUs3E81pump",
+   "name": "MissBean",
+   "symbol": "MissBean",
+   "at": 1791785411019,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 205645.0,
+   "ath": 259416.33259007536,
+   "fees": 1.5123,
+   "vol": 209439.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8uiaG5STVzPBL5knEnkfEDbD2icrQDhDgZX6SmUjpump",
+   "name": "fomo",
+   "symbol": "FOMO",
+   "at": 1791787035164,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 550879.0,
+   "ath": 578300.1507097833,
+   "fees": 0.9591,
+   "vol": 36333.0,
+   "jupiter": true
+  },
+  {
+   "ca": "RkjcLPAtjbKUXSi7Ln9RpaCr2qyzD8rFv9jiNEMpump",
+   "name": "Green Chonk",
+   "symbol": "CHONK",
+   "at": 1791788823634,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 46129.52,
+   "ath": 98753.30573887931,
+   "fees": 1.3555,
+   "vol": 100687.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BNzJbTeqgwkg9EfS47BECPLt32phCekGNNyh4yhpump",
+   "name": "Rick sanchez",
+   "symbol": "Rick",
+   "at": 1791791845633,
+   "why": [
+    "wash"
+   ],
+   "mc": 3179.8,
+   "ath": 20684.731053590825,
+   "fees": 0.1917,
+   "vol": 14720.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CRdg1EdMfgtXdSPMbnti1cte4SFaMfUEujNzr2eqpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1791794774612,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 2013.0,
+   "ath": 566238.8332848499,
+   "fees": 1.2137,
+   "vol": 76297.0,
+   "jupiter": true
+  },
+  {
+   "ca": "1cHoNM4gdFs1gh4oEV1drFkLsUEXjYo4msGuemBpump",
+   "name": "Knight Cat",
+   "symbol": "KCat",
+   "at": 1791796972249,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 18629.57,
+   "ath": 33656.329980286246,
+   "fees": 0.6891,
+   "vol": 33646.0,
+   "jupiter": true
+  },
+  {
+   "ca": "qwTdLaYXmwMwVTKZQ1dSpDxW5P7EMXbJhjX7xnMpump",
+   "name": "Knight Cat",
+   "symbol": "KCat",
+   "at": 1791796972249,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 45919.97,
+   "ath": 66945.45645047225,
+   "fees": 1.0765,
+   "vol": 80888.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4cCFmHDtM3LYqR6xudAU63NPUYGxktCGjJSsLcd4pump",
+   "name": "Starlink Beaver",
+   "symbol": "BEAVER",
+   "at": 1791809323805,
+   "why": [
+    "wash"
+   ],
+   "mc": 3098.87,
+   "ath": 24153.928015115092,
+   "fees": 0.1521,
+   "vol": 15326.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6VoxmtxKr74qrtiAWzsgUNCzrXeECKHd3knymDTRpump",
+   "name": "Nun Cat",
+   "symbol": "NUNCAT",
+   "at": 1791812448368,
+   "why": [
+    "wash"
+   ],
+   "mc": 26676.14,
+   "ath": 27571.584400478696,
+   "fees": 0.2543,
+   "vol": 12206.0,
+   "jupiter": true
+  },
+  {
+   "ca": "toLYpXF56evBEfvGDBifojLYnwjz97eDronr2TXaD2Z",
+   "name": "anatoly tiptoenko",
+   "symbol": "TOLY",
+   "at": 1791813954781,
+   "why": [
+    "wash"
+   ],
+   "mc": 4057.395788276672,
+   "ath": 8143.674623821922,
+   "fees": 0.0175,
+   "vol": 5656.0,
+   "jupiter": true
+  },
+  {
+   "ca": "1337yLr5eHXLL3WfW4bdNcMMhif3PrAw2cn6JDiDpump",
+   "name": "The King of Comedy",
+   "symbol": "Mr. Bean",
+   "at": 1791815365493,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 421110.0,
+   "ath": 424528.9188214184,
+   "fees": 0.8961,
+   "vol": 27741.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FdLQ7UbpfVkS1apKcooZSAmdod4ByR8RPtVxAh7Zpump",
+   "name": "Nun Cat",
+   "symbol": "NUNCAT",
+   "at": 1791816774387,
+   "why": [
+    "wash"
+   ],
+   "mc": 12660.55,
+   "ath": 13048.311853467596,
+   "fees": 0.0433,
+   "vol": 6751.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FxjRmZRGVomjuct67w2HUh8qBqf7EesWF5TupYhJpump",
+   "name": "The Goblin Pr6spr",
+   "symbol": "Ethan",
+   "at": 1791817651738,
+   "why": [
+    "wash"
+   ],
+   "mc": 3699.96,
+   "ath": 6271.080167925697,
+   "fees": 0.1026,
+   "vol": 8159.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GDRLMeDUMVgg7NYVNRTj9oKFjmgRyUAY4bnvx48Kpump",
+   "name": "Bean against AI",
+   "symbol": "Bean",
+   "at": 1791829806745,
+   "why": [
+    "wash"
+   ],
+   "mc": 3013.42,
+   "ath": 17269.55062260102,
+   "fees": 0.0671,
+   "vol": 7436.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3txyVzhyMwopsARdwPX1zzQzhSsxUtQJv2mfqE4NPWvt",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794744757078,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 77435.27,
+   "ath": 77435.27,
+   "fees": 0.0048,
+   "vol": 778.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Aa2Jc3KYYEi11XvKZGBYMi8PKkwXiYV1BSSfRGtvpump",
+   "name": "TikTok ",
+   "symbol": "TIKTOK",
+   "at": 1794744757078,
+   "why": [
+    "wash"
+   ],
+   "mc": 1203.14,
+   "ath": 1203.14,
+   "fees": 0.0093,
+   "vol": 5341.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AFbuTNQg2iAEJ5YdJfJi44v9fj2tjXE1b48XUomQV64b",
+   "name": "TIKTOK",
+   "symbol": "TikTok",
+   "at": 1794744757078,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 153674.38,
+   "ath": 153674.38,
+   "fees": 0.036,
+   "vol": 217643.0,
+   "jupiter": true
+  },
+  {
+   "ca": "67aSPUnetUXbv1wsJdS1yypbufEoFj5GpCN1Y6Ngi5Au",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794744757078,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 74516.37,
+   "ath": 74516.37,
+   "fees": 0.2154,
+   "vol": 1066.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ZGW9B644VgfmmKtBTv1xjWGarkjEhFrcUrQEaqepump",
+   "name": "GET A JOB",
+   "symbol": "GETAJOB",
+   "at": 1794744757078,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 694155.0,
+   "ath": 694155.0,
+   "fees": 0.7009,
+   "vol": 912222.0,
+   "jupiter": true
+  },
+  {
+   "ca": "32hkfp3tDtFhHY65RZJEPXi6LLi2SxA7iLsjFoDAqv6Q",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794765007848,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75253.83,
+   "ath": 75253.83,
+   "fees": 0.0005,
+   "vol": 770.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5okf63jUHuvvDcHiDKCySGpcGSt2N5Sqgykzg4a5BKXB",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794770596786,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75129.95,
+   "ath": 75129.95,
+   "fees": 0.0006,
+   "vol": 768.0,
+   "jupiter": true
+  },
+  {
+   "ca": "27vgsyVfKwhZh6MTCFaksFNUn8P6MefDqv4Y1M8vpump",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1794770596786,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 64545.91,
+   "ath": 64545.91,
+   "fees": 0.0458,
+   "vol": 2449.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DLTjPZ7XgA8TVZckFKvwBSC8R7DMWocYerxFhV3guPDo",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1794770596786,
+   "why": [
+    "wash"
+   ],
+   "mc": 0.03,
+   "ath": 19867.0,
+   "fees": 0.0166,
+   "vol": 59467.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Dnf9rUWLpcupniYZEh1stWZybHDfTSdwUag6pak6AChT",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1794770596786,
+   "why": [
+    "wash"
+   ],
+   "mc": 139.0,
+   "ath": 139.0,
+   "fees": 0.0355,
+   "vol": 210107.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FjrwGUSzZHJX1vzXL1XjyStJCVoN7cRD3UurQCJxJEPk",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1794843635761,
+   "why": [
+    "rug"
+   ],
+   "mc": null,
+   "ath": 423081350.0,
+   "fees": 0.0016,
+   "vol": 52.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6AHkAaYqSnw3Wsn2zqkkZ2WkVwnTJhBDk3XGqMETGsEd",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794903322567,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 77038.08,
+   "ath": 77038.08,
+   "fees": 0.001,
+   "vol": 798.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B6QaCeRXtiLZ2DY3JwCdwKLhEbPXTFUU2dd84RGtr3bC",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794903322567,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.03,
+   "ath": 314697.0,
+   "fees": 0.0569,
+   "vol": 2091336.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2ZSbrKy9Eqkp9jPftDdw3DozdpBN8hQaxT6WVv8G8888",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794903322567,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 11886.06,
+   "ath": 11886.06,
+   "fees": 0.0034,
+   "vol": 2191.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4HePbdXuZG7wLue1LAZnxCd3rS1yzXd91dhGmY59pump",
+   "name": "CONTACT MISSIONS",
+   "symbol": "CM",
+   "at": 1794914642921,
+   "why": [
+    "wash"
+   ],
+   "mc": 4897.78,
+   "ath": 6562.14,
+   "fees": 0.087,
+   "vol": 5125.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GWDHQFf5FyL1kJuWuZ9CmWmzvv1FWpGVp4ATzNi3XLt7",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794969644142,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 79363.39,
+   "ath": 79363.39,
+   "fees": 0.0006,
+   "vol": 829.0,
+   "jupiter": true
+  },
+  {
+   "ca": "EPDAWuU84YJhKFd5of3q4HAfLEQKGZxdg9DohoSJv888",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1794969644142,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 30274.39,
+   "ath": 30274.39,
+   "fees": 0.0283,
+   "vol": 21440.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CZGm8iyZUfsHayMJWXViFSaLdVwjoAc35CRw6WQ19ZQ5",
+   "name": "TikTok US",
+   "symbol": "TIKTOK",
+   "at": 1794969644142,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 168599.98,
+   "ath": 168599.98,
+   "fees": 0.0094,
+   "vol": 58511.0,
+   "jupiter": true
+  },
+  {
+   "ca": "jpZCVFXtquth8YBwZR4wLfPh4a7Mz5VMviCcwQBN9qC",
+   "name": "TikTok US",
+   "symbol": "TIKTOK",
+   "at": 1794969644142,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 170229.46,
+   "ath": 170229.46,
+   "fees": 0.0138,
+   "vol": 63076.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6z9zZnrS5EwpiZfJPKqzhQhd9hkiQuyy9EW9ZcfBpump",
+   "name": "TrendTrader Pro",
+   "symbol": "TTP",
+   "at": 1794969644142,
+   "why": [
+    "wash"
+   ],
+   "mc": 22106.41,
+   "ath": 22106.41,
+   "fees": 0.9651,
+   "vol": 30076.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AYfuRfhDGPP5DKeNNp2oVPDjrYZtZttS1FMKS3jpump",
+   "name": "GET A JOB",
+   "symbol": "GETAJOB",
+   "at": 1794986000068,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 534486.0,
+   "ath": 534486.0,
+   "fees": 0.3021,
+   "vol": 587539.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BydivRuQgRUJyLB9FtR1KhQdKnz9WqWs32wf4LmYpump",
+   "name": "Audacity Ammo",
+   "symbol": "AMMO",
+   "at": 1795028666583,
+   "why": [
+    "wash"
+   ],
+   "mc": 3317.03,
+   "ath": 3317.03,
+   "fees": 0.2266,
+   "vol": 8086.0,
+   "jupiter": true
+  },
+  {
+   "ca": "EAZS6E5JKT6MHsdt4DwGwCMT7xGcDR1PvZp8tHcsPB5Y",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795050591060,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 80058.64,
+   "ath": 80058.64,
+   "fees": 0.0062,
+   "vol": 803.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2xCd5qHX5tW6pGUo7zfgHSSAnRjJwPA7Sz1Fu4fWcJjX",
+   "name": "Mandy",
+   "symbol": "Mandy",
+   "at": 1795050591060,
+   "why": [
+    "wash"
+   ],
+   "mc": 95740.0,
+   "ath": 98082.0,
+   "fees": 34.1057,
+   "vol": 896341.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HVxUQh5WCemEQeR6BQK2wSFLhwBkzhkDitpQ2A8cabVD",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795076530923,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 78611.98,
+   "ath": 78611.98,
+   "fees": 0.0011,
+   "vol": 809.0,
+   "jupiter": true
+  },
+  {
+   "ca": "bVSZGsUj1PMZyhWLFKht8f59AshhN2rUCq4T5AT3NuU",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795076530923,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 81931.91,
+   "ath": 81931.91,
+   "fees": 0.0076,
+   "vol": 970.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Db2s6iVvenVhJkj96P4UbZWEAYX4nUhgXhSVbQrwpump",
+   "name": "After GTA 6",
+   "symbol": "After",
+   "at": 1795076530923,
+   "why": [
+    "wash"
+   ],
+   "mc": 44485.0,
+   "ath": 44485.0,
+   "fees": 36.1043,
+   "vol": 896086.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2bAtKT3s3RpSzzEfmsb4EecsJeMhV7ThF6wXbuJpxyVi",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795172660172,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 73291.35,
+   "ath": 73291.35,
+   "fees": 0.0008,
+   "vol": 772.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Fw9GvFYDrLmENSPEQ88q2Z86c5WJFVYrzveuurhiD7N4",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795172660172,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 76782.95,
+   "ath": 76782.95,
+   "fees": 0.0037,
+   "vol": 943.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BfNcetwXyxFJjsnmMboPpHqpZg19ez1ueQGPGE9upump",
+   "name": "Móm Mủm Mĩm",
+   "symbol": "Móm",
+   "at": 1795210378776,
+   "why": [
+    "wash"
+   ],
+   "mc": 3269.0,
+   "ath": 81206.0,
+   "fees": 15.672,
+   "vol": 442836.0,
+   "jupiter": true
+  },
+  {
+   "ca": "68V2zcH22ZK2TZG7UrZ4DhkpRYvVVxmWuVGKZRGTjeaP",
+   "name": "TikTok Tv Shows",
+   "symbol": "TikTok",
+   "at": 1795248731304,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 14444.0,
+   "ath": 14444.0,
+   "fees": 0.0359,
+   "vol": 979252.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6hvs6yMz32JsNwof7pQige8aivr6jtd7JVYKkANJpump",
+   "name": "CODEWORD CRAZY ON TIKTOK ",
+   "symbol": "CODEWORD",
+   "at": 1795248731304,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 10883.0,
+   "ath": 10883.0,
+   "fees": 0.0716,
+   "vol": 15.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B2cGw3zgyGFwBVUPTEysw4N1sdbQh49YKZTRViogtL7M",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795282948161,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 74424.67,
+   "ath": 74424.67,
+   "fees": 0.0005,
+   "vol": 766.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+   "name": "Karen Coin",
+   "symbol": "KAREN",
+   "at": 1795314335848,
+   "why": [
+    "wash"
+   ],
+   "mc": 13859.0,
+   "ath": 14353.0,
+   "fees": 10.752,
+   "vol": 313099.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BCD5UWpd2WhAcxsPHfuiHT7qXPgxvXbDcbLyYftypump",
+   "name": "Paddington",
+   "symbol": "Paddington",
+   "at": 1795336635046,
+   "why": [
+    "wash"
+   ],
+   "mc": 1940.35,
+   "ath": 5355.181396915822,
+   "fees": 0.1236,
+   "vol": 8835.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HzmrpzUBHkKVsLqfDo7ARmV9xamZRQ5RsRaJiwwoa1Fo",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795404128888,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 74688.73,
+   "ath": 74688.73,
+   "fees": 0.0005,
+   "vol": 772.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DVkhwBUSCb15BAEbups1yDbFmzk1cvNrUtYdJny1UYd",
+   "name": "tiktok_us",
+   "symbol": "TikTok",
+   "at": 1795440137649,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 79144.0,
+   "ath": 79144.0,
+   "fees": 0.0884,
+   "vol": 3623498.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2pr2e5EkFHPXPwk7qpaBtYNGHSWU9Qzmgs4jtvTFpump",
+   "name": "The Nieagle",
+   "symbol": "JOJO",
+   "at": 1795455740644,
+   "why": [
+    "wash"
+   ],
+   "mc": 5632.24,
+   "ath": 5686.510538199889,
+   "fees": 0.2061,
+   "vol": 6357.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6Ncsox6oJptTepXojfgpUpE21siCoz46oDDCwQqMuvNV",
+   "name": "Angry Birds Memes",
+   "symbol": "birds",
+   "at": 1795458730991,
+   "why": [
+    "wash"
+   ],
+   "mc": 19177.36,
+   "ath": 19693.7,
+   "fees": 2.0808,
+   "vol": 53633.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Axdzy4dYxXbs4LAJmi4dwywzMtENm9GNVZSSzPZCZY1q",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795473165280,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 76714.09,
+   "ath": 76714.09,
+   "fees": 0.0004,
+   "vol": 786.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DPrmoaskg7rHZNBHFeAL2qTtknubLACU3199Kjetpump",
+   "name": "tiktoklive69",
+   "symbol": "rain",
+   "at": 1795473165280,
+   "why": [
+    "wash"
+   ],
+   "mc": 2481.03,
+   "ath": 2481.03,
+   "fees": 0.1071,
+   "vol": 6139.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+   "name": "Phil Jean",
+   "symbol": "Phil",
+   "at": 1795476074255,
+   "why": [
+    "wash"
+   ],
+   "mc": 25758.0,
+   "ath": 55905.58853381367,
+   "fees": 8.9383,
+   "vol": 245896.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9oxUBRyk9EXfQHMchya45p3xsF2fbNzzDUNKzEfKpump",
+   "name": "Spidercow",
+   "symbol": "Spidercow",
+   "at": 1795508301848,
+   "why": [
+    "wash"
+   ],
+   "mc": 1413.0,
+   "ath": 1413.0,
+   "fees": 0.57,
+   "vol": 315405.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6Ncsox6oJptTepXojfgpUpE21siCoz46oDDCwQqMuvNV",
+   "name": "Angry Birds Memes",
+   "symbol": "birds",
+   "at": 1795524588401,
+   "why": [
+    "wash"
+   ],
+   "mc": 13511.0,
+   "ath": 19693.7,
+   "fees": 3.5585,
+   "vol": 82684.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6gMHepAthbQ43bApRTCzJEwBkqdmrDaJR22rF2jgB6cw",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795540513086,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 73987.64,
+   "ath": 73987.64,
+   "fees": 0.0006,
+   "vol": 766.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6Ah911XP36vWri14zpZZrV42RHmbkhRnfUAZK18Hpump",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1795540513086,
+   "why": [
+    "wash"
+   ],
+   "mc": 3033.92,
+   "ath": 3033.92,
+   "fees": 0.3893,
+   "vol": 11473.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BWS1uuyTWtGkZKkRg3h949xB7PanAtRRTiLtwSb2JsVk",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1795540513086,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 12784.0,
+   "ath": 12784.0,
+   "fees": 0.0172,
+   "vol": 169449.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5QVwFZjm9rxKVZ6Lu6xiiFjaqoPuBPLvkaMz6c9ACnkp",
+   "name": "TikTok Coin",
+   "symbol": "TIKTOK",
+   "at": 1795540513086,
+   "why": [
+    "wash"
+   ],
+   "mc": 7547.0,
+   "ath": 7547.0,
+   "fees": 0.0048,
+   "vol": 16472.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6QtshTWFdGsscfo5cH6D8EUyyFgy7BDfdbMevUvbpump",
+   "name": "Twitch",
+   "symbol": "Twitch",
+   "at": 1795540513086,
+   "why": [
+    "wash"
+   ],
+   "mc": 28124.75,
+   "ath": 28124.75,
+   "fees": 4.1257,
+   "vol": 123365.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BNidyMmNZgae6FtjGgHzr7UJN6F6x612u65XgCbwjk57",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795629840583,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 31947.0,
+   "ath": 31947.0,
+   "fees": 0.1265,
+   "vol": 12618700.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6GUbV666kY4jMdkDEBMMBxYHxcVx4onAsfa7TJsc63nq",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795680740883,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 74849.8,
+   "ath": 74849.8,
+   "fees": 0.0004,
+   "vol": 766.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DuEbGuyXCJ7z6RQcz1upCuqnU1zPwECiMJ7WhHTBMQyG",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1795680740883,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 14825.0,
+   "ath": 14825.0,
+   "fees": 0.0147,
+   "vol": 108231.0,
+   "jupiter": true
+  },
+  {
+   "ca": "As5Q4dbUrt9EJhXXHpJemMq7podftvU8HsgN8HEMQJ4J",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1795680740883,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 21172.77,
+   "ath": 21172.77,
+   "fees": 0.0108,
+   "vol": 4069.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5FjxqUeUGVQ6vvQCAgN7nxCZjfE7wiizZFD6PyUEgrZ4",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795694015798,
+   "why": [
+    "wash"
+   ],
+   "mc": 7676.0,
+   "ath": 7676.0,
+   "fees": 0.0029,
+   "vol": 6568.0,
+   "jupiter": true
+  },
+  {
+   "ca": "A3xxwKkQUHxcgJXgEMBU3fz6QGn7hjj3bcoSki2epump",
+   "name": "я копаю я копаю",
+   "symbol": "MinerPig",
+   "at": 1795703193553,
+   "why": [
+    "wash"
+   ],
+   "mc": 4415.02,
+   "ath": 4883.096821028683,
+   "fees": 0.2319,
+   "vol": 6335.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7juwdhNyZ1YT5hRmF7kSGrxcpAGyFomi5mMbW8uEpump",
+   "name": "Komari",
+   "symbol": "KOMARI",
+   "at": 1795703193553,
+   "why": [
+    "wash"
+   ],
+   "mc": 1480.0,
+   "ath": 1480.0,
+   "fees": 0.7109,
+   "vol": 600201.0,
+   "jupiter": true
+  },
+  {
+   "ca": "58aMnGPmNH5rnF19iAeNrwimpnXCD4xc6Lc3kzUbpump",
+   "name": "CASEOH 2011",
+   "symbol": "CASEOH JU",
+   "at": 1795732285481,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 1449.38,
+   "ath": 9253.089826559528,
+   "fees": 0.0072,
+   "vol": 2105.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6jCTxEg52GXenaJ4m5p3MCXd1ozgAQfVM37c7uzqpump",
+   "name": "dancing cat",
+   "symbol": "dancecat",
+   "at": 1795734671068,
+   "why": [
+    "wash"
+   ],
+   "mc": 1986.9,
+   "ath": 8971.829551724193,
+   "fees": 0.1072,
+   "vol": 5865.0,
+   "jupiter": true
+  },
+  {
+   "ca": "JBmZsYEK1tT8LdZYdby2Vdd8vQ7ivxmHwFhNTKhTpump",
+   "name": "why is everyone quiting Roblox",
+   "symbol": "ROBLOX",
+   "at": 1795739672676,
+   "why": [
+    "wash"
+   ],
+   "mc": 4240.996751165998,
+   "ath": 4624.690526355798,
+   "fees": 0.1312,
+   "vol": 5300.0,
+   "jupiter": true
+  },
+  {
+   "ca": "62FKqfzdfSdGyUebYTvvGLqPQzVrP2v8UH7oPyDx1dXh",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795755542639,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75682.33,
+   "ath": 75682.33,
+   "fees": 0.0004,
+   "vol": 771.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8gBuEepe2Tg5MA44qTbgsXw5U2SQzRJgXxo2w1kw1z7m",
+   "name": "TikTok US",
+   "symbol": "TikTok US",
+   "at": 1795755542639,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 18565.0,
+   "ath": 18565.0,
+   "fees": 0.0085,
+   "vol": 125332.0,
+   "jupiter": true
+  },
+  {
+   "ca": "WCidd3UwFju2TPH1M8vmCPc7wr66hZqYnQWN8VNpump",
+   "name": "TikTok US",
+   "symbol": "TikTok US",
+   "at": 1795762505954,
+   "why": [
+    "wash"
+   ],
+   "mc": 2045.22,
+   "ath": 2045.22,
+   "fees": 0.3796,
+   "vol": 13099.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AskmPYkmB98T7dKx1L2p1tbYnPqfpSZXFAgUoTjspump",
+   "name": "Christmas Pug",
+   "symbol": "cPUG",
+   "at": 1795770018417,
+   "why": [
+    "wash"
+   ],
+   "mc": 3071.104759178195,
+   "ath": 6385.840383060387,
+   "fees": 0.1524,
+   "vol": 5107.0,
+   "jupiter": true
+  },
+  {
+   "ca": "38RE7ZQZ8Y4DmnHE6iuceWQkQE6T2qZkJyB9YfcSpump",
+   "name": "Tenex Cash",
+   "symbol": "TXC",
+   "at": 1795779328001,
+   "why": [
+    "wash"
+   ],
+   "mc": 12074.53,
+   "ath": 12074.53,
+   "fees": 0.6877,
+   "vol": 17399.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FCEyVUmDBz56kGfthn2DGXnzDaGv1DMGPV6Yyavpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795808595857,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 17904.04,
+   "ath": 17971.523358122286,
+   "fees": 0.4633,
+   "vol": 11706.0,
+   "jupiter": true
+  },
+  {
+   "ca": "69UArmECWVbkCoNhbd8bMVM88q6Jrf8KNFdjtYt2pump",
+   "name": "Holdmas",
+   "symbol": "HOLDMAS",
+   "at": 1795817288774,
+   "why": [
+    "wash"
+   ],
+   "mc": 10730.0,
+   "ath": 47152.31553787363,
+   "fees": 2.4194,
+   "vol": 65057.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7AVi4JFwn4cj7GuWADyEJVNP4E2ripnZwUzJLw8Fr1z2",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795840366643,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 76489.21,
+   "ath": 76489.21,
+   "fees": 0.0004,
+   "vol": 783.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8mzeVWTnxwFxt6RAf1h12j6Z22miKDyLNiht2Xm9pump",
+   "name": "MIRTILLA",
+   "symbol": "$MIRTILLA",
+   "at": 1795860639136,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 117415.63,
+   "ath": 117542.8026629114,
+   "fees": 0.0651,
+   "vol": 4434.0,
+   "jupiter": true
+  },
+  {
+   "ca": "rS6aoGHDvuE1qerBnj1Xx6hbqAyYWd71neCcfjVpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795870116030,
+   "why": [
+    "wash"
+   ],
+   "mc": 1978.38,
+   "ath": 9844.134998025691,
+   "fees": 0.081,
+   "vol": 5416.0,
+   "jupiter": true
+  },
+  {
+   "ca": "yzeKpTuvLfrcapgTjxH1kCx5ByBZF4EErxXE8Xmpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795872939505,
+   "why": [
+    "wash"
+   ],
+   "mc": 1997.92,
+   "ath": 1997.92,
+   "fees": 0.4775,
+   "vol": 15063.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8tJw6H1bTwhoXgrsdmMU8Z6cMbjQNZt7RT85etABpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795872939505,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 24500.18,
+   "ath": 24500.18,
+   "fees": 0.07,
+   "vol": 3505.0,
+   "jupiter": true
+  },
+  {
+   "ca": "XDM7SGhZMatBCiRcN39cWG3CuH8QKAdJtrkW7rypump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795875053900,
+   "why": [
+    "wash"
+   ],
+   "mc": 1966.08,
+   "ath": 1966.08,
+   "fees": 0.5625,
+   "vol": 17850.0,
+   "jupiter": true
+  },
+  {
+   "ca": "14dxyCmVr96qC2h3SgZqvGzm4DXXHLkcw2xZeAwVpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795875053900,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 48112.0,
+   "ath": 48831.05902438445,
+   "fees": 1.3612,
+   "vol": 23343.0,
+   "jupiter": true
+  },
+  {
+   "ca": "EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump",
+   "name": "John Stockman",
+   "symbol": "John",
+   "at": 1795875590856,
+   "why": [
+    "wash"
+   ],
+   "mc": 49580.0,
+   "ath": 72642.0,
+   "fees": 25.0553,
+   "vol": 635590.0,
+   "jupiter": true
+  },
+  {
+   "ca": "F5tEWvwUDeWQw4NyvSCZUyatefgKY9LHg1kNr1VTojyq",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795875590856,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 18835.83,
+   "ath": 19142.75,
+   "fees": 0.0019,
+   "vol": 2358.0,
+   "jupiter": true
+  },
+  {
+   "ca": "QU2QRG1RhZg1piWKtphPxYxKtQPsCq8CJjRBkgupump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795875590856,
+   "why": [
+    "wash"
+   ],
+   "mc": 1985.69,
+   "ath": 15165.166932293374,
+   "fees": 0.447,
+   "vol": 13627.0,
+   "jupiter": true
+  },
+  {
+   "ca": "y24gxGqakfwjd3Z1apTUkG45Rd3QEXqV9yhM3jFpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795882949779,
+   "why": [
+    "rug"
+   ],
+   "mc": 1395.0,
+   "ath": 37958.75959741968,
+   "fees": 1.1376,
+   "vol": 20619.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+   "name": "Grand Theft Attention",
+   "symbol": "ATTN",
+   "at": 1795886719409,
+   "why": [
+    "wash"
+   ],
+   "mc": 15462.0,
+   "ath": 15690.0,
+   "fees": 9.477,
+   "vol": 259130.0,
+   "jupiter": true
+  },
+  {
+   "ca": "SCd1rd1zNoo6mPNS1DpydRZuzLZUnbxwizCdgc6pump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795887174595,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 46467.0,
+   "ath": 47212.41057805467,
+   "fees": 1.1367,
+   "vol": 19083.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump",
+   "name": "BEAN CAT",
+   "symbol": "BEANCAT",
+   "at": 1795887174595,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 160859.0,
+   "ath": 205447.882489805,
+   "fees": 4.3875,
+   "vol": 85696.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump",
+   "name": "Kitty Porn",
+   "symbol": "KTYPRN",
+   "at": 1795887932820,
+   "why": [
+    "wash"
+   ],
+   "mc": 6193.74,
+   "ath": 8875.07,
+   "fees": 1.3212,
+   "vol": 30981.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump",
+   "name": "Kitty Porn",
+   "symbol": "KTYPRN",
+   "at": 1795900737723,
+   "why": [
+    "wash"
+   ],
+   "mc": 7718.43,
+   "ath": 8875.07,
+   "fees": 1.3575,
+   "vol": 33909.0,
+   "jupiter": true
+  },
+  {
+   "ca": "n4XtE7tN5sF2a8vrtB8oixyVniEwiGYdHR3JXJ5pump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1795900737723,
+   "why": [
+    "wash"
+   ],
+   "mc": 1449.0,
+   "ath": 1449.0,
+   "fees": 1.6503,
+   "vol": 43015.0,
+   "jupiter": true
+  },
+  {
+   "ca": "58gUWMj3feDLostDRKSNFD4kSVgqWuVatojPDp69SrYv",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795907435613,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75210.06,
+   "ath": 75210.06,
+   "fees": 0.0004,
+   "vol": 767.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3DMePCN67BCwNtsi5RFsiDpFfiLBxG6U3CoESRWD8LLy",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795907435613,
+   "why": [
+    "wash"
+   ],
+   "mc": 1479.0,
+   "ath": 1479.0,
+   "fees": 0.5206,
+   "vol": 60295.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9JqVPi35heAvbwwcEMHa5NWwqnAugiMVxr97wwLjpump",
+   "name": "Dead Zone",
+   "symbol": "DZ",
+   "at": 1795907435613,
+   "why": [
+    "wash"
+   ],
+   "mc": 8906.27,
+   "ath": 9007.95,
+   "fees": 0.4477,
+   "vol": 12047.0,
+   "jupiter": true
+  },
+  {
+   "ca": "7Ji5946oLaG1Z4FshgYngtzjXvQyt8PLhdpFLoz63Jjq",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1795969802763,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 28883.3,
+   "ath": 28883.3,
+   "fees": 0.0124,
+   "vol": 4757.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CBFW8KSd3SabWwUX9xhHTdxVCTrBCWk2AQc5aNzpSC2L",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796023429217,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 77019.91,
+   "ath": 77019.91,
+   "fees": 0.0024,
+   "vol": 803.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BECutHiTshxrjRSN9jteJYWsiBr9nkwSi7r3n2xc5Go5",
+   "name": "TikTok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 21769494732.0,
+   "ath": 21769494732.0,
+   "fees": 0.0278,
+   "vol": 95387.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3pxxkg7ygeG6MzXKrX3CTcurdrYR3poPt6oHSexmzSth",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 894796240.0,
+   "ath": 894796240.0,
+   "fees": 0.0115,
+   "vol": 264279.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CQsahb3b5wZKLMytWnq3NV4Ek4cSpiL51NFhAEmTpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "wash"
+   ],
+   "mc": 2083.33,
+   "ath": 2083.33,
+   "fees": 0.0989,
+   "vol": 11457.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FDCNioVJS8GFRe332dQZJ5XX4Wxs6D9rwp4pb4uMpump",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "wash"
+   ],
+   "mc": 1395.0,
+   "ath": 1395.0,
+   "fees": 1.2028,
+   "vol": 96539.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6H3sXMckeKDPAAfZdYmQkMG53CcuKv7iZHRaMiGDNrca",
+   "name": "Tiktok Coin",
+   "symbol": "TIKTOK",
+   "at": 1796023429217,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.03,
+   "ath": 94843.0,
+   "fees": 0.0599,
+   "vol": 2192810.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.18,
+   "ath": 387342.0,
+   "fees": 0.1404,
+   "vol": 1643861.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Epwq5N5sGg9ZvCxVCgnZkDBpRZZj7LBJfpdudkadV1Nf",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796023429217,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 28114.0,
+   "ath": 28114.0,
+   "fees": 0.1043,
+   "vol": 6130023.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D1pn9MZtkYBMTbqekVDPvsfyRKFLjp5FYXZiEJmXgbNK",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796027771404,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.18,
+   "ath": 69660.0,
+   "fees": 0.1229,
+   "vol": 1754795.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ArKcuwSaFaqynk7fWTB2h65bJMvVEmQbWPTTwymUjXNL",
+   "name": "Tiktok Coin",
+   "symbol": "TIKTOKCOIN",
+   "at": 1796027771404,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.18,
+   "ath": 135933.0,
+   "fees": 0.2146,
+   "vol": 1770903.0,
+   "jupiter": true
+  },
+  {
+   "ca": "APWZ4hysqX3cPKqmRx7WmFEKE2YB98y6kUStPYnAVeHk",
+   "name": "Tiktok Coin",
+   "symbol": "TIKTOK",
+   "at": 1796029619298,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.03,
+   "ath": 186983.0,
+   "fees": 0.0356,
+   "vol": 1074780.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FmW2nA9TTNQby4HEf6z3HV84QFEoxicU3xmn27q4j9wB",
+   "name": "Tiktok Coin",
+   "symbol": "TikTok",
+   "at": 1796030698113,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 14847.0,
+   "ath": 14847.0,
+   "fees": 0.0016,
+   "vol": 3048.0,
+   "jupiter": true
+  },
+  {
+   "ca": "C4rSUBBfPiVaYxwwCicXhY6a1jxca7xXyXG5Gcd5YGwn",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796037765925,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 76374.45,
+   "ath": 76374.45,
+   "fees": 0.0005,
+   "vol": 776.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HuP88XTkYJpiUdzQQqcwi5oS2AmMkBkgXep8unqJj7Ad",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796086082042,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 75818.38,
+   "ath": 75818.38,
+   "fees": 0.0005,
+   "vol": 770.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HBnPeZ5nzooSdWY6i9yZLtSaefuPBeuYAQKSvvaZYPD1",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796086082042,
+   "why": [
+    "wash"
+   ],
+   "mc": 2018.41,
+   "ath": 2018.41,
+   "fees": 0.4447,
+   "vol": 13025.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FRrCACz7pp4xrV1pUwWon5HyNGzY5K5HZ3oaJxxpump",
+   "name": "The Grinch",
+   "symbol": "Grinch",
+   "at": 1796086082042,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 82090.0,
+   "ath": 152214.96037946656,
+   "fees": 0.9059,
+   "vol": 139428.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9JKakVKuK1Lu5SizC6TXGrUcbLLyqjgpqxMQJWscZxLU",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796123564340,
+   "why": [
+    "wash"
+   ],
+   "mc": 1403.0,
+   "ath": 1403.0,
+   "fees": 1.2259,
+   "vol": 36572.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+   "name": "duh cat",
+   "symbol": "duh",
+   "at": 1796150814620,
+   "why": [
+    "wash"
+   ],
+   "mc": 36869.0,
+   "ath": 36869.0,
+   "fees": 4.4231,
+   "vol": 121203.0,
+   "jupiter": true
+  },
+  {
+   "ca": "6fcWYF3rAjaLhPkz23fQgrV3o8pnNGFELNAA7QG4ui6h",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796198617726,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 77498.1,
+   "ath": 77498.1,
+   "fees": 0.0005,
+   "vol": 788.0,
+   "jupiter": true
+  },
+  {
+   "ca": "C8pFEoKutgYMWJZdo3u3UEo78k35jLJTAF6BmH1fnLvK",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796198617726,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 79736.93,
+   "ath": 79736.93,
+   "fees": 0.0039,
+   "vol": 955.0,
+   "jupiter": true
+  },
+  {
+   "ca": "P786zG1FfL5MxeeXVxEGNme94RJEDwKgP58GDeipump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796254309500,
+   "why": [
+    "wash"
+   ],
+   "mc": 2022.63,
+   "ath": 2022.63,
+   "fees": 0.5575,
+   "vol": 16124.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ZV3Z1UnzL865X85MHo9tQP9cGVrRc9mR55noEycpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796285338483,
+   "why": [
+    "wash"
+   ],
+   "mc": 1392.0,
+   "ath": 1989.8,
+   "fees": 1.326,
+   "vol": 50312.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5ob6KvjGvhWVQAsudzkYk82HMoDM4NYmzLVo6VMpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796285338483,
+   "why": [
+    "wash"
+   ],
+   "mc": 1436.0,
+   "ath": 1989.82,
+   "fees": 1.2664,
+   "vol": 39542.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Gu2DheZ2GftFQ3RXanVstwmvutF2vNiH62PeBvwd6fJ",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796285809585,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 71330.96,
+   "ath": 71330.96,
+   "fees": 0.0004,
+   "vol": 725.0,
+   "jupiter": true
+  },
+  {
+   "ca": "ANQaEWJNbUKvxpS9JNoZ1xfZJ84ztnUgyXh1iMfo4k5d",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796292794316,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 25374.49,
+   "ath": 25374.49,
+   "fees": 0.0083,
+   "vol": 25061.0,
+   "jupiter": true
+  },
+  {
+   "ca": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796312203169,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 21884.88,
+   "ath": 21884.88,
+   "fees": 0.5086,
+   "vol": 9304.0,
+   "jupiter": true
+  },
+  {
+   "ca": "vQxisvmevqGuHSd9RPmNM1X4chk9eLe7821PFNwGamR",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796369017384,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 73226.43,
+   "ath": 73226.43,
+   "fees": 0.0005,
+   "vol": 761.0,
+   "jupiter": true
+  },
+  {
+   "ca": "A1JY1ZNPRyntTfgiG54P4DdBxSq4sUjWtFDxRpGCeWH4",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796369017384,
+   "why": [
+    "wash"
+   ],
+   "mc": 2.0,
+   "ath": 2.0,
+   "fees": 0.0327,
+   "vol": 1705163.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DAM5cntLr9B17VV2DZKHrs23NhhPb7BW2Z73xRjxys3x",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796369017384,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 103588.29,
+   "ath": 103588.29,
+   "fees": 0.0222,
+   "vol": 1950.0,
+   "jupiter": true
+  },
+  {
+   "ca": "dzyN1xKs2uqxUNKGuXbHwj5aQa8QSjSdEKQS79Epump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796372059469,
+   "why": [
+    "wash"
+   ],
+   "mc": 1299.0,
+   "ath": 1299.0,
+   "fees": 1.4497,
+   "vol": 33999.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump",
+   "name": "RIZZMAS3",
+   "symbol": "RIZZMAS3",
+   "at": 1796383368451,
+   "why": [
+    "wash"
+   ],
+   "mc": 75968.0,
+   "ath": 75968.0,
+   "fees": 4.1685,
+   "vol": 109942.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8i9x2TXrstVumF2xaqYQ5meTZAGazMbrW5fgGAgpump",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796406043324,
+   "why": [
+    "wash"
+   ],
+   "mc": 1275.0,
+   "ath": 40727.0,
+   "fees": 1.5744,
+   "vol": 43726.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump",
+   "name": "Pois",
+   "symbol": "Pois",
+   "at": 1796425980595,
+   "why": [
+    "wash"
+   ],
+   "mc": 13205.0,
+   "ath": 13205.0,
+   "fees": 18.4836,
+   "vol": 416887.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9azSiDAMxQofy6A1rY1rcHocLXJ9nTeMHDxFVfwALSXX",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796444459494,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 60395.07,
+   "ath": 60395.07,
+   "fees": 0.0012,
+   "vol": 618.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HQthgW1qsgKSfPjqgaxpWZjZruHroTzAhv4KLfi1oKYW",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796448100274,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 61829.11,
+   "ath": 61829.11,
+   "fees": 0.0004,
+   "vol": 628.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Gr7PnmEgHFYvUXaNM3qU3kcZdV8SkxX81W8yhRDsBmUd",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796500493925,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 58949.95,
+   "ath": 58949.95,
+   "fees": 0.0005,
+   "vol": 599.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4s3YzknPTmsTUfYbPvPnMakuz4eCKNQemMLBvgFqThJK",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796524555382,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 63399.78,
+   "ath": 63399.78,
+   "fees": 0.0005,
+   "vol": 620.0,
+   "jupiter": true
+  },
+  {
+   "ca": "22ipSEXbd2K5JBxdbqZmCsS5HcuTP1uF8WPgJkxKF9M1",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796524555382,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 57309.0,
+   "ath": 57309.0,
+   "fees": 0.0181,
+   "vol": 178959.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BnMFxhKHA9YvHg2hYAAshevu3XnV4SBDfZHUyZmdhAhF",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 63153.6,
+   "ath": 63153.6,
+   "fees": 0.0005,
+   "vol": 645.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HFdezSQ5cSbLyQpxPsH8BRC4iYEVqmXuoyHTSVj5yBrF",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 73451.0,
+   "ath": 74757.0,
+   "fees": 0.0224,
+   "vol": 244220.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AdShuTYYp3NYwM3EYixsUL4C74xjPDWQbrJJJMXUbxnH",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 114086.0,
+   "ath": 114086.0,
+   "fees": 0.0297,
+   "vol": 346313.0,
+   "jupiter": true
+  },
+  {
+   "ca": "C6MwAPk11BPMbZ77qrYL43Lu9RFBHEHAmDQqXNeuPCXS",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 86514.0,
+   "ath": 86514.0,
+   "fees": 0.0725,
+   "vol": 249438.0,
+   "jupiter": true
+  },
+  {
+   "ca": "99XLAnrwFvcWVAqGYZYB8MFHEhRJmsnNvqFSdkZC2jPL",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 395485328.0,
+   "ath": 395485328.0,
+   "fees": 0.011,
+   "vol": 71061.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8HxtFy6NADJeiA7hBZf8RsJhimcL6rpuWSRef6uBviWT",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 21114.0,
+   "ath": 21114.0,
+   "fees": 0.008,
+   "vol": 51542.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5hejFLtErjJuh7kuPr2rXTTJHrKjJ3j58KCDS1gNauB5",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796544470421,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 13947.0,
+   "ath": 13947.0,
+   "fees": 0.0014,
+   "vol": 5659.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Gr7PnmEgHFYvUXaNM3qU3kcZdV8SkxX81W8yhRDsBmUd",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 61775.13,
+   "ath": 61775.13,
+   "fees": 0.0031,
+   "vol": 716.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4s3YzknPTmsTUfYbPvPnMakuz4eCKNQemMLBvgFqThJK",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 64458.16,
+   "ath": 64458.16,
+   "fees": 0.0091,
+   "vol": 754.0,
+   "jupiter": true
+  },
+  {
+   "ca": "22ipSEXbd2K5JBxdbqZmCsS5HcuTP1uF8WPgJkxKF9M1",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 83559.0,
+   "ath": 83559.0,
+   "fees": 0.024,
+   "vol": 266613.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BnMFxhKHA9YvHg2hYAAshevu3XnV4SBDfZHUyZmdhAhF",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 63153.6,
+   "ath": 63153.6,
+   "fees": 0.0005,
+   "vol": 645.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HFdezSQ5cSbLyQpxPsH8BRC4iYEVqmXuoyHTSVj5yBrF",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 117262.0,
+   "ath": 117262.0,
+   "fees": 0.0305,
+   "vol": 367544.0,
+   "jupiter": true
+  },
+  {
+   "ca": "AdShuTYYp3NYwM3EYixsUL4C74xjPDWQbrJJJMXUbxnH",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 114086.0,
+   "ath": 114086.0,
+   "fees": 0.0297,
+   "vol": 346313.0,
+   "jupiter": true
+  },
+  {
+   "ca": "C6MwAPk11BPMbZ77qrYL43Lu9RFBHEHAmDQqXNeuPCXS",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 86514.0,
+   "ath": 86514.0,
+   "fees": 0.0725,
+   "vol": 249438.0,
+   "jupiter": true
+  },
+  {
+   "ca": "99XLAnrwFvcWVAqGYZYB8MFHEhRJmsnNvqFSdkZC2jPL",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 395485328.0,
+   "ath": 395485328.0,
+   "fees": 0.011,
+   "vol": 71061.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8HxtFy6NADJeiA7hBZf8RsJhimcL6rpuWSRef6uBviWT",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 21114.0,
+   "ath": 21114.0,
+   "fees": 0.008,
+   "vol": 51542.0,
+   "jupiter": true
+  },
+  {
+   "ca": "5hejFLtErjJuh7kuPr2rXTTJHrKjJ3j58KCDS1gNauB5",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796554337130,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 13947.0,
+   "ath": 13947.0,
+   "fees": 0.0014,
+   "vol": 5659.0,
+   "jupiter": true
+  },
+  {
+   "ca": "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump",
+   "name": "Thanos Rot",
+   "symbol": "Thanos",
+   "at": 1796572503823,
+   "why": [
+    "wash"
+   ],
+   "mc": 1317.0,
+   "ath": 1317.0,
+   "fees": 1.2537,
+   "vol": 358463.0,
+   "jupiter": true
+  },
+  {
+   "ca": "D65MAqTjPjwPKjGvVmuWxNmhu4zn94Dcd2zgnhiC9ZAu",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796620891345,
+   "why": [
+    "wash"
+   ],
+   "mc": 1203.0,
+   "ath": 29013.0,
+   "fees": 1.6792,
+   "vol": 42148.0,
+   "jupiter": true
+  },
+  {
+   "ca": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
+   "name": "TrendTrader Pro",
+   "symbol": "TTP",
+   "at": 1796620891345,
+   "why": [
+    "wash"
+   ],
+   "mc": 4809.0,
+   "ath": 4809.0,
+   "fees": 3.8326,
+   "vol": 105974.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2ovfHhW8hBLGpt2x8oWPv4kTdz7xa73gmvXXXdsP5XHD",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796628678347,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 66133.26,
+   "ath": 66133.26,
+   "fees": 0.0004,
+   "vol": 672.0,
+   "jupiter": true
+  },
+  {
+   "ca": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+   "name": "DoomCoin",
+   "symbol": "DOOM",
+   "at": 1796635627502,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 64029.0,
+   "ath": 64029.0,
+   "fees": 0.8309,
+   "vol": 219750.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9ksE8nURrpRW6reaJ4VEXw2fA3EDbyRQnG4fu4YjwsWv",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796664026983,
+   "why": [
+    "wash"
+   ],
+   "mc": 0.16,
+   "ath": 651.0,
+   "fees": 0.0342,
+   "vol": 209349.0,
+   "jupiter": true
+  },
+  {
+   "ca": "B5h4RHHrsF3mYkvYZ6qSXqcbqFmzrGkLaQeA8tzAwu2C",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796734094066,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 64828.89,
+   "ath": 64828.89,
+   "fees": 0.0005,
+   "vol": 652.0,
+   "jupiter": true
+  },
+  {
+   "ca": "H4YF9ZLm1xQbP28BzNBcr6MwW6hgBy2kDoAsmRrQXFjH",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1796802667388,
+   "why": [
+    "wash"
+   ],
+   "mc": 57.0,
+   "ath": 57.0,
+   "fees": 0.0186,
+   "vol": 110990.0,
+   "jupiter": true
+  },
+  {
+   "ca": "HSHsK7xZiSxk6TwpkeEYKdvmsWP1ND5h6jbtoRyRSKKK",
+   "name": "Fuck You Pug",
+   "symbol": "FYP",
+   "at": 1796802667388,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 10290.0,
+   "ath": 10290.0,
+   "fees": 0.0179,
+   "vol": 35683.0,
+   "jupiter": true
+  },
+  {
+   "ca": "DKW6P61pcQ9rMh6B6LPLJUuU7f9UQBRr1VUbqQWfhwdj",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796841472742,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 66206.73,
+   "ath": 66206.73,
+   "fees": 0.0004,
+   "vol": 671.0,
+   "jupiter": true
+  },
+  {
+   "ca": "8ueRQ64UZD87biWjjG13xqKjDqy3RXPzyuxq1GdcUbG1",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796889281428,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 65413.57,
+   "ath": 65413.57,
+   "fees": 0.0008,
+   "vol": 675.0,
+   "jupiter": true
+  },
+  {
+   "ca": "92Kc2d7KXvvWF59gb2V4zN2NdjtRBXPHdPAgaM9KAdAU",
+   "name": "TikTok Fights",
+   "symbol": "Fights",
+   "at": 1796889281428,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 28110.0,
+   "ath": 28110.0,
+   "fees": 0.0181,
+   "vol": 535226.0,
+   "jupiter": true
+  },
+  {
+   "ca": "51684rXJeYqCvb2hrDEM6DXbXqhkTWfu9yPxSim7Js6H",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796950344421,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 63118.93,
+   "ath": 63118.93,
+   "fees": 0.0007,
+   "vol": 642.0,
+   "jupiter": true
+  },
+  {
+   "ca": "F7wqAd5MHAtnUd8XyJUMziMyfGoLuiAkeFSMq77yeWBW",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796950344421,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 64727.31,
+   "ath": 64727.31,
+   "fees": 0.0027,
+   "vol": 722.0,
+   "jupiter": true
+  },
+  {
+   "ca": "Con7iN54WYMP6E6agqU9SC37YN9Eao2y5vVhDjHSVxpc",
+   "name": "TikTok | Official Team",
+   "symbol": "TikTok US",
+   "at": 1796977114487,
+   "why": [
+    "wash"
+   ],
+   "mc": 1626.58,
+   "ath": 1626.58,
+   "fees": 0.7317,
+   "vol": 15472.0,
+   "jupiter": true
+  },
+  {
+   "ca": "CXcn1Dtp7HtsPc4NtzmL9gqSy2zX3tbcKwvRYcbo6SGh",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796997040193,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 60181.35,
+   "ath": 60181.35,
+   "fees": 0.0284,
+   "vol": 627.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BxKy4QoPmQ1ZD5p85hm6TxYzoXuNn6LUaK5EMp4g3BdF",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1796997040193,
+   "why": [
+    "wash",
+    "rug"
+   ],
+   "mc": 0.03,
+   "ath": 71472.0,
+   "fees": 0.0169,
+   "vol": 333677.0,
+   "jupiter": true
+  },
+  {
+   "ca": "4fv63PERTv5JmYSp7Pob5kTcooTyUbrfzR4DcHvvyDAL",
+   "name": "TikTok",
+   "symbol": "TIKTOK",
+   "at": 1797026321411,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 61958.16,
+   "ath": 61958.16,
+   "fees": 0.0025,
+   "vol": 627.0,
+   "jupiter": true
+  },
+  {
+   "ca": "2cnWpWHTKdmqDLAHRtyjGnjwGNu3tPW6WjRHHWg9sCQP",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1797026321411,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 90257.0,
+   "ath": 90257.0,
+   "fees": 0.0276,
+   "vol": 313877.0,
+   "jupiter": true
+  },
+  {
+   "ca": "BZAMuTZxzQ52Q52rjasvVPU3nX4DDRoVEDqiMMoJiSmP",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1797026321411,
+   "why": [
+    "fake_chart",
+    "wash"
+   ],
+   "mc": 21555.0,
+   "ath": 21555.0,
+   "fees": 0.006,
+   "vol": 30848.0,
+   "jupiter": true
+  },
+  {
+   "ca": "3FmHY4dPurJtyNBLMbVAvfzghXcLaQcqZ3ukqyPUx38U",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1797026321411,
+   "why": [
+    "wash"
+   ],
+   "mc": 7401.0,
+   "ath": 7401.0,
+   "fees": 0.0178,
+   "vol": 147641.0,
+   "jupiter": true
+  },
+  {
+   "ca": "9KPJ6KHYcDsg6VS7mXXzSzGJ2Jnkg5YcYGYMzQufpGeC",
+   "name": "TikTok",
+   "symbol": "TikTok",
+   "at": 1797026321411,
+   "why": [
+    "fake_chart"
+   ],
+   "mc": 14564.0,
+   "ath": 14564.0,
+   "fees": 0.0007,
+   "vol": 4968.0,
+   "jupiter": true
+  },
+  {
+   "ca": "27NXPmmpWxhNaEK25pDUsCYRUr45eq8Xu6pECFpFpump",
+   "name": "Fuck You Pug",
+   "symbol": "FYP",
+   "at": 1797026321411,
+   "why": [
+    "wash"
+   ],
+   "mc": 1616.87,
+   "ath": 1616.87,
+   "fees": 0.2485,
+   "vol": 5033.0,
+   "jupiter": true
+  }
+ ],
+ "antirug_last": {
+  "at": 1797068279136,
+  "filtered": 8,
+  "by_rule": {
+   "fake_chart": 5,
+   "wash": 5,
+   "rug": 1
+  },
+  "jupiter_coins": 14,
+  "jupiter_failed_calls": 0,
+  "fallback_coins": 0,
+  "sol_usd": 57.63556502969637
+ }
+}
