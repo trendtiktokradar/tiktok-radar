@@ -10,6 +10,17 @@ LOG="$ROOT/logs/ensure.log"
 PATTERN="/workspace/tiktok-radar/scripts/loop.sh"
 mkdir -p "$ROOT/logs"
 
+# trends v3 (detector siempre activo + vigilante): idempotente.
+if [ -x "$ROOT/experiments/trends/v3/run.sh" ]; then
+  "$ROOT/experiments/trends/v3/run.sh" ensure >/dev/null 2>&1 || true
+fi
+
+# Experimento detector de trends (48 h): relanzarlo si se cayó (p. ej. reinicio del box).
+# No toca el radar. Si no hay deadline o ya pasó, loop.sh ensure no hace nada.
+if [ -x "$ROOT/experiments/trends/loop.sh" ]; then
+  "$ROOT/experiments/trends/loop.sh" ensure >/dev/null 2>&1 || true
+fi
+
 if pgrep -f "$PATTERN" >/dev/null 2>&1; then
   exit 0
 fi
