@@ -7,7 +7,7 @@ from __future__ import annotations
 import sys, os, re, json, time, html as htmlmod, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime
+from datetime import datetime, timezone
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -33,6 +33,17 @@ TARDE_MC = 1_000_000
 TARDE_PREV_H = 6                            # coin creada >6 h antes de ver el trend = vieja
 REALERT_H = 12
 COIN_REALERT_H = 6
+
+# ---- Monid Free Social API (SOLO endpoint gratuito sft, coste $0.00) ----
+MONID_API_URL = "https://api.monid.ai/v1/run"
+MONID_PROVIDER = "sft"
+MONID_ENDPOINT = "/free/tiktok/search"
+MONID_MAX_DAY = 140                         # tope propio por día UTC (límite gratis 200/día; deja 60/día libres para chat)
+MONID_MAX_HOUR = 15                         # tope propio por hora (límite gratis 50/h)
+MONID_MAX_PER_PASS = 4                      # máx llamadas de fondo por pasada (~10 min)
+MONID_CACHE_S = 4 * 3600                    # refresco normal por término CC (4 h)
+MONID_CAND_CACHE_S = 30 * 60                # refresco rápido para términos nuevos o candidatos (30 min)
+MONID_MIN_VEL_S = 20 * 60                   # mínimo entre muestras de Monid para medir velocidad
 
 # ---- ruido ----
 NOISE = {
@@ -168,14 +179,100 @@ def tikwm_stats(term):
     except Exception as e:
         return None, type(e).__name__
 
-# ---- ganchos desactivados ----
-def monid_hook(term):
-    """GANCHO (desactivado hasta que exista MONID_API_KEY). Free Social API (freeapi.so): /free/tiktok/search
-    para medir visitas y velocidad de vídeos por término. Límite 50 llamadas/h y 200/día. Aún sin implementar:
-    falta la clave y probar el formato real de la API."""
+# ---- Monid Free Social API (activo cuando existe MONID_API_KEY) ----
+def monid_quota(st, now_s=None):
+    now_s = time.time() if now_s is None else now_s
+    day = datetime.fromtimestamp(now_s, timezone.utc).strftime("%Y-%m-%d")
+    q = st.setdefault("monid_quota", {"day": day, "day_calls": 0, "hour_ts": [], "paused_until": 0})
+    if q.get("day") != day:
+        q["day"] = day
+        q["day_calls"] = 0
+    q["hour_ts"] = [t for t in (q.get("hour_ts") or []) if now_s - t < 3600]
+    return q
+
+def monid_can_call(q, now_s=None):
+    now_s = time.time() if now_s is None else now_s
     if not os.environ.get("MONID_API_KEY"):
+        return False, "sin MONID_API_KEY"
+    if now_s < (q.get("paused_until") or 0):
+        return False, "en pausa por límite"
+    if (q.get("day_calls") or 0) >= MONID_MAX_DAY:
+        return False, f"tope diario ({MONID_MAX_DAY}/día)"
+    if len(q.get("hour_ts") or []) >= MONID_MAX_HOUR:
+        return False, f"tope horario ({MONID_MAX_HOUR}/h)"
+    return True, None
+
+def monid_record(q, now_s=None, counted=True):
+    now_s = time.time() if now_s is None else now_s
+    if counted:
+        q["day_calls"] = int(q.get("day_calls") or 0) + 1
+        q.setdefault("hour_ts", []).append(now_s)
+
+def _parse_iso_s(s):
+    if not s:
         return None
-    return None
+    try:
+        return datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+def monid_hook(term):
+    """Consulta Monid Free Social API (sft /free/tiktok/search, $0.00): top 20 vídeos de las últimas 24 h.
+    Devuelve (stats_dict, err_str, counted_bool). Nunca registra ni devuelve la API key."""
+    key = os.environ.get("MONID_API_KEY") or ""
+    if not key:
+        return None, "sin MONID_API_KEY", False
+    payload = json.dumps({
+        "provider": MONID_PROVIDER,
+        "endpoint": MONID_ENDPOINT,
+        "input": {"body": {"query": str(term), "limit": 20, "postedWithin": "yesterday", "sortBy": "most-liked"}},
+    }).encode()
+    req = urllib.request.Request(
+        MONID_API_URL,
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {key}",
+            "Content-Type": "application/json",
+            "User-Agent": "tiktok-radar-v3/1.0",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            raw = r.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
+        return None, f"HTTP {e.code}", (e.code not in (401, 402, 403, 429))
+    except Exception as e:
+        return None, type(e).__name__, False
+    try:
+        d = json.loads(raw)
+    except Exception:
+        return None, "bad json", True
+    pr_status = ((d.get("providerResponse") or {}).get("httpStatus"))
+    if pr_status == 404:
+        return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
+    if d.get("status") != "COMPLETED":
+        return None, str(d.get("status") or d.get("message") or "no-completed")[:60], True
+    vids = (d.get("output") or {}).get("videos") or []
+    if not vids:
+        return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
+    now_s = time.time()
+    views_24h = sum(int(v.get("views") or 0) for v in vids)
+    likes_24h = sum(int(v.get("likes") or 0) for v in vids)
+    shares_24h = sum(int(v.get("shares") or 0) for v in vids)
+    videos_6h = sum(1 for v in vids if (_parse_iso_s(v.get("postedAt")) or 0) >= now_s - 6 * 3600)
+    top_v = max(vids, key=lambda v: int(v.get("views") or 0))
+    return {
+        "videos_24h": len(vids),
+        "videos_6h": videos_6h,
+        "views_24h": views_24h,
+        "top_views": int(top_v.get("views") or 0),
+        "likes_24h": likes_24h,
+        "shares_24h": shares_24h,
+        "top_url": top_v.get("url"),
+    }, None, True
 
 def breakout_hook():
     """GANCHO (desactivado): canciones y sonidos 'Breakout' de Creative Center. Necesita sesión de TikTok
@@ -248,10 +345,18 @@ def coin_line(c):
             f"<code>{esc(ca)}</code>\n"
             f"<a href=\"https://dexscreener.com/solana/{ca}\">DexScreener</a> · <a href=\"https://gmgn.ai/sol/token/{ca}\">GMGN</a>")
 
-def alert_text(t, why, level, coins, bonus):
+def alert_text(t, why, level, coins, bonus, monid=None, mvel=None):
     ico = "🔥" if level >= 2 else "👀"
     cc = ",".join(t.get("countries") or [])
     lines = [f"{ico} <b>#{esc(t['term'])}</b> sube en TikTok ({esc(cc)})", esc(why)]
+    if monid and (monid.get("views_24h") or 0) > 0:
+        m_parts = [f"{monid.get('videos_24h', 0)} vídeos"]
+        if monid.get("videos_6h"):
+            m_parts[0] += f" ({monid['videos_6h']} en 6h)"
+        m_parts.append(f"{fmt_num(monid['views_24h'])} visitas (top {fmt_num(monid.get('top_views'))})")
+        if mvel and mvel.get("views_h", 0) > 0:
+            m_parts.append(f"+{fmt_num(mvel['views_h'])}/h")
+        lines.append("📊 TikTok 24h: " + " · ".join(m_parts))
     if bonus:
         lines.append("➕ " + esc(bonus))
     if coins:
@@ -260,7 +365,10 @@ def alert_text(t, why, level, coins, bonus):
             lines.append(f"(+{len(coins)-1} coins más; la mejor arriba)")
     else:
         lines.append("🪙 Sin coin en Solana todavía (si sale una nueva, te aviso).")
-    lines.append(f"<a href=\"https://www.tiktok.com/tag/{urllib.parse.quote(t['term'])}\">Ver en TikTok</a>")
+    links = [f"<a href=\"https://www.tiktok.com/tag/{urllib.parse.quote(t['term'])}\">Ver en TikTok</a>"]
+    if monid and monid.get("top_url"):
+        links.append(f"<a href=\"{esc(monid['top_url'])}\">Vídeo top 24h</a>")
+    lines.append(" · ".join(links))
     return "\n".join(lines)
 
 _alert_text_orig = alert_text
@@ -336,7 +444,7 @@ def run_pass():
     tt_targets = []
     for g in tracked:
         p = prev_terms.get(g["gk"], {}).get("tt")
-        if not p or (t_ms - p["t"]) >= MIN_TT_INTERVAL_S * 1000 or first_pass:
+        if not p or t_ms - p["t"] >= MIN_TT_INTERVAL_S * 1000:
             tt_targets.append(g)
     tt_targets = tt_targets[:TT_MAX_TRACK]
     tt_res, tt_err = {}, 0
@@ -350,6 +458,48 @@ def run_pass():
         gk, (stt, err) = _tt(g)
         if stt: tt_res[gk] = stt
         else: tt_err += 1
+    # 4b) Monid Free Social API (enriquecimiento 24 h con caché y control estricto de cuota)
+    mq = monid_quota(st)
+    monid_res, mn_err, mn_errs_list = {}, 0, []
+    def _call_monid(g):
+        nonlocal mn_err
+        ok_q, reason = monid_can_call(mq)
+        if not ok_q:
+            return None, reason
+        stt, err, counted = monid_hook(g["term"])
+        monid_record(mq, counted=counted)
+        if stt is not None:
+            monid_res[g["gk"]] = stt
+            return stt, None
+        mn_err += 1
+        if err in ("HTTP 429", "HTTP 402"):
+            mq["paused_until"] = time.time() + 3600
+        if err and len(mn_errs_list) < 4:
+            mn_errs_list.append(f"monid {g['term']}: {err}")
+        return None, err
+
+    if os.environ.get("MONID_API_KEY"):
+        mn_queue = []
+        for g in tracked:
+            p = prev_terms.get(g["gk"])
+            pm = (p or {}).get("monid")
+            age_s = (t_ms - pm["t"]) / 1000 if pm and pm.get("t") else 1e9
+            usgb = 0 if any(c in ("US", "GB") for c in g["countries"]) else 1
+            is_new_cc = p is None
+            tt_failed = g["gk"] not in tt_res
+            rising = g["curve_v"] >= 8 or (p is not None and any((p.get("cc") or {}).get(lk, 0) - rk >= 2 for lk, rk in g["cc"].items()))
+            if (is_new_cc or tt_failed) and age_s >= MONID_CAND_CACHE_S:
+                mn_queue.append((0, usgb, -age_s, g))
+            elif rising and age_s >= MONID_CAND_CACHE_S:
+                mn_queue.append((1, usgb, -age_s, g))
+            elif age_s >= MONID_CACHE_S:
+                mn_queue.append((2, usgb, -age_s, g))
+        mn_queue.sort(key=lambda x: (x[0], x[1], x[2]))
+        for _, _, _, g in mn_queue[:MONID_MAX_PER_PASS]:
+            ok_q, _ = monid_can_call(mq)
+            if not ok_q:
+                break
+            _call_monid(g)
     # 5) evaluar subida
     candidates = []
     new_terms = 0
@@ -396,6 +546,22 @@ def run_pass():
                     score += 2; why.append(f"visitas +{fmt_num(dv/hrs)}/h ({pct:.1f}%/h), vídeos +{fmt_num(dn/hrs)}/h")
         if tt:
             p["tt"] = {"t": t_ms, **tt}
+        # enriquecimiento y velocidad de visitas 24 h (Monid)
+        mn = monid_res.get(gk)
+        mvel = None
+        if mn and not first_pass:
+            pm = p.get("monid")
+            if pm and pm.get("t") and t_ms - pm["t"] >= MONID_MIN_VEL_S * 1000 and (pm.get("views_24h") or 0) > 0:
+                hrs = (t_ms - pm["t"]) / 3600000
+                dv = mn["views_24h"] - pm["views_24h"]
+                pct = (dv / pm["views_24h"] * 100 / hrs)
+                mvel = {"views_h": dv / hrs, "pct_h": pct}
+                if in_cc and dv / hrs >= 100_000 and pct >= 5.0 and mn.get("videos_24h", 0) >= 5:
+                    score += 2; why.append(f"Monid 24h +{fmt_num(dv/hrs)} visitas/h ({pct:.0f}%/h)")
+            if in_cc and score > 0 and mn.get("views_24h", 0) >= 500_000 and mn.get("videos_6h", 0) >= 2:
+                score += 1; why.append(f"vídeos 24h calientes ({mn['videos_24h']} vids, {fmt_num(mn['views_24h'])} visitas)")
+        if mn:
+            p["monid"] = {"t": t_ms, **mn}
         # bonus X / Reddit / GT / KYM (nunca obligatorio)
         bonus = []
         if "x" in g["src"] and g["x_geos"]:
@@ -406,17 +572,31 @@ def run_pass():
             bonus.append("en Know Your Meme")
         if score >= 3 and bonus:
             score += 2 if any("X" in b for b in bonus) else 1
-        if g["curve_v"] >= 8 and in_cc:
-            pass
         p["term"] = g["term"]
         p["cc"] = g["cc"]; p["countries"] = g["countries"]; p["last_seen_ms"] = t_ms
         p["variants"] = g["variants"][:6]; p["src"] = sorted(g["src"])
         if score >= 3 and not first_pass:
-            candidates.append((score, g, p, why, bonus, vel))
+            candidates.append((score, g, p, why, bonus, vel, mvel))
     # 6) coins + alertas
     alerts_sent = 0
-    errors = []
+    errors = list(mn_errs_list)
     candidates.sort(key=lambda x: -x[0])
+    # asegurar datos recientes de Monid para los candidatos top antes de alertar (hasta 2 llamadas extra si hay cuota)
+    if os.environ.get("MONID_API_KEY"):
+        extra = 0
+        for _, g, p, _, _, _, _ in candidates[:4]:
+            if extra >= 2:
+                break
+            pm = p.get("monid")
+            if pm and pm.get("t") and (t_ms - pm["t"]) < MONID_CAND_CACHE_S * 1000:
+                continue
+            ok_q, _ = monid_can_call(mq)
+            if not ok_q:
+                break
+            stt, _ = _call_monid(g)
+            extra += 1
+            if stt:
+                p["monid"] = {"t": t_ms, **stt}
     # además: términos ya alertados en las últimas 48 h -> mirar si ha salido coin nueva
     watch = [(gk, p) for gk, p in prev_terms.items() if p.get("alerted_ts") and t_ms - p["alerted_ts"] < 48 * 3600000
              and t_ms - p.get("coin_alert_ts", 0) > COIN_REALERT_H * 3600000 and gk in G]
@@ -428,13 +608,15 @@ def run_pass():
     with ThreadPoolExecutor(4) as ex:
         for gk, cs in ex.map(lambda a: _coins(*a), jobs):
             coins_by[gk] = cs
-    for score, g, p, why, bonus, vel in candidates[:8]:
+    for score, g, p, why, bonus, vel, mvel in candidates[:8]:
         level = 2 if score >= 6 else 1
         recently = t_ms - p["alerted_ts"] < REALERT_H * 3600000
         if p["alerted_ts"] and recently and level <= p["alerted_level"]:
             continue
         coins = coins_by.get(g["gk"], [])
-        txt = alert_text(g, "; ".join(why), level, coins, "; ".join(bonus))
+        pm = p.get("monid")
+        monid_for_alert = pm if (pm and pm.get("t") and t_ms - pm["t"] < 6 * 3600000) else None
+        txt = alert_text(g, "; ".join(why), level, coins, "; ".join(bonus), monid=monid_for_alert, mvel=mvel)
         ok, err = tg_send(txt)
         if ok:
             alerts_sent += 1
@@ -443,7 +625,7 @@ def run_pass():
             if coins: p["coin_alert_ts"] = t_ms
             with open(ALERTS_F, "a") as f:
                 f.write(json.dumps({"t": t_ms, "iso": ts(t_ms), "type": "trend", "gk": g["gk"], "term": g["term"], "score": score, "level": level,
-                                    "why": why, "bonus": bonus, "coins": [c["ca"] for c in coins]}, ensure_ascii=False) + "\n")
+                                    "why": why, "bonus": bonus, "monid": monid_for_alert, "coins": [c["ca"] for c in coins]}, ensure_ascii=False) + "\n")
         else:
             errors.append(f"tg {err}")
         time.sleep(0.4)
@@ -475,14 +657,18 @@ def run_pass():
     dur = round(time.time() - t0, 1)
     src_ok = {k: v["ok"] for k, v in res.items()}
     src_ok["tikwm"] = (len(tt_res) > 0) or not tt_targets
+    has_monid_key = bool(os.environ.get("MONID_API_KEY"))
+    src_ok["monid"] = has_monid_key and (len(monid_res) > 0 or (mn_err == 0 and time.time() >= (mq.get("paused_until") or 0)))
+    monid_info = {"ok": len(monid_res), "err": mn_err, "day_calls": mq.get("day_calls", 0), "day_cap": MONID_MAX_DAY,
+                  "hour_calls": len(mq.get("hour_ts") or []), "hour_cap": MONID_MAX_HOUR}
     summary = {"t": t_ms, "iso": ts(t_ms), "pass": st["passes"], "baseline": first_pass, "dur_s": dur, "terms": len(G), "new_terms": new_terms,
                "cc_items": len(res["cc"]["items"]), "candidates": len(candidates), "alerts_sent": alerts_sent, "tt_ok": len(tt_res), "tt_err": tt_err,
-               "src_ok": src_ok, "errors": (sum((v.get("errors") or [] for v in res.values()), []) + errors)[:12]}
+               "monid": monid_info, "src_ok": src_ok, "errors": (sum((v.get("errors") or [] for v in res.values()), []) + errors)[:12]}
     with open(PASSES_F, "a") as f:
         f.write(json.dumps(summary, ensure_ascii=False) + "\n")
     LATEST_F.write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     HEART_F.write_text(str(int(time.time())))
-    print(json.dumps({k: summary[k] for k in ("iso", "pass", "baseline", "dur_s", "terms", "new_terms", "candidates", "alerts_sent", "src_ok")}, ensure_ascii=False))
+    print(json.dumps({k: summary[k] for k in ("iso", "pass", "baseline", "dur_s", "terms", "new_terms", "candidates", "alerts_sent", "monid", "src_ok")}, ensure_ascii=False))
     return summary
 
 if __name__ == "__main__":
