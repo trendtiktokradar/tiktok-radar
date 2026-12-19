@@ -43,7 +43,15 @@ MONID_MAX_HOUR = 15                         # tope propio por hora (límite grat
 MONID_MAX_PER_PASS = 4                      # máx llamadas de fondo por pasada (~10 min)
 MONID_CACHE_S = 4 * 3600                    # refresco normal por término CC (4 h)
 MONID_CAND_CACHE_S = 30 * 60                # refresco rápido para términos nuevos o candidatos (30 min)
+MONID_NON_CC_CACHE_S = 12 * 3600            # refresco largo para términos fuera de CC que no despegaron (12 h)
 MONID_MIN_VEL_S = 20 * 60                   # mínimo entre muestras de Monid para medir velocidad
+
+EMPTY_MONID = {
+    "videos_24h": 0, "videos_6h": 0, "videos_50k": 0, "secondary_50k": 0,
+    "views_24h": 0, "likes_24h": 0, "shares_24h": 0,
+    "top_views": 0, "top_likes": 0, "top_shares": 0, "top_like_ratio": 0.0,
+    "top_url": None, "empty": True,
+}
 
 # ---- ruido ----
 NOISE = {
@@ -56,6 +64,33 @@ NOISE = {
     "follow", "like", "share", "subscribe", "photo", "photos", "pic", "pics", "life", "family", "friends",
     "justgolive", "golive", "livestream", "stream", "reels", "shorts", "capcut", "edit", "edits",
 }
+NON_CC_NOISE_WORDS = {
+    # clima, salud, servicios, tráfico, finanzas genéricas
+    "weather", "forecast", "symptoms", "pension", "flight", "flights", "traffic", "lottery", "powerball",
+    "horoscope", "earthquake", "hurricane", "storm", "whatsapp", "instagram", "facebook", "youtube",
+    "google", "amazon", "netflix", "spotify", "apple", "microsoft", "tesla", "nvidia", "stock", "stocks",
+    "earnings", "mortgage", "inflation", "tariff", "tariffs", "senate", "congress", "parliament",
+    "president", "minister", "mayor", "police", "arrested", "shooting", "murder", "killed", "died",
+    "obituary", "funeral", "ceasefire", "gaza", "ukraine", "israel", "russia", "china", "tiempo",
+    "eltiempo", "clima", "loteria", "bonoloto", "primitiva", "euromillones", "halted", "recall",
+    # deportes rutinarios
+    "nba", "nfl", "nhl", "mlb", "wnba", "ufc", "f1", "premier", "laliga", "champions", "europa",
+    "bundesliga", "playoffs", "score", "scores", "standings", "fixtures", "lineup", "injury", "transfer",
+    "highlights", "quarterback", "touchdown", "goalkeeper", "packers", "bills", "chiefs", "eagles",
+    "cowboys", "lakers", "celtics", "warriors", "yankees", "dodgers", "arsenal", "chelsea", "liverpool",
+    "manchester", "barcelona", "madrid", "atletico", "juventus", "bayern", "psg", "gophers",
+    # saludos / relleno diario en X
+    "mondaymotivation", "mondayvibes", "tuesdaythoughts", "wednesdaywisdom", "throwbackthursday",
+    "fridayfeeling", "fridayvibes", "saturdayvibes", "sundayvibes", "goodmorning", "goodmonday",
+    "happyfriday", "happymonday", "buenosdias", "felizlunes", "felizviernes",
+}
+NON_CC_NOISE_RE = re.compile(
+    r"(?:\bvs\.?\b|\bv\b|\bweather\b|\bsymptoms\b|\bforecast\b|\bscore\b|\bstandings\b|"
+    r"\bplayoffs?\b|\bchampions league\b|\bpremier league\b|\bworld cup\b|\bstate pension\b|"
+    r"\bthời tiết\b|\bgood (?:morning|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b|"
+    r"\bhappy (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b)",
+    re.IGNORECASE,
+)
 VARIANT_SUFFIX = ("official", "trend", "challenge", "edit", "memes", "meme", "coin", "new", "video", "fyp", "movie", "game", "online", "trailer")
 BIG_ROMAN = ("vi", "iv", "ii", "iii")
 
@@ -68,6 +103,44 @@ def is_noise(term):
     if not re.search(r"[a-z0-9]", k):
         return False
     return False
+
+def is_non_cc_noise(term, is_kym=False):
+    """Filtro extra para candidatos de Google Trends / X / KYM antes de gastar cuota de Monid."""
+    if is_noise(term):
+        return True
+    raw = str(term or "").strip()
+    if len(raw) < 3:
+        return True
+    k = S.norm(raw)
+    if k in NON_CC_NOISE_WORDS:
+        return True
+    if is_kym:
+        return False
+    if NON_CC_NOISE_RE.search(raw):
+        return True
+    words = [w.lower() for w in re.findall(r"[A-Za-z0-9]+", raw)]
+    if not words:
+        return True
+    if any(w in NON_CC_NOISE_WORDS for w in words):
+        return True
+    # Una sola palabra corta (<5 letras) sin camelCase suele ser ruido en GT/X
+    if len(words) == 1 and len(words[0]) < 5 and not re.search(r"[a-z][A-Z]", raw):
+        return True
+    # Frases demasiado largas de titulares de noticias (>6 palabras) rara vez son un trend buscable
+    if len(words) > 6:
+        return True
+    return False
+
+def monid_query_term(term):
+    """Limpia títulos largos (ej. KYM 'A / B (Slang)') para consultar mejor en TikTok search."""
+    s = str(term or "").strip().lstrip("#")
+    if " / " in s:
+        part = s.split(" / ", 1)[0].strip()
+        if len(part) >= 3:
+            s = part
+    s = re.sub(r"\s*\([^)]{1,30}\)\s*$", "", s).strip()
+    s = s.strip('"\' ')
+    return s[:80] if len(s) > 80 else s
 
 def base_key(term):
     k = S.norm(term)
@@ -216,16 +289,109 @@ def _parse_iso_s(s):
     except Exception:
         return None
 
+def compute_monid_stats(vids, now_s=None):
+    """Calcula métricas 24 h por vídeo a partir de la lista devuelta por Monid."""
+    if not vids:
+        return dict(EMPTY_MONID)
+    now_s = time.time() if now_s is None else now_s
+    views_24h = sum(int(v.get("views") or 0) for v in vids)
+    likes_24h = sum(int(v.get("likes") or 0) for v in vids)
+    shares_24h = sum(int(v.get("shares") or 0) for v in vids)
+    videos_6h = sum(1 for v in vids if (_parse_iso_s(v.get("postedAt")) or 0) >= now_s - 6 * 3600)
+    videos_50k = sum(1 for v in vids if int(v.get("views") or 0) >= 50_000)
+    top_v = max(vids, key=lambda v: int(v.get("views") or 0))
+    top_views = int(top_v.get("views") or 0)
+    top_likes = int(top_v.get("likes") or 0)
+    top_shares = int(top_v.get("shares") or 0)
+    top_like_ratio = round(top_likes / top_views, 4) if top_views > 0 else 0.0
+    secondary_50k = max(0, videos_50k - (1 if top_views >= 50_000 else 0))
+    return {
+        "videos_24h": len(vids),
+        "videos_6h": videos_6h,
+        "videos_50k": videos_50k,
+        "secondary_50k": secondary_50k,
+        "views_24h": views_24h,
+        "likes_24h": likes_24h,
+        "shares_24h": shares_24h,
+        "top_views": top_views,
+        "top_likes": top_likes,
+        "top_shares": top_shares,
+        "top_like_ratio": top_like_ratio,
+        "top_url": top_v.get("url"),
+    }
+
+def eval_viral_rules(mn):
+    """Evalúa las 3 reglas de viralidad temprana con datos Monid 24 h.
+    Devuelve (level, label, reason) o (0, None, None).
+    Prioridad: Bombazo rápido (N2) > Explotando (N2) > Despegando (N1).
+    """
+    if not mn or mn.get("empty"):
+        return 0, None, None
+    views_24h = int(mn.get("views_24h") or 0)
+    videos_50k = int(mn.get("videos_50k") or 0)
+    top_views = int(mn.get("top_views") or 0)
+    top_likes = int(mn.get("top_likes") or 0)
+    top_shares = int(mn.get("top_shares") or 0)
+    top_like_ratio = mn.get("top_like_ratio")
+    if top_like_ratio is None:
+        top_like_ratio = (top_likes / top_views) if top_views > 0 else 0.0
+    else:
+        top_like_ratio = float(top_like_ratio)
+    secondary_50k = mn.get("secondary_50k")
+    if secondary_50k is None:
+        secondary_50k = max(0, videos_50k - (1 if top_views >= 50_000 else 0))
+    else:
+        secondary_50k = int(secondary_50k)
+
+    # Nivel 2 — 🚀 BOMBAZO RÁPIDO (1 solo vídeo < 24 h >= 5M views)
+    if top_views >= 5_000_000:
+        reason = (f"1 vídeo <24h supera 5M views: líder {fmt_num(top_views)} views, "
+                  f"{fmt_num(top_likes)} likes ({top_like_ratio*100:.1f}%), {fmt_num(top_shares)} shares")
+        return 2, "🚀 BOMBAZO RÁPIDO", reason
+
+    # Nivel 2 — 🔥 EXPLOTANDO (trend confirmado)
+    r2_leader = (top_views >= 1_000_000 and top_likes >= 80_000 and secondary_50k >= 2)
+    r2_wave = (views_24h >= 2_000_000 and videos_50k >= 3)
+    if r2_leader or r2_wave:
+        if r2_leader:
+            reason = (f"líder {fmt_num(top_views)} views / {fmt_num(top_likes)} likes ({top_like_ratio*100:.1f}%) "
+                      f"+ {secondary_50k} vídeos secundarios ≥50k (suma 24h: {fmt_num(views_24h)})")
+        else:
+            reason = (f"{videos_50k} vídeos ≥50k suman {fmt_num(views_24h)} views en 24h "
+                      f"(líder {fmt_num(top_views)} views, {fmt_num(top_likes)} likes / {top_like_ratio*100:.1f}%)")
+        return 2, "🔥 EXPLOTANDO", reason
+
+    # Nivel 1 — 🟡 DESPEGANDO (ola temprana)
+    if (videos_50k >= 3 or views_24h >= 500_000) and top_views >= 150_000 and (top_like_ratio >= 0.10 or top_shares >= 1_500):
+        reason = (f"{videos_50k} vídeos ≥50k (suma 24h: {fmt_num(views_24h)}) · "
+                  f"líder {fmt_num(top_views)} views, {fmt_num(top_likes)} likes ({top_like_ratio*100:.1f}%), "
+                  f"{fmt_num(top_shares)} shares")
+        return 1, "🟡 DESPEGANDO", reason
+
+    return 0, None, None
+
+def should_alert(p, level, t_ms):
+    """Permite subir de nivel (1 -> 2) incluso dentro de REALERT_H; bloquea mismo/menor nivel en REALERT_H."""
+    if level <= 0:
+        return False
+    alerted_ts = p.get("alerted_ts") or 0
+    alerted_level = int(p.get("alerted_level") or 0)
+    recently = (t_ms - alerted_ts) < REALERT_H * 3600000
+    if alerted_ts and recently and level <= alerted_level:
+        return False
+    return True
+
 def monid_hook(term):
     """Consulta Monid Free Social API (sft /free/tiktok/search, $0.00): top 20 vídeos de las últimas 24 h.
     Devuelve (stats_dict, err_str, counted_bool). Nunca registra ni devuelve la API key."""
     key = os.environ.get("MONID_API_KEY") or ""
     if not key:
         return None, "sin MONID_API_KEY", False
+    q_term = monid_query_term(term)
     payload = json.dumps({
         "provider": MONID_PROVIDER,
         "endpoint": MONID_ENDPOINT,
-        "input": {"body": {"query": str(term), "limit": 20, "postedWithin": "yesterday", "sortBy": "most-liked"}},
+        "input": {"body": {"query": q_term, "limit": 20, "postedWithin": "yesterday", "sortBy": "most-liked"}},
     }).encode()
     req = urllib.request.Request(
         MONID_API_URL,
@@ -242,7 +408,7 @@ def monid_hook(term):
             raw = r.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as e:
         if e.code == 404:
-            return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
+            return dict(EMPTY_MONID), None, False
         return None, f"HTTP {e.code}", (e.code not in (401, 402, 403, 429))
     except Exception as e:
         return None, type(e).__name__, False
@@ -252,27 +418,13 @@ def monid_hook(term):
         return None, "bad json", True
     pr_status = ((d.get("providerResponse") or {}).get("httpStatus"))
     if pr_status == 404:
-        return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
+        return dict(EMPTY_MONID), None, False
     if d.get("status") != "COMPLETED":
         return None, str(d.get("status") or d.get("message") or "no-completed")[:60], True
     vids = (d.get("output") or {}).get("videos") or []
     if not vids:
-        return {"videos_24h": 0, "videos_6h": 0, "views_24h": 0, "top_views": 0, "likes_24h": 0, "shares_24h": 0, "top_url": None, "empty": True}, None, False
-    now_s = time.time()
-    views_24h = sum(int(v.get("views") or 0) for v in vids)
-    likes_24h = sum(int(v.get("likes") or 0) for v in vids)
-    shares_24h = sum(int(v.get("shares") or 0) for v in vids)
-    videos_6h = sum(1 for v in vids if (_parse_iso_s(v.get("postedAt")) or 0) >= now_s - 6 * 3600)
-    top_v = max(vids, key=lambda v: int(v.get("views") or 0))
-    return {
-        "videos_24h": len(vids),
-        "videos_6h": videos_6h,
-        "views_24h": views_24h,
-        "top_views": int(top_v.get("views") or 0),
-        "likes_24h": likes_24h,
-        "shares_24h": shares_24h,
-        "top_url": top_v.get("url"),
-    }, None, True
+        return dict(EMPTY_MONID), None, False
+    return compute_monid_stats(vids), None, True
 
 def breakout_hook():
     """GANCHO (desactivado): canciones y sonidos 'Breakout' de Creative Center. Necesita sesión de TikTok
@@ -345,18 +497,42 @@ def coin_line(c):
             f"<code>{esc(ca)}</code>\n"
             f"<a href=\"https://dexscreener.com/solana/{ca}\">DexScreener</a> · <a href=\"https://gmgn.ai/sol/token/{ca}\">GMGN</a>")
 
-def alert_text(t, why, level, coins, bonus, monid=None, mvel=None):
-    ico = "🔥" if level >= 2 else "👀"
-    cc = ",".join(t.get("countries") or [])
-    lines = [f"{ico} <b>#{esc(t['term'])}</b> sube en TikTok ({esc(cc)})", esc(why)]
+def _src_ctx(t):
+    src_names = {"cc": "TikTok CC", "gt": "Google Trends", "x": "X", "kym": "Know Your Meme"}
+    parts = []
+    if t.get("countries"):
+        parts.append(",".join(t["countries"][:5]))
+    srcs = [src_names.get(s, s) for s in sorted(t.get("src") or []) if s != "cc" or not t.get("countries")]
+    if srcs:
+        parts.append("+".join(srcs))
+    return " · ".join(parts) or "TikTok"
+
+def alert_text(t, why, level, coins, bonus, monid=None, mvel=None, viral_label=None):
+    ctx = _src_ctx(t)
+    if viral_label:
+        header = f"{viral_label} · <b>{esc(t['term'])}</b> ({esc(ctx)})"
+    else:
+        ico = "🔥" if level >= 2 else "👀"
+        header = f"{ico} <b>#{esc(t['term'])}</b> sube en TikTok ({esc(ctx)})"
+    lines = [header, esc(why)]
     if monid and (monid.get("views_24h") or 0) > 0:
-        m_parts = [f"{monid.get('videos_24h', 0)} vídeos"]
-        if monid.get("videos_6h"):
-            m_parts[0] += f" ({monid['videos_6h']} en 6h)"
-        m_parts.append(f"{fmt_num(monid['views_24h'])} visitas (top {fmt_num(monid.get('top_views'))})")
+        top_v = int(monid.get("top_views") or 0)
+        top_l = int(monid.get("top_likes") or 0)
+        top_s = int(monid.get("top_shares") or 0)
+        ratio = monid.get("top_like_ratio")
+        if ratio is None:
+            ratio = (top_l / top_v) if top_v > 0 else 0.0
+        v50 = int(monid.get("videos_50k") or 0)
+        v24 = int(monid.get("videos_24h") or 0)
+        v6 = int(monid.get("videos_6h") or 0)
+        lines.append(
+            f"🎬 Vídeo líder 24h: {fmt_num(top_v)} views · {fmt_num(top_l)} likes ({float(ratio)*100:.1f}%) · {fmt_num(top_s)} shares"
+        )
+        m_parts = [f"{v50} vídeos ≥50k (de {v24} en 24h" + (f", {v6} en 6h)" if v6 else ")")]
+        m_parts.append(f"suma 24h {fmt_num(monid['views_24h'])} views")
         if mvel and mvel.get("views_h", 0) > 0:
             m_parts.append(f"+{fmt_num(mvel['views_h'])}/h")
-        lines.append("📊 TikTok 24h: " + " · ".join(m_parts))
+        lines.append("📊 Ola 24h: " + " · ".join(m_parts))
     if bonus:
         lines.append("➕ " + esc(bonus))
     if coins:
@@ -365,18 +541,72 @@ def alert_text(t, why, level, coins, bonus, monid=None, mvel=None):
             lines.append(f"(+{len(coins)-1} coins más; la mejor arriba)")
     else:
         lines.append("🪙 Sin coin en Solana todavía (si sale una nueva, te aviso).")
-    links = [f"<a href=\"https://www.tiktok.com/tag/{urllib.parse.quote(t['term'])}\">Ver en TikTok</a>"]
+    q_enc = urllib.parse.quote(monid_query_term(t["term"]))
+    links = [f"<a href=\"https://www.tiktok.com/search?q={q_enc}\">Buscar en TikTok</a>"]
+    if "cc" in (t.get("src") or []):
+        links.append(f"<a href=\"https://www.tiktok.com/tag/{urllib.parse.quote(t['term'])}\">Hashtag</a>")
     if monid and monid.get("top_url"):
-        links.append(f"<a href=\"{esc(monid['top_url'])}\">Vídeo top 24h</a>")
+        links.append(f"<a href=\"{esc(monid['top_url'])}\">Vídeo líder 24h</a>")
     lines.append(" · ".join(links))
-    return "\n".join(lines)
-
-_alert_text_orig = alert_text
-def alert_text(*a, **k):
-    t = _alert_text_orig(*a, **k)
+    out = "\n".join(lines)
     if os.environ.get("V3_TEST"):
-        t = "🧪 <b>PRUEBA</b> (término reiniciado a propósito para probar el aviso)" + chr(10) + t
-    return t
+        out = "🧪 <b>PRUEBA</b> (término reiniciado a propósito para probar el aviso)\n" + out
+    return out
+
+def build_monid_queue(G, prev_terms, tt_res, t_ms):
+    """Construye la cola priorizada de candidatos para consultar en Monid (CC + GT + X + KYM).
+    Prioridad 0: CC nuevo/subiendo (US/GB primero) o término en >=2 fuentes (sin ruido).
+    Prioridad 1: KYM nuevo o GT/X nuevo en US/GB (con filtro anti-ruido) o alerta N1 pendiente de subir a N2.
+    Prioridad 2: refresco normal CC y otros países EU (ES, FR, DE, IT).
+    """
+    mn_queue = []
+    for g in G.values():
+        gk = g["gk"]
+        p = prev_terms.get(gk)
+        pm = (p or {}).get("monid")
+        age_s = (t_ms - pm["t"]) / 1000 if pm and pm.get("t") else 1e9
+        in_cc = "cc" in g["src"]
+        in_kym = "kym" in g["src"]
+        multi_src = len(g["src"]) >= 2
+        geos = set(g.get("countries") or []) | set(g.get("gt_geos") or []) | set(g.get("x_geos") or [])
+        usgb = 0 if ("US" in geos or "GB" in geos) else 1
+        n1_watching = bool(p and int(p.get("alerted_level") or 0) == 1 and (t_ms - (p.get("alerted_ts") or 0)) < 24 * 3600000)
+
+        if in_cc:
+            is_new_cc = p is None
+            tt_failed = gk not in tt_res
+            rising = g["curve_v"] >= 8 or (p is not None and any((p.get("cc") or {}).get(lk, 0) - rk >= 2 for lk, rk in g["cc"].items()))
+            if (is_new_cc or rising or multi_src or tt_failed or n1_watching) and age_s >= MONID_CAND_CACHE_S:
+                mn_queue.append((0, usgb, -age_s, g))
+            elif age_s >= MONID_CACHE_S:
+                mn_queue.append((2, usgb, -age_s, g))
+            continue
+
+        # Candidatos fuera de CC: GT, X, KYM
+        if is_non_cc_noise(g["term"], is_kym=in_kym):
+            continue
+        is_new_term = (p is None) or (pm is None)
+        if multi_src:
+            min_cache = MONID_CAND_CACHE_S if (is_new_term or n1_watching) else MONID_NON_CC_CACHE_S
+            if age_s >= min_cache:
+                mn_queue.append((0, usgb, -age_s, g))
+        elif in_kym:
+            min_cache = MONID_CAND_CACHE_S if (is_new_term or n1_watching) else MONID_NON_CC_CACHE_S
+            if age_s >= min_cache:
+                mn_queue.append((1, 0, -age_s, g))
+        elif usgb == 0:
+            # GT o X en US/GB
+            min_cache = MONID_CAND_CACHE_S if (is_new_term or n1_watching) else MONID_NON_CC_CACHE_S
+            if age_s >= min_cache:
+                mn_queue.append((1, 0, -age_s, g))
+        else:
+            # Otros países EU (ES, FR, DE, IT) en GT/X -> prioridad 2 solo si es nuevo o N1
+            min_cache = MONID_CAND_CACHE_S if n1_watching else MONID_NON_CC_CACHE_S
+            if (is_new_term or n1_watching) and age_s >= min_cache:
+                mn_queue.append((2, 1, -age_s, g))
+
+    mn_queue.sort(key=lambda x: (x[0], x[1], x[2]))
+    return mn_queue
 
 def load_state():
     try:
@@ -399,7 +629,7 @@ def run_pass():
         if is_noise(term):
             return None
         k = S.norm(term)
-        rec = raw_terms.setdefault(k, {"term": term.lstrip("#"), "key": k, "cc": {}, "countries": [], "src": set(), "curve_v": 0.0})
+        rec = raw_terms.setdefault(k, {"term": term.lstrip("#"), "key": k, "cc": {}, "countries": [], "gt_geos": [], "x_geos": [], "src": set(), "curve_v": 0.0})
         return rec
     for it in res["cc"]["items"]:
         r = add(it["term"])
@@ -413,12 +643,17 @@ def run_pass():
             r["curve_v"] = max(r["curve_v"], S.cc_velocity([{"v": v} for v in it["curve"]]))
     gt_terms = {}
     for it in res["gt"]["items"]:
-        r = add(it["term"]);
-        if r: r["src"].add("gt"); gt_terms.setdefault(S.norm(it["term"]), []).append(it["geo"])
+        r = add(it["term"])
+        if r:
+            r["src"].add("gt")
+            if it["geo"] not in r["gt_geos"]: r["gt_geos"].append(it["geo"])
+            gt_terms.setdefault(S.norm(it["term"]), []).append(it["geo"])
     for geo, names in res["x"]["by"].items():
         for n in names:
             r = add(n.lstrip("#"))
-            if r: r["src"].add("x"); r.setdefault("x_geos", []).append(geo)
+            if r:
+                r["src"].add("x")
+                if geo not in r["x_geos"]: r["x_geos"].append(geo)
     for it in res["kym"]["items"]:
         r = add(it["term"])
         if r: r["src"].add("kym")
@@ -427,7 +662,7 @@ def run_pass():
     G = {}
     for k, rec in raw_terms.items():
         gk = groups[base_key(k)]
-        g = G.setdefault(gk, {"gk": gk, "term": rec["term"], "variants": [], "cc": {}, "countries": [], "src": set(), "curve_v": 0.0, "views": 0, "posts": 0, "x_geos": []})
+        g = G.setdefault(gk, {"gk": gk, "term": rec["term"], "variants": [], "cc": {}, "countries": [], "gt_geos": [], "x_geos": [], "src": set(), "curve_v": 0.0, "views": 0, "posts": 0})
         g["variants"].append(rec["term"])
         if len(rec["term"]) < len(g["term"]) and "cc" in rec["src"]: g["term"] = rec["term"]
         g["src"] |= rec["src"]
@@ -435,9 +670,11 @@ def run_pass():
             g["cc"][lk] = min(rk, g["cc"].get(lk, 99))
         for c in rec["countries"]:
             if c not in g["countries"]: g["countries"].append(c)
+        for c in rec.get("gt_geos", []):
+            if c not in g["gt_geos"]: g["gt_geos"].append(c)
+        for c in rec.get("x_geos", []):
+            if c not in g["x_geos"]: g["x_geos"].append(c)
         g["curve_v"] = max(g["curve_v"], rec["curve_v"]); g["views"] = max(g["views"], rec.get("views", 0)); g["posts"] = max(g["posts"], rec.get("posts", 0))
-        g["x_geos"] += rec.get("x_geos", [])
-    # solo términos con señal de TikTok (CC) se evalúan para alertas; el resto solo se registra
     # 4) tikwm para términos CC (visitas/vídeos -> velocidad entre pasadas)
     tracked = [g for g in G.values() if "cc" in g["src"]]
     prev_terms = st["terms"]
@@ -458,9 +695,9 @@ def run_pass():
         gk, (stt, err) = _tt(g)
         if stt: tt_res[gk] = stt
         else: tt_err += 1
-    # 4b) Monid Free Social API (enriquecimiento 24 h con caché y control estricto de cuota)
+    # 4b) Monid Free Social API (CC + candidatos GT/X/KYM con caché y control estricto de cuota)
     mq = monid_quota(st)
-    monid_res, mn_err, mn_errs_list = {}, 0, []
+    monid_res, mn_err, mn_errs_list, mn_queried = {}, 0, [], []
     def _call_monid(g):
         nonlocal mn_err
         ok_q, reason = monid_can_call(mq)
@@ -468,6 +705,7 @@ def run_pass():
             return None, reason
         stt, err, counted = monid_hook(g["term"])
         monid_record(mq, counted=counted)
+        mn_queried.append({"term": g["term"], "src": sorted(g["src"])})
         if stt is not None:
             monid_res[g["gk"]] = stt
             return stt, None
@@ -478,29 +716,15 @@ def run_pass():
             mn_errs_list.append(f"monid {g['term']}: {err}")
         return None, err
 
+    mn_queue = build_monid_queue(G, prev_terms, tt_res, t_ms) if os.environ.get("MONID_API_KEY") else []
+    mn_queue_non_cc = sum(1 for _, _, _, g in mn_queue if "cc" not in g["src"])
     if os.environ.get("MONID_API_KEY"):
-        mn_queue = []
-        for g in tracked:
-            p = prev_terms.get(g["gk"])
-            pm = (p or {}).get("monid")
-            age_s = (t_ms - pm["t"]) / 1000 if pm and pm.get("t") else 1e9
-            usgb = 0 if any(c in ("US", "GB") for c in g["countries"]) else 1
-            is_new_cc = p is None
-            tt_failed = g["gk"] not in tt_res
-            rising = g["curve_v"] >= 8 or (p is not None and any((p.get("cc") or {}).get(lk, 0) - rk >= 2 for lk, rk in g["cc"].items()))
-            if (is_new_cc or tt_failed) and age_s >= MONID_CAND_CACHE_S:
-                mn_queue.append((0, usgb, -age_s, g))
-            elif rising and age_s >= MONID_CAND_CACHE_S:
-                mn_queue.append((1, usgb, -age_s, g))
-            elif age_s >= MONID_CACHE_S:
-                mn_queue.append((2, usgb, -age_s, g))
-        mn_queue.sort(key=lambda x: (x[0], x[1], x[2]))
         for _, _, _, g in mn_queue[:MONID_MAX_PER_PASS]:
             ok_q, _ = monid_can_call(mq)
             if not ok_q:
                 break
             _call_monid(g)
-    # 5) evaluar subida
+    # 5) evaluar subida y reglas virales Monid
     candidates = []
     new_terms = 0
     for gk, g in G.items():
@@ -546,7 +770,7 @@ def run_pass():
                     score += 2; why.append(f"visitas +{fmt_num(dv/hrs)}/h ({pct:.1f}%/h), vídeos +{fmt_num(dn/hrs)}/h")
         if tt:
             p["tt"] = {"t": t_ms, **tt}
-        # enriquecimiento y velocidad de visitas 24 h (Monid)
+        # enriquecimiento, velocidad 24 h y 3 reglas de viralidad temprana (Monid)
         mn = monid_res.get(gk)
         mvel = None
         if mn and not first_pass:
@@ -562,6 +786,17 @@ def run_pass():
                 score += 1; why.append(f"vídeos 24h calientes ({mn['videos_24h']} vids, {fmt_num(mn['views_24h'])} visitas)")
         if mn:
             p["monid"] = {"t": t_ms, **mn}
+        mn_eval = mn
+        if mn_eval is None:
+            pm_saved = p.get("monid")
+            if pm_saved and pm_saved.get("t") and (t_ms - pm_saved["t"]) < 6 * 3600000:
+                mn_eval = pm_saved
+        v_level, v_label, v_reason = (0, None, None)
+        if mn_eval and not first_pass and not is_noise(g["term"]):
+            v_level, v_label, v_reason = eval_viral_rules(mn_eval)
+            if v_level > 0:
+                why.insert(0, v_reason)
+                score = max(score, 6 if v_level >= 2 else 4)
         # bonus X / Reddit / GT / KYM (nunca obligatorio)
         bonus = []
         if "x" in g["src"] and g["x_geos"]:
@@ -575,18 +810,19 @@ def run_pass():
         p["term"] = g["term"]
         p["cc"] = g["cc"]; p["countries"] = g["countries"]; p["last_seen_ms"] = t_ms
         p["variants"] = g["variants"][:6]; p["src"] = sorted(g["src"])
-        if score >= 3 and not first_pass:
-            candidates.append((score, g, p, why, bonus, vel, mvel))
+        if (score >= 3 or v_level > 0) and not first_pass:
+            candidates.append((score, g, p, why, bonus, vel, mvel, v_level, v_label))
     # 6) coins + alertas
     alerts_sent = 0
     errors = list(mn_errs_list)
-    candidates.sort(key=lambda x: -x[0])
+    candidates.sort(key=lambda x: (-x[7], -x[0]))
     # asegurar datos recientes de Monid para los candidatos top antes de alertar (hasta 2 llamadas extra si hay cuota)
     if os.environ.get("MONID_API_KEY"):
         extra = 0
-        for _, g, p, _, _, _, _ in candidates[:4]:
+        for idx, cand in enumerate(candidates[:4]):
             if extra >= 2:
                 break
+            score, g, p, why, bonus, vel, mvel, v_level, v_label = cand
             pm = p.get("monid")
             if pm and pm.get("t") and (t_ms - pm["t"]) < MONID_CAND_CACHE_S * 1000:
                 continue
@@ -597,6 +833,11 @@ def run_pass():
             extra += 1
             if stt:
                 p["monid"] = {"t": t_ms, **stt}
+                nv_level, nv_label, nv_reason = eval_viral_rules(stt)
+                if nv_level > v_level:
+                    why = [nv_reason] + why
+                    score = max(score, 6 if nv_level >= 2 else 4)
+                    candidates[idx] = (score, g, p, why, bonus, vel, mvel, nv_level, nv_label)
     # además: términos ya alertados en las últimas 48 h -> mirar si ha salido coin nueva
     watch = [(gk, p) for gk, p in prev_terms.items() if p.get("alerted_ts") and t_ms - p["alerted_ts"] < 48 * 3600000
              and t_ms - p.get("coin_alert_ts", 0) > COIN_REALERT_H * 3600000 and gk in G]
@@ -608,15 +849,14 @@ def run_pass():
     with ThreadPoolExecutor(4) as ex:
         for gk, cs in ex.map(lambda a: _coins(*a), jobs):
             coins_by[gk] = cs
-    for score, g, p, why, bonus, vel, mvel in candidates[:8]:
-        level = 2 if score >= 6 else 1
-        recently = t_ms - p["alerted_ts"] < REALERT_H * 3600000
-        if p["alerted_ts"] and recently and level <= p["alerted_level"]:
+    for score, g, p, why, bonus, vel, mvel, v_level, v_label in candidates[:8]:
+        level = max(v_level, 2 if score >= 6 else 1)
+        if not should_alert(p, level, t_ms):
             continue
         coins = coins_by.get(g["gk"], [])
         pm = p.get("monid")
         monid_for_alert = pm if (pm and pm.get("t") and t_ms - pm["t"] < 6 * 3600000) else None
-        txt = alert_text(g, "; ".join(why), level, coins, "; ".join(bonus), monid=monid_for_alert, mvel=mvel)
+        txt = alert_text(g, "; ".join(why), level, coins, "; ".join(bonus), monid=monid_for_alert, mvel=mvel, viral_label=v_label)
         ok, err = tg_send(txt)
         if ok:
             alerts_sent += 1
@@ -625,7 +865,7 @@ def run_pass():
             if coins: p["coin_alert_ts"] = t_ms
             with open(ALERTS_F, "a") as f:
                 f.write(json.dumps({"t": t_ms, "iso": ts(t_ms), "type": "trend", "gk": g["gk"], "term": g["term"], "score": score, "level": level,
-                                    "why": why, "bonus": bonus, "monid": monid_for_alert, "coins": [c["ca"] for c in coins]}, ensure_ascii=False) + "\n")
+                                    "viral_label": v_label, "why": why, "bonus": bonus, "monid": monid_for_alert, "coins": [c["ca"] for c in coins]}, ensure_ascii=False) + "\n")
         else:
             errors.append(f"tg {err}")
         time.sleep(0.4)
@@ -636,8 +876,9 @@ def run_pass():
         if not new:
             continue
         g = G[gk]
-        txt = (f"🪙 <b>Coin nueva para #{esc(g['term'])}</b> (trend avisado hace {fmt_age(p['alerted_ts'])})\n" + coin_line(new[0]) +
-               f"\n<a href=\"https://www.tiktok.com/tag/{urllib.parse.quote(g['term'])}\">Ver en TikTok</a>")
+        q_enc = urllib.parse.quote(monid_query_term(g["term"]))
+        txt = (f"🪙 <b>Coin nueva para {esc(g['term'])}</b> (trend avisado hace {fmt_age(p['alerted_ts'])})\n" + coin_line(new[0]) +
+               f"\n<a href=\"https://www.tiktok.com/search?q={q_enc}\">Buscar en TikTok</a>")
         ok, err = tg_send(txt)
         if ok:
             alerts_sent += 1
@@ -660,7 +901,8 @@ def run_pass():
     has_monid_key = bool(os.environ.get("MONID_API_KEY"))
     src_ok["monid"] = has_monid_key and (len(monid_res) > 0 or (mn_err == 0 and time.time() >= (mq.get("paused_until") or 0)))
     monid_info = {"ok": len(monid_res), "err": mn_err, "day_calls": mq.get("day_calls", 0), "day_cap": MONID_MAX_DAY,
-                  "hour_calls": len(mq.get("hour_ts") or []), "hour_cap": MONID_MAX_HOUR}
+                  "hour_calls": len(mq.get("hour_ts") or []), "hour_cap": MONID_MAX_HOUR,
+                  "queue_total": len(mn_queue), "queue_non_cc": mn_queue_non_cc, "queried": mn_queried}
     summary = {"t": t_ms, "iso": ts(t_ms), "pass": st["passes"], "baseline": first_pass, "dur_s": dur, "terms": len(G), "new_terms": new_terms,
                "cc_items": len(res["cc"]["items"]), "candidates": len(candidates), "alerts_sent": alerts_sent, "tt_ok": len(tt_res), "tt_err": tt_err,
                "monid": monid_info, "src_ok": src_ok, "errors": (sum((v.get("errors") or [] for v in res.values()), []) + errors)[:12]}
