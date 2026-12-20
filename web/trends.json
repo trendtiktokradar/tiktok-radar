@@ -1,0 +1,1859 @@
+{
+ "updated_at": "2026-12-20T12:53:52.184732Z",
+ "updated_ms": 1797771030171,
+ "pass_num": 74,
+ "monid_day_calls": 23,
+ "monid_max_day": 140,
+ "errors": [],
+ "trends": [
+  {
+   "term": "avengersdoomsday",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "líder 2.6M views / 333.1k likes (12.6%) + 19 vídeos secundarios ≥50k (suma 24h: 22.6M)",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "GB",
+    "FR",
+    "IT",
+    "DE"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 20,
+   "views_24h": 22587872,
+   "likes_24h": 4946714,
+   "shares_24h": 598997,
+   "avg_views": 1129394,
+   "avg_likes": 247336,
+   "avg_shares": 29950,
+   "avg_like_ratio": 0.219,
+   "top_views": 2648295,
+   "top_likes": 333067,
+   "top_shares": 101856,
+   "top_like_ratio": 0.1258,
+   "top_url": "https://www.tiktok.com/@petercineph/video/7721072190526885127",
+   "search_url": "https://www.tiktok.com/search?q=avengersdoomsday",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 2648295,
+     "likes": 333067,
+     "like_ratio": 0.1258,
+     "shares": 101856,
+     "url": "https://www.tiktok.com/@petercineph/video/7721072190526885127",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 2648295,
+     "likes": 333067,
+     "like_ratio": 0.1258,
+     "shares": 101856,
+     "url": "https://www.tiktok.com/@petercineph/video/7721072190526885127",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+     "dexscreener": "https://dexscreener.com/solana/8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+     "pumpfun": "https://pump.fun/coin/8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump"
+    },
+    {
+     "ca": "DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump",
+     "dexscreener": "https://dexscreener.com/solana/DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump",
+     "pumpfun": "https://pump.fun/coin/DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump"
+    },
+    {
+     "ca": "9wQPu41pqhBcdEzr8RRy2kp5GdsQUFkvFGMAUg6ypump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/9wQPu41pqhBcdEzr8RRy2kp5GdsQUFkvFGMAUg6ypump",
+     "dexscreener": "https://dexscreener.com/solana/9wQPu41pqhBcdEzr8RRy2kp5GdsQUFkvFGMAUg6ypump",
+     "pumpfun": "https://pump.fun/coin/9wQPu41pqhBcdEzr8RRy2kp5GdsQUFkvFGMAUg6ypump"
+    }
+   ]
+  },
+  {
+   "term": "doomsday",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "líder 3.2M views / 597.4k likes (18.6%) + 19 vídeos secundarios ≥50k (suma 24h: 17.8M)",
+   "sources": [
+    "cc",
+    "x"
+   ],
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 20,
+   "views_24h": 17808306,
+   "likes_24h": 3624230,
+   "shares_24h": 386652,
+   "avg_views": 890415,
+   "avg_likes": 181212,
+   "avg_shares": 19333,
+   "avg_like_ratio": 0.2035,
+   "top_views": 3218976,
+   "top_likes": 597364,
+   "top_shares": 89548,
+   "top_like_ratio": 0.1856,
+   "top_url": "https://www.tiktok.com/@sirtheoni/video/7720723917521898783",
+   "search_url": "https://www.tiktok.com/search?q=doomsday",
+   "monid_updated_ms": 1797697840198,
+   "top_by_views": [
+    {
+     "views": 3218976,
+     "likes": 597364,
+     "like_ratio": 0.1856,
+     "shares": 89548,
+     "url": "https://www.tiktok.com/@sirtheoni/video/7720723917521898783",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 3218976,
+     "likes": 597364,
+     "like_ratio": 0.1856,
+     "shares": 89548,
+     "url": "https://www.tiktok.com/@sirtheoni/video/7720723917521898783",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump",
+     "dexscreener": "https://dexscreener.com/solana/7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump",
+     "pumpfun": "https://pump.fun/coin/7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump"
+    },
+    {
+     "ca": "2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "dexscreener": "https://dexscreener.com/solana/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "pumpfun": "https://pump.fun/coin/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump"
+    },
+    {
+     "ca": "9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+     "dexscreener": "https://dexscreener.com/solana/9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+     "pumpfun": "https://pump.fun/coin/9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump"
+    },
+    {
+     "ca": "BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "dexscreener": "https://dexscreener.com/solana/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "pumpfun": "https://pump.fun/coin/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump"
+    }
+   ]
+  },
+  {
+   "term": "Marvel",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "líder 2.2M views / 692k likes (31.4%) + 19 vídeos secundarios ≥50k (suma 24h: 13.9M)",
+   "sources": [
+    "x"
+   ],
+   "countries": [],
+   "videos_24h": 20,
+   "videos_50k": 20,
+   "views_24h": 13931376,
+   "likes_24h": 3064894,
+   "shares_24h": 389163,
+   "avg_views": 696569,
+   "avg_likes": 153245,
+   "avg_shares": 19458,
+   "avg_like_ratio": 0.22,
+   "top_views": 2203982,
+   "top_likes": 692007,
+   "top_shares": 29314,
+   "top_like_ratio": 0.314,
+   "top_url": "https://www.tiktok.com/@cameronsilas/video/7721031092395904286",
+   "search_url": "https://www.tiktok.com/search?q=Marvel",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 2203982,
+     "likes": 692007,
+     "like_ratio": 0.314,
+     "shares": 29314,
+     "url": "https://www.tiktok.com/@cameronsilas/video/7721031092395904286",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 2203982,
+     "likes": 692007,
+     "like_ratio": 0.314,
+     "shares": 29314,
+     "url": "https://www.tiktok.com/@cameronsilas/video/7721031092395904286",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+     "dexscreener": "https://dexscreener.com/solana/84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+     "pumpfun": "https://pump.fun/coin/84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump"
+    },
+    {
+     "ca": "BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "dexscreener": "https://dexscreener.com/solana/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+     "pumpfun": "https://pump.fun/coin/BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump"
+    },
+    {
+     "ca": "2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "dexscreener": "https://dexscreener.com/solana/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump",
+     "pumpfun": "https://pump.fun/coin/2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump"
+    }
+   ]
+  },
+  {
+   "term": "lunchinmycity",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "11 vídeos ≥50k suman 4M views en 24h (líder 1.2M views, 73.9k likes / 6.3%)",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "US"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 11,
+   "views_24h": 3967786,
+   "likes_24h": 476671,
+   "shares_24h": 56731,
+   "avg_views": 198389,
+   "avg_likes": 23834,
+   "avg_shares": 2837,
+   "avg_like_ratio": 0.1201,
+   "top_views": 1179388,
+   "top_likes": 73888,
+   "top_shares": 37192,
+   "top_like_ratio": 0.0626,
+   "top_url": "https://www.tiktok.com/@bvbyjunior_/video/7721135579064208654",
+   "search_url": "https://www.tiktok.com/search?q=lunchinmycity",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 1179388,
+     "likes": 73888,
+     "like_ratio": 0.0626,
+     "shares": 37192,
+     "url": "https://www.tiktok.com/@bvbyjunior_/video/7721135579064208654",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 1179388,
+     "likes": 73888,
+     "like_ratio": 0.0626,
+     "shares": 37192,
+     "url": "https://www.tiktok.com/@bvbyjunior_/video/7721135579064208654",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "gilla",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "19 vídeos ≥50k suman 3.6M views en 24h (líder 613k views, 39.2k likes / 6.4%)",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 19,
+   "views_24h": 3589300,
+   "likes_24h": 306198,
+   "shares_24h": 50198,
+   "avg_views": 179465,
+   "avg_likes": 15310,
+   "avg_shares": 2510,
+   "avg_like_ratio": 0.0853,
+   "top_views": 612978,
+   "top_likes": 39153,
+   "top_shares": 2279,
+   "top_like_ratio": 0.0639,
+   "top_url": "https://www.tiktok.com/@generalaqua/video/7721049211839450390",
+   "search_url": "https://www.tiktok.com/search?q=gilla",
+   "monid_updated_ms": 1797768483496,
+   "top_by_views": [
+    {
+     "views": 612978,
+     "likes": 39153,
+     "like_ratio": 0.0639,
+     "shares": 2279,
+     "url": "https://www.tiktok.com/@generalaqua/video/7721049211839450390",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 612978,
+     "likes": 39153,
+     "like_ratio": 0.0639,
+     "shares": 2279,
+     "url": "https://www.tiktok.com/@generalaqua/video/7721049211839450390",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "G98XrRipSpYd2Hmehpvvqygjj9qYHD9oXBU4Z9jhpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/G98XrRipSpYd2Hmehpvvqygjj9qYHD9oXBU4Z9jhpump",
+     "dexscreener": "https://dexscreener.com/solana/G98XrRipSpYd2Hmehpvvqygjj9qYHD9oXBU4Z9jhpump",
+     "pumpfun": "https://pump.fun/coin/G98XrRipSpYd2Hmehpvvqygjj9qYHD9oXBU4Z9jhpump"
+    },
+    {
+     "ca": "5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump",
+     "dexscreener": "https://dexscreener.com/solana/5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump",
+     "pumpfun": "https://pump.fun/coin/5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump"
+    },
+    {
+     "ca": "BSnrGkhrLAsEFuNFbVhNiuz5MGJLLPxSEmjhimXqpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/BSnrGkhrLAsEFuNFbVhNiuz5MGJLLPxSEmjhimXqpump",
+     "dexscreener": "https://dexscreener.com/solana/BSnrGkhrLAsEFuNFbVhNiuz5MGJLLPxSEmjhimXqpump",
+     "pumpfun": "https://pump.fun/coin/BSnrGkhrLAsEFuNFbVhNiuz5MGJLLPxSEmjhimXqpump"
+    }
+   ]
+  },
+  {
+   "term": "endrick",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "16 vídeos ≥50k suman 2.6M views en 24h (líder 485.3k views, 19.1k likes / 4.0%)",
+   "sources": [
+    "gt",
+    "x"
+   ],
+   "countries": [],
+   "videos_24h": 20,
+   "videos_50k": 16,
+   "views_24h": 2583995,
+   "likes_24h": 235767,
+   "shares_24h": 4080,
+   "avg_views": 129200,
+   "avg_likes": 11788,
+   "avg_shares": 204,
+   "avg_like_ratio": 0.0912,
+   "top_views": 485304,
+   "top_likes": 19146,
+   "top_shares": 394,
+   "top_like_ratio": 0.0395,
+   "top_url": "https://www.tiktok.com/@bandsports/video/7721044299638426901",
+   "search_url": "https://www.tiktok.com/search?q=endrick",
+   "monid_updated_ms": 1797771030171,
+   "top_by_views": [
+    {
+     "views": 485304,
+     "likes": 19146,
+     "like_ratio": 0.0395,
+     "shares": 394,
+     "url": "https://www.tiktok.com/@bandsports/video/7721044299638426901",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 485304,
+     "likes": 19146,
+     "like_ratio": 0.0395,
+     "shares": 394,
+     "url": "https://www.tiktok.com/@bandsports/video/7721044299638426901",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "83ae7U3dF7FFAszTE6QKszWfjKffB7rUni5W1iWgZ476",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/83ae7U3dF7FFAszTE6QKszWfjKffB7rUni5W1iWgZ476",
+     "dexscreener": "https://dexscreener.com/solana/83ae7U3dF7FFAszTE6QKszWfjKffB7rUni5W1iWgZ476",
+     "pumpfun": "https://pump.fun/coin/83ae7U3dF7FFAszTE6QKszWfjKffB7rUni5W1iWgZ476"
+    },
+    {
+     "ca": "FAsMQb9uuKDC4uJ1nPGD6p8KpvU6zTUzWtcwcpVQpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/FAsMQb9uuKDC4uJ1nPGD6p8KpvU6zTUzWtcwcpVQpump",
+     "dexscreener": "https://dexscreener.com/solana/FAsMQb9uuKDC4uJ1nPGD6p8KpvU6zTUzWtcwcpVQpump",
+     "pumpfun": "https://pump.fun/coin/FAsMQb9uuKDC4uJ1nPGD6p8KpvU6zTUzWtcwcpVQpump"
+    },
+    {
+     "ca": "6jSZVSPWFcuEhxcCHHekP9GZk1azCUy3iem76DKYpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/6jSZVSPWFcuEhxcCHHekP9GZk1azCUy3iem76DKYpump",
+     "dexscreener": "https://dexscreener.com/solana/6jSZVSPWFcuEhxcCHHekP9GZk1azCUy3iem76DKYpump",
+     "pumpfun": "https://pump.fun/coin/6jSZVSPWFcuEhxcCHHekP9GZk1azCUy3iem76DKYpump"
+    }
+   ]
+  },
+  {
+   "term": "silverpalace",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "17 vídeos ≥50k suman 2.3M views en 24h (líder 623.2k views, 153k likes / 24.6%)",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 17,
+   "views_24h": 2312946,
+   "likes_24h": 655232,
+   "shares_24h": 67279,
+   "avg_views": 115647,
+   "avg_likes": 32762,
+   "avg_shares": 3364,
+   "avg_like_ratio": 0.2833,
+   "top_views": 623227,
+   "top_likes": 152987,
+   "top_shares": 26415,
+   "top_like_ratio": 0.2455,
+   "top_url": "https://www.tiktok.com/@polkkypuu/video/7721014982418107670",
+   "search_url": "https://www.tiktok.com/search?q=silverpalace",
+   "monid_updated_ms": 1797768483496,
+   "top_by_views": [
+    {
+     "views": 623227,
+     "likes": 152987,
+     "like_ratio": 0.2455,
+     "shares": 26415,
+     "url": "https://www.tiktok.com/@polkkypuu/video/7721014982418107670",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 623227,
+     "likes": 152987,
+     "like_ratio": 0.2455,
+     "shares": 26415,
+     "url": "https://www.tiktok.com/@polkkypuu/video/7721014982418107670",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "2026recap",
+   "level": 2,
+   "badge": "🔥 Explotando",
+   "reason": "8 vídeos ≥50k suman 2.1M views en 24h (líder 355k views, 29.7k likes / 8.4%)",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "GB",
+    "FR",
+    "IT",
+    "DE"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 8,
+   "views_24h": 2114323,
+   "likes_24h": 327183,
+   "shares_24h": 31787,
+   "avg_views": 105716,
+   "avg_likes": 16359,
+   "avg_shares": 1589,
+   "avg_like_ratio": 0.1547,
+   "top_views": 354965,
+   "top_likes": 29659,
+   "top_shares": 4383,
+   "top_like_ratio": 0.0836,
+   "top_url": "https://www.tiktok.com/@aboutyourai/video/7721015174487985416",
+   "search_url": "https://www.tiktok.com/search?q=2026recap",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 354965,
+     "likes": 29659,
+     "like_ratio": 0.0836,
+     "shares": 4383,
+     "url": "https://www.tiktok.com/@aboutyourai/video/7721015174487985416",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 354965,
+     "likes": 29659,
+     "like_ratio": 0.0836,
+     "shares": 4383,
+     "url": "https://www.tiktok.com/@aboutyourai/video/7721015174487985416",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "4XzxoEgkWe5PWxWYm82zUV2bFnkEFPXgsfyLH8nrecap",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/4XzxoEgkWe5PWxWYm82zUV2bFnkEFPXgsfyLH8nrecap",
+     "dexscreener": "https://dexscreener.com/solana/4XzxoEgkWe5PWxWYm82zUV2bFnkEFPXgsfyLH8nrecap",
+     "pumpfun": "https://pump.fun/coin/4XzxoEgkWe5PWxWYm82zUV2bFnkEFPXgsfyLH8nrecap"
+    }
+   ]
+  },
+  {
+   "term": "vlogmas",
+   "level": 1,
+   "badge": "🟡 Despegando",
+   "reason": "6 vídeos ≥50k (suma 24h: 1.2M) · líder 524.9k views, 88.2k likes (16.8%), 612 shares",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "US",
+    "GB",
+    "ES",
+    "DE"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 6,
+   "views_24h": 1242212,
+   "likes_24h": 229285,
+   "shares_24h": 1149,
+   "avg_views": 62111,
+   "avg_likes": 11464,
+   "avg_shares": 57,
+   "avg_like_ratio": 0.1846,
+   "top_views": 524940,
+   "top_likes": 88201,
+   "top_shares": 612,
+   "top_like_ratio": 0.168,
+   "top_url": "https://www.tiktok.com/@lalatheislandgal/video/7721215989446233358",
+   "search_url": "https://www.tiktok.com/search?q=vlogmas",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 524940,
+     "likes": 88201,
+     "like_ratio": 0.168,
+     "shares": 612,
+     "url": "https://www.tiktok.com/@lalatheislandgal/video/7721215989446233358",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 524940,
+     "likes": 88201,
+     "like_ratio": 0.168,
+     "shares": 612,
+     "url": "https://www.tiktok.com/@lalatheislandgal/video/7721215989446233358",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump",
+     "dexscreener": "https://dexscreener.com/solana/F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump",
+     "pumpfun": "https://pump.fun/coin/F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump"
+    }
+   ]
+  },
+  {
+   "term": "danscetteville",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 2608791,
+   "likes_24h": 309832,
+   "shares_24h": 36145,
+   "avg_views": 130440,
+   "avg_likes": 15492,
+   "avg_shares": 1807,
+   "avg_like_ratio": 0.1188,
+   "top_views": 476143,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@glimbytv_fr/video/7720659272727547158",
+   "search_url": "https://www.tiktok.com/search?q=danscetteville",
+   "monid_updated_ms": 1797686848397,
+   "top_by_views": [
+    {
+     "views": 476143,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@glimbytv_fr/video/7720659272727547158",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 476143,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@glimbytv_fr/video/7720659272727547158",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "yunusemre",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 2124648,
+   "likes_24h": 164286,
+   "shares_24h": 43916,
+   "avg_views": 106232,
+   "avg_likes": 8214,
+   "avg_shares": 2196,
+   "avg_like_ratio": 0.0773,
+   "top_views": 366523,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@gitd.music/video/7720789900181720359",
+   "search_url": "https://www.tiktok.com/search?q=yunusemre",
+   "monid_updated_ms": 1797686848397,
+   "top_by_views": [
+    {
+     "views": 366523,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@gitd.music/video/7720789900181720359",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 366523,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@gitd.music/video/7720789900181720359",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "buckyirving",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "US"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 6,
+   "views_24h": 1164173,
+   "likes_24h": 133198,
+   "shares_24h": 8885,
+   "avg_views": 58209,
+   "avg_likes": 6660,
+   "avg_shares": 444,
+   "avg_like_ratio": 0.1144,
+   "top_views": 354477,
+   "top_likes": 34629,
+   "top_shares": 552,
+   "top_like_ratio": 0.0977,
+   "top_url": "https://www.tiktok.com/@sideline_sports_/video/7721134496300453151",
+   "search_url": "https://www.tiktok.com/search?q=buckyirving",
+   "monid_updated_ms": 1797768483496,
+   "top_by_views": [
+    {
+     "views": 354477,
+     "likes": 34629,
+     "like_ratio": 0.0977,
+     "shares": 552,
+     "url": "https://www.tiktok.com/@sideline_sports_/video/7721134496300453151",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 354477,
+     "likes": 34629,
+     "like_ratio": 0.0977,
+     "shares": 552,
+     "url": "https://www.tiktok.com/@sideline_sports_/video/7721134496300453151",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "Dofpxj9ihZhjjdE7XuqgixPCJbS55GkWZX9fmbMLpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/Dofpxj9ihZhjjdE7XuqgixPCJbS55GkWZX9fmbMLpump",
+     "dexscreener": "https://dexscreener.com/solana/Dofpxj9ihZhjjdE7XuqgixPCJbS55GkWZX9fmbMLpump",
+     "pumpfun": "https://pump.fun/coin/Dofpxj9ihZhjjdE7XuqgixPCJbS55GkWZX9fmbMLpump"
+    },
+    {
+     "ca": "LXxSrmZTtfNJf8zCL3tykYGn8eWBiVLoj7pgrAfpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/LXxSrmZTtfNJf8zCL3tykYGn8eWBiVLoj7pgrAfpump",
+     "dexscreener": "https://dexscreener.com/solana/LXxSrmZTtfNJf8zCL3tykYGn8eWBiVLoj7pgrAfpump",
+     "pumpfun": "https://pump.fun/coin/LXxSrmZTtfNJf8zCL3tykYGn8eWBiVLoj7pgrAfpump"
+    },
+    {
+     "ca": "HfciHLNmAqUSpa4TbEw7uwScKL8N2ncjGEmh7oB4pump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/HfciHLNmAqUSpa4TbEw7uwScKL8N2ncjGEmh7oB4pump",
+     "dexscreener": "https://dexscreener.com/solana/HfciHLNmAqUSpa4TbEw7uwScKL8N2ncjGEmh7oB4pump",
+     "pumpfun": "https://pump.fun/coin/HfciHLNmAqUSpa4TbEw7uwScKL8N2ncjGEmh7oB4pump"
+    }
+   ]
+  },
+  {
+   "term": "livecanbeeasy",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 1138041,
+   "likes_24h": 48238,
+   "shares_24h": 11738,
+   "avg_views": 56902,
+   "avg_likes": 2412,
+   "avg_shares": 587,
+   "avg_like_ratio": 0.0424,
+   "top_views": 233405,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@reycastillo241/video/7720830390679670046",
+   "search_url": "https://www.tiktok.com/search?q=livecanbeeasy",
+   "monid_updated_ms": 1797688363465,
+   "top_by_views": [
+    {
+     "views": 233405,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@reycastillo241/video/7720830390679670046",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 233405,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@reycastillo241/video/7720830390679670046",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "livemonetization",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "US"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 6,
+   "views_24h": 997259,
+   "likes_24h": 27231,
+   "shares_24h": 4934,
+   "avg_views": 49863,
+   "avg_likes": 1362,
+   "avg_shares": 247,
+   "avg_like_ratio": 0.0273,
+   "top_views": 227296,
+   "top_likes": 3399,
+   "top_shares": 79,
+   "top_like_ratio": 0.015,
+   "top_url": "https://www.tiktok.com/@wil.castillo70/video/7721171315209653525",
+   "search_url": "https://www.tiktok.com/search?q=livemonetization",
+   "monid_updated_ms": 1797767883231,
+   "top_by_views": [
+    {
+     "views": 227296,
+     "likes": 3399,
+     "like_ratio": 0.015,
+     "shares": 79,
+     "url": "https://www.tiktok.com/@wil.castillo70/video/7721171315209653525",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 227296,
+     "likes": 3399,
+     "like_ratio": 0.015,
+     "shares": 79,
+     "url": "https://www.tiktok.com/@wil.castillo70/video/7721171315209653525",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "copadelrey",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "videos_24h": 8,
+   "videos_50k": 6,
+   "views_24h": 716214,
+   "likes_24h": 108574,
+   "shares_24h": 1183,
+   "avg_views": 89527,
+   "avg_likes": 13572,
+   "avg_shares": 148,
+   "avg_like_ratio": 0.1516,
+   "top_views": 183053,
+   "top_likes": 6739,
+   "top_shares": 56,
+   "top_like_ratio": 0.0368,
+   "top_url": "https://www.tiktok.com/@daznfutbol/video/7721005261481102614",
+   "search_url": "https://www.tiktok.com/search?q=copadelrey",
+   "monid_updated_ms": 1797768483496,
+   "top_by_views": [
+    {
+     "views": 183053,
+     "likes": 6739,
+     "like_ratio": 0.0368,
+     "shares": 56,
+     "url": "https://www.tiktok.com/@daznfutbol/video/7721005261481102614",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 183053,
+     "likes": 6739,
+     "like_ratio": 0.0368,
+     "shares": 56,
+     "url": "https://www.tiktok.com/@daznfutbol/video/7721005261481102614",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "honkaistarrail",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 652063,
+   "likes_24h": 215964,
+   "shares_24h": 14137,
+   "avg_views": 32603,
+   "avg_likes": 10798,
+   "avg_shares": 707,
+   "avg_like_ratio": 0.3312,
+   "top_views": 162365,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@rynerart/video/7720643763898420501",
+   "search_url": "https://www.tiktok.com/search?q=honkaistarrail",
+   "monid_updated_ms": 1797686248399,
+   "top_by_views": [
+    {
+     "views": 162365,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@rynerart/video/7720643763898420501",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 162365,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@rynerart/video/7720643763898420501",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "nokia",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "videos_24h": 10,
+   "videos_50k": 0,
+   "views_24h": 567430,
+   "likes_24h": 41711,
+   "shares_24h": 31477,
+   "avg_views": 56743,
+   "avg_likes": 4171,
+   "avg_shares": 3148,
+   "avg_like_ratio": 0.0735,
+   "top_views": 378888,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@lan_er72/video/7720663164882406687",
+   "search_url": "https://www.tiktok.com/search?q=nokia",
+   "monid_updated_ms": 1797686848397,
+   "top_by_views": [
+    {
+     "views": 378888,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@lan_er72/video/7720663164882406687",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 378888,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@lan_er72/video/7720663164882406687",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": [
+    {
+     "ca": "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+     "dexscreener": "https://dexscreener.com/solana/N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+     "pumpfun": "https://pump.fun/coin/N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X"
+    },
+    {
+     "ca": "H9Pu7chEMrdWYyThg6Cetg7jv2gzy3hfQQr7RUXmpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/H9Pu7chEMrdWYyThg6Cetg7jv2gzy3hfQQr7RUXmpump",
+     "dexscreener": "https://dexscreener.com/solana/H9Pu7chEMrdWYyThg6Cetg7jv2gzy3hfQQr7RUXmpump",
+     "pumpfun": "https://pump.fun/coin/H9Pu7chEMrdWYyThg6Cetg7jv2gzy3hfQQr7RUXmpump"
+    },
+    {
+     "ca": "HANZ3NT46a8CKxzBRnkTLbGkW1YzXXiGkjBdYkpkpump",
+     "symbol": "",
+     "name": "",
+     "mc": null,
+     "vol24": null,
+     "gmgn": "https://gmgn.ai/sol/token/HANZ3NT46a8CKxzBRnkTLbGkW1YzXXiGkjBdYkpkpump",
+     "dexscreener": "https://dexscreener.com/solana/HANZ3NT46a8CKxzBRnkTLbGkW1YzXXiGkjBdYkpkpump",
+     "pumpfun": "https://pump.fun/coin/HANZ3NT46a8CKxzBRnkTLbGkW1YzXXiGkjBdYkpkpump"
+    }
+   ]
+  },
+  {
+   "term": "ofertasfestivas",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 260930,
+   "likes_24h": 2723,
+   "shares_24h": 238,
+   "avg_views": 13046,
+   "avg_likes": 136,
+   "avg_shares": 12,
+   "avg_like_ratio": 0.0104,
+   "top_views": 160950,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@soy.surf/video/7720614203505052961",
+   "search_url": "https://www.tiktok.com/search?q=ofertasfestivas",
+   "monid_updated_ms": 1797686848397,
+   "top_by_views": [
+    {
+     "views": 160950,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@soy.surf/video/7720614203505052961",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 160950,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@soy.surf/video/7720614203505052961",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  },
+  {
+   "term": "offertedellefeste",
+   "level": 0,
+   "badge": "⚪ En observación",
+   "reason": "",
+   "sources": [
+    "cc"
+   ],
+   "countries": [
+    "IT"
+   ],
+   "videos_24h": 20,
+   "videos_50k": 0,
+   "views_24h": 40089,
+   "likes_24h": 2591,
+   "shares_24h": 392,
+   "avg_views": 2004,
+   "avg_likes": 130,
+   "avg_shares": 20,
+   "avg_like_ratio": 0.0646,
+   "top_views": 14235,
+   "top_likes": 0,
+   "top_shares": 0,
+   "top_like_ratio": 0.0,
+   "top_url": "https://www.tiktok.com/@janecerose/video/7720663033579638029",
+   "search_url": "https://www.tiktok.com/search?q=offertedellefeste",
+   "monid_updated_ms": 1797688363465,
+   "top_by_views": [
+    {
+     "views": 14235,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@janecerose/video/7720663033579638029",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "top_by_likes": [
+    {
+     "views": 14235,
+     "likes": 0,
+     "like_ratio": 0.0,
+     "shares": 0,
+     "url": "https://www.tiktok.com/@janecerose/video/7720663033579638029",
+     "desc": "",
+     "author": "",
+     "created_iso": null
+    }
+   ],
+   "coins": []
+  }
+ ],
+ "telegram_alerts": [
+  {
+   "ts": 1797771030171,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "endrick",
+   "summary": "16 vídeos ≥50k suman 2.6M views en 24h (líder 485.3k views, 19.1k likes / 4.0%) · también en tendencias de X (ES,IT,PT) · sube en Google",
+   "url": "https://www.tiktok.com/@bandsports/video/7721044299638426901",
+   "search_url": "https://www.tiktok.com/search?q=endrick",
+   "coins": [
+    "83ae7U3dF7FFAszTE6QKszWfjKffB7rUni5W1iWgZ476",
+    "FAsMQb9uuKDC4uJ1nPGD6p8KpvU6zTUzWtcwcpVQpump",
+    "6jSZVSPWFcuEhxcCHHekP9GZk1azCUy3iem76DKYpump"
+   ]
+  },
+  {
+   "ts": 1797757432579,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "marvel",
+   "summary": "líder 2.2M views / 691.3k likes (31.4%) + 19 vídeos secundarios ≥50k (suma 24h: 13.5M) · también en tendencias de X (ES) · sube en Google",
+   "url": "https://www.tiktok.com/@cameronsilas/video/7721031092395904286",
+   "search_url": "https://www.tiktok.com/search?q=marvel",
+   "coins": [
+    "84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+    "BcheVixBZEEHrBycFe6P8W6UeLLEapoVf8okddh6pump",
+    "2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump"
+   ]
+  },
+  {
+   "ts": 1797755974677,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "avengersdoomsday",
+   "summary": "líder 2.6M views / 323.2k likes (12.7%) + 19 vídeos secundarios ≥50k (suma 24h: 21.4M)",
+   "url": "https://www.tiktok.com/@petercineph/video/7721072190526885127",
+   "search_url": "https://www.tiktok.com/search?q=avengersdoomsday",
+   "coins": [
+    "8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+    "DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump",
+    "9wQPu41pqhBcdEzr8RRy2kp5GdsQUFkvFGMAUg6ypump"
+   ]
+  },
+  {
+   "ts": 1797755974677,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "gilla",
+   "summary": "15 vídeos ≥50k suman 2.7M views en 24h (líder 514.9k views, 32.6k likes / 6.3%)",
+   "url": "https://www.tiktok.com/@generalaqua/video/7721049211839450390",
+   "search_url": "https://www.tiktok.com/search?q=gilla",
+   "coins": [
+    "G98XrRipSpYd2Hmehpvvqygjj9qYHD9oXBU4Z9jhpump",
+    "5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump",
+    "BSnrGkhrLAsEFuNFbVhNiuz5MGJLLPxSEmjhimXqpump"
+   ]
+  },
+  {
+   "ts": 1797755974677,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "lunchinmycity",
+   "summary": "11 vídeos ≥50k suman 4.4M views en 24h (líder 1.1M views, 37.2k likes / 3.4%) · Monid 24h +136.7k visitas/h (6%/h) · vídeos 24h calientes (20 vids, 4.4M visitas)",
+   "url": "https://www.tiktok.com/@michel.auto.868/video/7720969857331662093",
+   "search_url": "https://www.tiktok.com/search?q=lunchinmycity",
+   "coins": []
+  },
+  {
+   "ts": 1797755974677,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "vlogmas",
+   "summary": "6 vídeos ≥50k (suma 24h: 1.1M) · líder 436.9k views, 74.1k likes (17.0%), 521 shares",
+   "url": "https://www.tiktok.com/@lalatheislandgal/video/7721215989446233358",
+   "search_url": "https://www.tiktok.com/search?q=vlogmas",
+   "coins": [
+    "F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump"
+   ]
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "silverpalace",
+   "summary": "18 vídeos ≥50k suman 2.1M views en 24h (líder 594k views, 147k likes / 24.8%)",
+   "url": "https://www.tiktok.com/@polkkypuu/video/7721014982418107670",
+   "search_url": "https://www.tiktok.com/search?q=silverpalace",
+   "coins": []
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "2026recap",
+   "summary": "5 vídeos ≥50k (suma 24h: 1.1M) · líder 262.9k views, 13.9k likes (5.3%), 1.5k shares · NUEVO en el top de TikTok (GB/IT/FR/DE), puesto 1 · curva sube (+99 pts) · vídeos 24h calientes (20 vids, 1.1M visitas)",
+   "url": "https://www.tiktok.com/@caothulienquan.official/video/7721023095145762068",
+   "search_url": "https://www.tiktok.com/search?q=2026recap",
+   "coins": [
+    "4XzxoEgkWe5PWxWYm82zUV2bFnkEFPXgsfyLH8nrecap"
+   ]
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "buckyirving",
+   "summary": "5 vídeos ≥50k (suma 24h: 743.1k) · líder 236.3k views, 55.3k likes (23.4%), 689 shares · se extiende a US · curva sube (+44 pts) · vídeos 24h calientes (20 vids, 743.1k visitas)",
+   "url": "https://www.tiktok.com/@themegacasual/video/7721037031928794381",
+   "search_url": "https://www.tiktok.com/search?q=buckyirving",
+   "coins": [
+    "Dofpxj9ihZhjjdE7XuqgixPCJbS55GkWZX9fmbMLpump",
+    "LXxSrmZTtfNJf8zCL3tykYGn8eWBiVLoj7pgrAfpump",
+    "HfciHLNmAqUSpa4TbEw7uwScKL8N2ncjGEmh7oB4pump"
+   ]
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "livemonetization",
+   "summary": "NUEVO en el top de TikTok (US), puesto 3 · curva sube (+58 pts)",
+   "url": "https://www.tiktok.com/@eddycarazas974/video/7721043976463158529",
+   "search_url": "https://www.tiktok.com/search?q=livemonetization",
+   "coins": []
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "copadelrey",
+   "summary": "se extiende a ES · curva sube (+63 pts)",
+   "url": "https://www.tiktok.com/search?q=copadelrey",
+   "search_url": "https://www.tiktok.com/search?q=copadelrey",
+   "coins": []
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "8PMr6z…pump (avengersdoomsday)",
+   "summary": "Coin nueva asociada al trend avengersdoomsday",
+   "ca": "8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+   "url": "https://gmgn.ai/sol/token/8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+   "dex_url": "https://dexscreener.com/solana/8PMr6zqZYZHHf69zfMWEKZS2M5TetgFSHwpu73Qdpump",
+   "search_url": "https://www.tiktok.com/search?q=avengersdoomsday"
+  },
+  {
+   "ts": 1797754818305,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "84CcPq…pump (doomsday)",
+   "summary": "Coin nueva asociada al trend doomsday",
+   "ca": "84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+   "url": "https://gmgn.ai/sol/token/84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+   "dex_url": "https://dexscreener.com/solana/84CcPqQVQHm3sT7A38BDGHYMjjoRtxc4FFpYQjCwpump",
+   "search_url": "https://www.tiktok.com/search?q=doomsday"
+  },
+  {
+   "ts": 1797697840198,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "doomsday",
+   "summary": "líder 3.2M views / 597.4k likes (18.6%) + 19 vídeos secundarios ≥50k (suma 24h: 17.8M) · también en tendencias de X (DE,ES,GB,IE)",
+   "url": "https://www.tiktok.com/@sirtheoni/video/7720723917521898783",
+   "search_url": "https://www.tiktok.com/search?q=doomsday",
+   "coins": [
+    "7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump",
+    "9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+    "2oaH1YhhcpYXmMKWecXyHZ6bNV6NRCGRHH1iffzTpump"
+   ]
+  },
+  {
+   "ts": 1797697840198,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "avengersdoomsday",
+   "summary": "líder 3.2M views / 597.4k likes (18.6%) + 19 vídeos secundarios ≥50k (suma 24h: 18.7M)",
+   "url": "https://www.tiktok.com/@sirtheoni/video/7720723917521898783",
+   "search_url": "https://www.tiktok.com/search?q=avengersdoomsday",
+   "coins": [
+    "J3qn9F7qHgJRJYVCaoTNxQwJYAhHkfMEaXBsMrEQpump",
+    "7AhdT1UQ5iWRosHvcapANRtAjpPtkftEzPLa61L6pump",
+    "DwVZj748kBmxdmafsA7PYqTPZP3EWnBgrX1qthizpump"
+   ]
+  },
+  {
+   "ts": 1797697840198,
+   "kind": "trend",
+   "badge": "🔥 Explotando",
+   "title": "lunchinmycity",
+   "summary": "13 vídeos ≥50k suman 2.2M views en 24h (líder 396.4k views, 41.5k likes / 10.5%)",
+   "url": "https://www.tiktok.com/@stayanar25/video/7720747105068862728",
+   "search_url": "https://www.tiktok.com/search?q=lunchinmycity",
+   "coins": []
+  },
+  {
+   "ts": 1797697840198,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "vlogmas",
+   "summary": "7 vídeos ≥50k (suma 24h: 1.3M) · líder 260k views, 77.7k likes (29.9%), 1.3k shares",
+   "url": "https://www.tiktok.com/@litzymochoa/video/7720839442046504206",
+   "search_url": "https://www.tiktok.com/search?q=vlogmas",
+   "coins": [
+    "F4rVKfdLxX89ZeK4wanMcbVS3RU2W74gHYT5ov4ppump"
+   ]
+  },
+  {
+   "ts": 1797686248399,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "honkaistarrail",
+   "summary": "Monid 24h +141.6k visitas/h (44%/h) · vídeos 24h calientes (20 vids, 652.1k visitas)",
+   "url": "https://www.tiktok.com/@rynerart/video/7720643763898420501",
+   "search_url": "https://www.tiktok.com/search?q=honkaistarrail",
+   "coins": []
+  },
+  {
+   "ts": 1797681552507,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "lunchinmycity",
+   "summary": "Monid 24h +1.2M visitas/h (168%/h) · vídeos 24h calientes (20 vids, 2.1M visitas)",
+   "url": "https://www.tiktok.com/@userotald93iey/video/7720627530746662175",
+   "search_url": "https://www.tiktok.com/search?q=lunchinmycity",
+   "coins": []
+  },
+  {
+   "ts": 1797676603025,
+   "kind": "coin",
+   "badge": "💎 DEX Paid",
+   "title": "HZbakq…pump",
+   "summary": "DEX Paid detectado",
+   "ca": "HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump",
+   "url": "https://gmgn.ai/sol/token/HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump",
+   "dex_url": "https://dexscreener.com/solana/HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump"
+  },
+  {
+   "ts": 1797672603136,
+   "kind": "coin",
+   "badge": "💎 DEX Paid",
+   "title": "5aAjoN…vfBF",
+   "summary": "DEX Paid detectado",
+   "ca": "5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF",
+   "url": "https://gmgn.ai/sol/token/5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF",
+   "dex_url": "https://dexscreener.com/solana/5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF"
+  },
+  {
+   "ts": 1797669714331,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "doomsday",
+   "summary": "se extiende a GB,DE · curva sube (+92 pts) · también en tendencias de X (DE,ES,GB,IE)",
+   "url": "https://www.tiktok.com/search?q=doomsday",
+   "search_url": "https://www.tiktok.com/search?q=doomsday",
+   "coins": [
+    "7mMrazVVkQV5ZYVG4XWMViCyjpmfkF9ofgrsz96Wpump",
+    "9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+    "6ejNmshsy8nc7RLExDhTU2oSvbPgCm5jPk4nEp8xpump"
+   ]
+  },
+  {
+   "ts": 1797669714331,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "yunusemre",
+   "summary": "NUEVO en el top de TikTok (DE), puesto 3 · curva sube (+86 pts)",
+   "url": "https://www.tiktok.com/search?q=yunusemre",
+   "search_url": "https://www.tiktok.com/search?q=yunusemre",
+   "coins": []
+  },
+  {
+   "ts": 1797669714331,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "livecanbeeasy",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 1 · curva sube (+66 pts)",
+   "url": "https://www.tiktok.com/search?q=livecanbeeasy",
+   "search_url": "https://www.tiktok.com/search?q=livecanbeeasy",
+   "coins": []
+  },
+  {
+   "ts": 1797669714331,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "nokia",
+   "summary": "NUEVO en el top de TikTok (FR), puesto 3 · curva sube (+66 pts)",
+   "url": "https://www.tiktok.com/search?q=nokia",
+   "search_url": "https://www.tiktok.com/search?q=nokia",
+   "coins": [
+    "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+    "H9Pu7chEMrdWYyThg6Cetg7jv2gzy3hfQQr7RUXmpump",
+    "HANZ3NT46a8CKxzBRnkTLbGkW1YzXXiGkjBdYkpkpump"
+   ]
+  },
+  {
+   "ts": 1797669714331,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "ofertasfestivas",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 2 · curva sube (+69 pts)",
+   "url": "https://www.tiktok.com/search?q=ofertasfestivas",
+   "search_url": "https://www.tiktok.com/search?q=ofertasfestivas",
+   "coins": []
+  },
+  {
+   "ts": 1797583458511,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "8STm4N…KiKN (punch)",
+   "summary": "Coin nueva asociada al trend punch",
+   "ca": "8STm4NHH5ZNVivnH4uhtLFnQvPZBupmcdCx3eSUXKiKN",
+   "url": "https://gmgn.ai/sol/token/8STm4NHH5ZNVivnH4uhtLFnQvPZBupmcdCx3eSUXKiKN",
+   "dex_url": "https://dexscreener.com/solana/8STm4NHH5ZNVivnH4uhtLFnQvPZBupmcdCx3eSUXKiKN",
+   "search_url": "https://www.tiktok.com/search?q=punch"
+  },
+  {
+   "ts": 1797583458511,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "BCJLYJ…pump (wrapped)",
+   "summary": "Coin nueva asociada al trend wrapped",
+   "ca": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+   "url": "https://gmgn.ai/sol/token/BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+   "dex_url": "https://dexscreener.com/solana/BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+   "search_url": "https://www.tiktok.com/search?q=wrapped"
+  },
+  {
+   "ts": 1797583458511,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "EufG74…pump (animefan)",
+   "summary": "Coin nueva asociada al trend animefan",
+   "ca": "EufG74Xo89Cicc46sXLpRn56wZ9GF9zo3EyzXse7pump",
+   "url": "https://gmgn.ai/sol/token/EufG74Xo89Cicc46sXLpRn56wZ9GF9zo3EyzXse7pump",
+   "dex_url": "https://dexscreener.com/solana/EufG74Xo89Cicc46sXLpRn56wZ9GF9zo3EyzXse7pump",
+   "search_url": "https://www.tiktok.com/search?q=animefan"
+  },
+  {
+   "ts": 1797554615155,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "animefan",
+   "summary": "NUEVO en el top de TikTok (DE), puesto 3 · curva sube (+17 pts)",
+   "url": "https://www.tiktok.com/search?q=animefan",
+   "search_url": "https://www.tiktok.com/search?q=animefan",
+   "coins": [
+    "AxX7DvoBdhs1Yz7hT9cxSuanGqgPDCTdtHYbvmDwQUk1",
+    "7auG4gQYwSHJf1n8MXRS11xt5T6gtTXnJWQTtB8xpump",
+    "5WnJn8oSLuLa7mTkpKSKzkg8mLnd8A7d9JLuXQgYpump"
+   ]
+  },
+  {
+   "ts": 1797554615155,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "honkaistarrail",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 2 · curva sube (+34 pts)",
+   "url": "https://www.tiktok.com/search?q=honkaistarrail",
+   "search_url": "https://www.tiktok.com/search?q=honkaistarrail",
+   "coins": []
+  },
+  {
+   "ts": 1797554615155,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "D5WkrG…pump (punch)",
+   "summary": "Coin nueva asociada al trend punch",
+   "ca": "D5WkrGtXY9V9m8XCTiC8qZuPUWvgEUNZ4uo3FgYUpump",
+   "url": "https://gmgn.ai/sol/token/D5WkrGtXY9V9m8XCTiC8qZuPUWvgEUNZ4uo3FgYUpump",
+   "dex_url": "https://dexscreener.com/solana/D5WkrGtXY9V9m8XCTiC8qZuPUWvgEUNZ4uo3FgYUpump",
+   "search_url": "https://www.tiktok.com/search?q=punch"
+  },
+  {
+   "ts": 1797554615155,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "EVRAUM…pump (wrapped)",
+   "summary": "Coin nueva asociada al trend wrapped",
+   "ca": "EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump",
+   "url": "https://gmgn.ai/sol/token/EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump",
+   "dex_url": "https://dexscreener.com/solana/EVRAUMggMgrPfzmadJLt12tWpvopCSSfQgofQfGpump",
+   "search_url": "https://www.tiktok.com/search?q=wrapped"
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "wrapped",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 3 · curva sube (+44 pts)",
+   "url": "https://www.tiktok.com/search?q=wrapped",
+   "search_url": "https://www.tiktok.com/search?q=wrapped",
+   "coins": [
+    "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+    "So11111111111111111111111111111111111111112",
+    "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+   ]
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "danscetteville",
+   "summary": "NUEVO en el top de TikTok (FR), puesto 3 · curva sube (+67 pts)",
+   "url": "https://www.tiktok.com/search?q=danscetteville",
+   "search_url": "https://www.tiktok.com/search?q=danscetteville",
+   "coins": []
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "offertedellefeste",
+   "summary": "NUEVO en el top de TikTok (IT), puesto 3 · curva sube (+72 pts)",
+   "url": "https://www.tiktok.com/search?q=offertedellefeste",
+   "search_url": "https://www.tiktok.com/search?q=offertedellefeste",
+   "coins": []
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "silverpalace",
+   "summary": "se extiende a US · curva sube (+58 pts)",
+   "url": "https://www.tiktok.com/search?q=silverpalace",
+   "search_url": "https://www.tiktok.com/search?q=silverpalace",
+   "coins": []
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "nezuko",
+   "summary": "NUEVO en el top de TikTok (DE), puesto 2",
+   "url": "https://www.tiktok.com/search?q=nezuko",
+   "search_url": "https://www.tiktok.com/search?q=nezuko",
+   "coins": [
+    "AyHbBpAu1XiQwMFGja4S4UXwTKtfGphndiXa9CGGL2d7",
+    "GaLUq6mRXYpdptGAjU85Q8ca5RGVFGR9X7X5wfxBpump",
+    "C4Ndo6BeDqb9q9VDcL4b8jAtPHEYJ8HLjvhaG5Czpump"
+   ]
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "animeclips",
+   "summary": "NUEVO en el top de TikTok (DE), puesto 3",
+   "url": "https://www.tiktok.com/search?q=animeclips",
+   "search_url": "https://www.tiktok.com/search?q=animeclips",
+   "coins": []
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "attackontitan",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 3",
+   "url": "https://www.tiktok.com/search?q=attackontitan",
+   "search_url": "https://www.tiktok.com/search?q=attackontitan",
+   "coins": [
+    "6LYsLXrj4tdoqSsjsCZXdTNJrnDJs5dKpJW3Uh57pump",
+    "22FkXAR3Ywu6euarGS4LCSAk8H9rtAbQjos1GLdqpump",
+    "55xNTpxaqFs5aj8WXyDgJpJQDBz3JjkAwijLCY7P8SQ3"
+   ]
+  },
+  {
+   "ts": 1797519491305,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "8ApX55…vt6g (punch)",
+   "summary": "Coin nueva asociada al trend punch",
+   "ca": "8ApX55tiaXuYLLkj9bDGBBxH35eD6f7jdknCcnxZvt6g",
+   "url": "https://gmgn.ai/sol/token/8ApX55tiaXuYLLkj9bDGBBxH35eD6f7jdknCcnxZvt6g",
+   "dex_url": "https://dexscreener.com/solana/8ApX55tiaXuYLLkj9bDGBBxH35eD6f7jdknCcnxZvt6g",
+   "search_url": "https://www.tiktok.com/search?q=punch"
+  },
+  {
+   "ts": 1797495685334,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "7qAEAR…pump (punch)",
+   "summary": "Coin nueva asociada al trend punch",
+   "ca": "7qAEARSfDTYJvrspDcVpTK3eHH85hJUp3LugxLZQpump",
+   "url": "https://gmgn.ai/sol/token/7qAEARSfDTYJvrspDcVpTK3eHH85hJUp3LugxLZQpump",
+   "dex_url": "https://dexscreener.com/solana/7qAEARSfDTYJvrspDcVpTK3eHH85hJUp3LugxLZQpump",
+   "search_url": "https://www.tiktok.com/search?q=punch"
+  },
+  {
+   "ts": 1797494948338,
+   "kind": "coin",
+   "badge": "💎 DEX Paid",
+   "title": "DJrpBm…pump",
+   "summary": "DEX Paid detectado",
+   "ca": "DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
+   "url": "https://gmgn.ai/sol/token/DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
+   "dex_url": "https://dexscreener.com/solana/DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump"
+  },
+  {
+   "ts": 1797465011622,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "6S5m54…pump (huss)",
+   "summary": "Coin nueva asociada al trend huss",
+   "ca": "6S5m54YLfTuQhpyE2JW8R88uVD4QdpcqysruE8H8pump",
+   "url": "https://gmgn.ai/sol/token/6S5m54YLfTuQhpyE2JW8R88uVD4QdpcqysruE8H8pump",
+   "dex_url": "https://dexscreener.com/solana/6S5m54YLfTuQhpyE2JW8R88uVD4QdpcqysruE8H8pump",
+   "search_url": "https://www.tiktok.com/search?q=huss"
+  },
+  {
+   "ts": 1797465011622,
+   "kind": "coin",
+   "badge": "🪙 Coin de trend",
+   "title": "DjeWJo…pump (punch)",
+   "summary": "Coin nueva asociada al trend punch",
+   "ca": "DjeWJobHijWbJxV12pfFde3gz2LYEDvhxU4jW4Drpump",
+   "url": "https://gmgn.ai/sol/token/DjeWJobHijWbJxV12pfFde3gz2LYEDvhxU4jW4Drpump",
+   "dex_url": "https://dexscreener.com/solana/DjeWJobHijWbJxV12pfFde3gz2LYEDvhxU4jW4Drpump",
+   "search_url": "https://www.tiktok.com/search?q=punch"
+  },
+  {
+   "ts": 1797410841092,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "punch",
+   "summary": "NUEVO en el top de TikTok (US), puesto 3 · curva sube (+35 pts)",
+   "url": "https://www.tiktok.com/search?q=punch",
+   "search_url": "https://www.tiktok.com/search?q=punch",
+   "coins": [
+    "9LkFF48z7snNwphNZcre9rEHzh2Y2tXe9ouY31NQRrgQ",
+    "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
+   ]
+  },
+  {
+   "ts": 1797410841092,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "demonslayer",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 2",
+   "url": "https://www.tiktok.com/search?q=demonslayer",
+   "search_url": "https://www.tiktok.com/search?q=demonslayer",
+   "coins": [
+    "DdPmS5wgwGFaGXBvLoQ99rwHANSo9C9F2YR445ZHpump",
+    "DaEmULobDbB9V1tf83qSGA7DmLBmcSdQi74bwyA1bonk"
+   ]
+  },
+  {
+   "ts": 1797410841092,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "sasuke",
+   "summary": "NUEVO en el top de TikTok (ES), puesto 3",
+   "url": "https://www.tiktok.com/search?q=sasuke",
+   "search_url": "https://www.tiktok.com/search?q=sasuke",
+   "coins": [
+    "GGzM2joe5y3RFoDP7ZMugBEUgWJcZ8iJvWcTK6i4pump",
+    "59ydbe9pfaT1QUGG553NmdFtx3DXbSvt1pbLfNc3pump",
+    "FTMP3zbADAFFNQ9c9tvd4SdC1wx1qQtQFgSLLzbQpump"
+   ]
+  },
+  {
+   "ts": 1797410841092,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "fckafd",
+   "summary": "NUEVO en el top de TikTok (DE), puesto 2",
+   "url": "https://www.tiktok.com/search?q=fckafd",
+   "search_url": "https://www.tiktok.com/search?q=fckafd",
+   "coins": [
+    "G8iYoFLG8Nssyr7vEA2Viuir7UYETcVXqQiK8Qv6gg2b"
+   ]
+  },
+  {
+   "ts": 1797410841092,
+   "kind": "trend",
+   "badge": "🟡 Despegando",
+   "title": "25novembre",
+   "summary": "NUEVO en el top de TikTok (IT), puesto 2",
+   "url": "https://www.tiktok.com/search?q=25novembre",
+   "search_url": "https://www.tiktok.com/search?q=25novembre",
+   "coins": []
+  }
+ ]
+}

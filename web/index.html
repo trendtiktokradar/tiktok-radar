@@ -12,7 +12,10 @@
 <header>
   <div class="top">
     <h1>📡 TikTok Radar <span class="chain">Solana</span></h1>
-    <button id="reload" title="Recargar datos">↻</button>
+    <div class="top-actions">
+      <button id="copyDiag" class="diagbtn" type="button" title="Copiar diagnóstico técnico">Copiar diagnóstico</button>
+      <button id="reload" type="button" title="Recargar datos">↻</button>
+    </div>
   </div>
   <div id="meta" class="meta">Cargando…</div>
   <nav class="tabs">
@@ -20,6 +23,7 @@
     <button data-tab="top">🔥 Top<span class="hide-m"> volumen</span></button>
     <button data-tab="search">Buscador</button>
     <button data-tab="trends">Trends</button>
+    <button data-tab="alerts">Avisos</button>
     <button data-tab="learned">Aprendido</button>
     <button data-tab="sources">Fuentes</button>
   </nav>
@@ -86,11 +90,66 @@
 </section>
 
 <section id="tab-trends" hidden>
-  <p class="note"><b>Solo informativo:</b> coincidir con un hashtag NO basta para que una coin salga en el radar (hace falta link de TikTok, "tiktok/fyp/douyin" en nombre-ticker-descripción o la categoría TikTok de DexScreener). Hashtags en tendencia de <a href="https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en" target="_blank" rel="noopener">TikTok Creative Center</a> (sin login TikTok solo muestra el top 3 por país, así que cruzamos varios países). Pulsa “ver coins” para filtrar las coins que coinciden con ese trend.</p>
-  <div id="trends"></div>
-  <h3>Trends manuales</h3>
-  <p class="note">Palabras que añadimos a mano en <code>collector/config.json → manual_trends</code>: se buscan y salen como badge, pero la coin solo entra si además cumple la regla TikTok.</p>
-  <div id="manual"></div>
+  <div class="tr-live-box">
+    <div class="tr-live-head">
+      <h2>🔎 Analizar trend ahora</h2>
+      <span class="note">Texto libre (sin necesidad de #) · métricas + top vídeos + coins Solana en vivo</span>
+    </div>
+    <form id="trForm" class="controls tr-form" autocomplete="off">
+      <input id="trQ" type="search" placeholder="Ej: sponge cake doomsday, I'm From Favela…" maxlength="80" enterkeyhint="search">
+      <select id="trWin" aria-label="Ventana temporal">
+        <option value="yesterday">Últimas 24 h</option>
+        <option value="this-week">Últimos 7 días</option>
+        <option value="this-month">Últimos 30 días</option>
+      </select>
+      <button type="submit" id="trBtn" class="primary">Analizar</button>
+    </form>
+    <div id="trLiveResult"></div>
+  </div>
+
+  <div class="tr-radar-head">
+    <h2>📈 Trends detectados 24 h</h2>
+    <div id="trMeta" class="note">Cargando trends…</div>
+  </div>
+  <div class="controls tr-controls">
+    <div class="seg" id="trFilter">
+      <button type="button" data-f="all" class="active">Todos</button>
+      <button type="button" data-f="bombazo">🚀 Bombazo</button>
+      <button type="button" data-f="explotando">🔥 Explotando</button>
+      <button type="button" data-f="despegando">🟡 Despegando</button>
+    </div>
+    <select id="trSort" aria-label="Ordenar trends">
+      <option value="level">Orden: Nivel viral</option>
+      <option value="avg_views">Orden: Media de views</option>
+      <option value="avg_likes">Orden: Media de likes</option>
+      <option value="views_24h">Orden: Views 24 h</option>
+    </select>
+  </div>
+  <div id="trList" class="tr-list"></div>
+
+  <details class="cc-details">
+    <summary>Hashtags Creative Center y trends manuales (referencia)</summary>
+    <p class="note"><b>Solo informativo:</b> coincidir con un hashtag NO basta para que una coin salga en el radar (hace falta link de TikTok, "tiktok/fyp/douyin" en nombre-ticker-descripción o la categoría TikTok de DexScreener). Hashtags en tendencia de <a href="https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en" target="_blank" rel="noopener">TikTok Creative Center</a>. Pulsa “ver coins” para filtrar las coins que coinciden con ese trend.</p>
+    <div id="trends"></div>
+    <h3>Trends manuales</h3>
+    <p class="note">Palabras en <code>collector/config.json → manual_trends</code>.</p>
+    <div id="manual"></div>
+  </details>
+</section>
+
+<section id="tab-alerts" hidden>
+  <div class="tr-radar-head">
+    <h2>🔔 Avisos de Telegram</h2>
+    <div id="alMeta" class="note">Historial reciente de avisos de trends y coins.</div>
+  </div>
+  <div class="controls tr-controls">
+    <div class="seg" id="alFilter">
+      <button type="button" data-af="all" class="active">Todos</button>
+      <button type="button" data-af="trend">Trends</button>
+      <button type="button" data-af="coin">Coins</button>
+    </div>
+  </div>
+  <div id="alList" class="al-list"></div>
 </section>
 
 <section id="tab-learned" hidden>
@@ -105,6 +164,7 @@
 <div id="toast"></div>
 <script src="config.js"></script>
 <script src="app.js"></script>
+<script src="trends.js"></script>
 <script src="buscador.js"></script>
 </body>
 </html>

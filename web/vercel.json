@@ -7,7 +7,7 @@
   },
   "headers": [
     {
-      "source": "/data.json",
+      "source": "/(data|trends).json",
       "headers": [
         {
           "key": "Cache-Control",
@@ -28,6 +28,9 @@
   "functions": {
     "api/search.js": {
       "maxDuration": 60
+    },
+    "api/trend.js": {
+      "maxDuration": 30
     }
   }
 }

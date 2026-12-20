@@ -52,6 +52,7 @@ PY
     ;;
   push)
     cp "$ROOT/web/data.json" "$PUB/data.json"
+    [ -f "$ROOT/web/trends.json" ] && cp "$ROOT/web/trends.json" "$PUB/trends.json"
     cp "$ROOT/state/state.json" "$PUB/state.json"
     printf '# Rama de datos de TikTok Radar\nLa escribe el programa automáticamente. No editar a mano.\n' > "$PUB/README.md"
     # Vercel lee vercel.json de la propia rama (Root Directory = web): así NO despliega esta rama de datos

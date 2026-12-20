@@ -49,8 +49,9 @@ MONID_MIN_VEL_S = 20 * 60                   # mínimo entre muestras de Monid pa
 EMPTY_MONID = {
     "videos_24h": 0, "videos_6h": 0, "videos_50k": 0, "secondary_50k": 0,
     "views_24h": 0, "likes_24h": 0, "shares_24h": 0,
+    "avg_views": 0, "avg_likes": 0, "avg_shares": 0, "avg_like_ratio": 0.0,
     "top_views": 0, "top_likes": 0, "top_shares": 0, "top_like_ratio": 0.0,
-    "top_url": None, "empty": True,
+    "top_url": None, "top_by_views": [], "top_by_likes": [], "empty": True,
 }
 
 # ---- ruido ----
@@ -289,15 +290,54 @@ def _parse_iso_s(s):
     except Exception:
         return None
 
+def _vid_created_iso(v):
+    for k in ("postedAt", "createTimeISO", "created_at", "publishedAt"):
+        val = v.get(k)
+        if val:
+            return str(val)
+    for k in ("createTime", "create_time"):
+        val = v.get(k)
+        if val:
+            try:
+                num = float(val)
+                if num > 1e12:
+                    num = num / 1000.0
+                return datetime.fromtimestamp(num, tz=timezone.utc).isoformat().replace("+00:00", "Z")
+            except Exception:
+                pass
+    return None
+
+def _vid_summary(v):
+    views = int(v.get("views") or 0)
+    likes = int(v.get("likes") or 0)
+    shares = int(v.get("shares") or 0)
+    auth = v.get("author")
+    if isinstance(auth, dict):
+        author = auth.get("handle") or auth.get("displayName") or ""
+    else:
+        author = str(auth or v.get("username") or "")
+    desc = str(v.get("text") or v.get("desc") or v.get("description") or v.get("title") or "").strip().replace("\n", " ")[:160]
+    return {
+        "views": views,
+        "likes": likes,
+        "like_ratio": round(likes / views, 4) if views > 0 else 0.0,
+        "shares": shares,
+        "url": v.get("url") or "",
+        "desc": desc,
+        "author": author,
+        "created_iso": _vid_created_iso(v),
+    }
+
 def compute_monid_stats(vids, now_s=None):
     """Calcula métricas 24 h por vídeo a partir de la lista devuelta por Monid."""
     if not vids:
         return dict(EMPTY_MONID)
     now_s = time.time() if now_s is None else now_s
+    n = len(vids)
     views_24h = sum(int(v.get("views") or 0) for v in vids)
     likes_24h = sum(int(v.get("likes") or 0) for v in vids)
     shares_24h = sum(int(v.get("shares") or 0) for v in vids)
-    videos_6h = sum(1 for v in vids if (_parse_iso_s(v.get("postedAt")) or 0) >= now_s - 6 * 3600)
+    videos_6h = sum(1 for v in vids if (_parse_iso_s(_vid_created_iso(v)) or 0) >= now_s - 6 * 3600)
     videos_50k = sum(1 for v in vids if int(v.get("views") or 0) >= 50_000)
     top_v = max(vids, key=lambda v: int(v.get("views") or 0))
     top_views = int(top_v.get("views") or 0)
@@ -305,19 +345,31 @@ def compute_monid_stats(vids, now_s=None):
     top_shares = int(top_v.get("shares") or 0)
     top_like_ratio = round(top_likes / top_views, 4) if top_views > 0 else 0.0
     secondary_50k = max(0, videos_50k - (1 if top_views >= 50_000 else 0))
+    avg_views = round(views_24h / n) if n else 0
+    avg_likes = round(likes_24h / n) if n else 0
+    avg_shares = round(shares_24h / n) if n else 0
+    avg_like_ratio = round(likes_24h / views_24h, 4) if views_24h > 0 else 0.0
+    top_by_views = [_vid_summary(v) for v in sorted(vids, key=lambda x: int(x.get("views") or 0), reverse=True)[:5]]
+    top_by_likes = [_vid_summary(v) for v in sorted(vids, key=lambda x: int(x.get("likes") or 0), reverse=True)[:5]]
     return {
-        "videos_24h": len(vids),
+        "videos_24h": n,
         "videos_6h": videos_6h,
         "videos_50k": videos_50k,
         "secondary_50k": secondary_50k,
         "views_24h": views_24h,
         "likes_24h": likes_24h,
         "shares_24h": shares_24h,
+        "avg_views": avg_views,
+        "avg_likes": avg_likes,
+        "avg_shares": avg_shares,
+        "avg_like_ratio": avg_like_ratio,
         "top_views": top_views,
         "top_likes": top_likes,
         "top_shares": top_shares,
         "top_like_ratio": top_like_ratio,
         "top_url": top_v.get("url"),
+        "top_by_views": top_by_views,
+        "top_by_likes": top_by_likes,
     }
 
 def eval_viral_rules(mn):
@@ -910,13 +962,324 @@ def run_pass():
         f.write(json.dumps(summary, ensure_ascii=False) + "\n")
     LATEST_F.write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     HEART_F.write_text(str(int(time.time())))
+    try:
+        export_web_trends(st, summary, coins_by)
+    except Exception as _ex:
+        print(f"warn export_web_trends: {_ex}", file=sys.stderr)
     print(json.dumps({k: summary[k] for k in ("iso", "pass", "baseline", "dur_s", "terms", "new_terms", "candidates", "alerts_sent", "monid", "src_ok")}, ensure_ascii=False))
     return summary
+
+
+WEB_TRENDS_F = REPO / "web" / "trends.json"
+MANUAL_TRENDS_F = DATA / "manual_trends.json"
+WEB_DATA_F = REPO / "web" / "data.json"
+
+def _badge_for(v_label):
+    if not v_label:
+        return "⚪ En observación"
+    u = str(v_label).upper()
+    if "BOMBAZO" in u:
+        return "🚀 Bombazo rápido"
+    if "EXPLOTANDO" in u:
+        return "🔥 Explotando"
+    if "DESPEGANDO" in u:
+        return "🟡 Despegando"
+    return str(v_label)
+
+def _badge_rank(badge):
+    if "Bombazo" in badge:
+        return 3
+    if "Explotando" in badge:
+        return 2
+    if "Despegando" in badge:
+        return 1
+    return 0
+
+def _load_web_coins_index():
+    by_ca = {}
+    all_coins = []
+    if WEB_DATA_F.exists():
+        try:
+            d = json.loads(WEB_DATA_F.read_text())
+            for c in (d.get("coins") or []):
+                ca = c.get("ca")
+                if not ca:
+                    continue
+                m = c.get("metrics") or {}
+                item = {
+                    "ca": ca,
+                    "symbol": c.get("symbol") or "",
+                    "name": c.get("name") or "",
+                    "mc": m.get("mc"),
+                    "vol24": (m.get("vol") or {}).get("h24"),
+                    "gmgn": f"https://gmgn.ai/sol/token/{ca}",
+                    "dexscreener": f"https://dexscreener.com/solana/{ca}",
+                    "pumpfun": f"https://pump.fun/coin/{ca}",
+                }
+                by_ca[ca] = item
+                all_coins.append(item)
+        except Exception:
+            pass
+    return by_ca, all_coins
+
+def _build_telegram_alerts(by_ca, limit=50):
+    items = []
+    # 1) Alerts de trends v3
+    if ALERTS_F.exists():
+        try:
+            lines = ALERTS_F.read_text().splitlines()[-120:]
+            for ln in lines:
+                ln = ln.strip()
+                if not ln:
+                    continue
+                try:
+                    a = json.loads(ln)
+                except Exception:
+                    continue
+                t_ms = int(a.get("t") or 0)
+                atype = a.get("type") or "trend"
+                term = a.get("term") or a.get("gk") or ""
+                q_enc = urllib.parse.quote(monid_query_term(term)) if term else ""
+                search_url = f"https://www.tiktok.com/search?q={q_enc}" if q_enc else ""
+                if atype == "trend":
+                    mn = a.get("monid") or {}
+                    lvl = int(a.get("level") or 0)
+                    badge = _badge_for(a.get("viral_label") or ("🔥 EXPLOTANDO" if lvl >= 2 else "🟡 DESPEGANDO"))
+                    why = a.get("why") or []
+                    bonus = a.get("bonus") or []
+                    summary = " · ".join([x for x in (why + bonus) if x])
+                    if not summary and mn.get("views_24h"):
+                        summary = f"Suma 24h: {fmt_num(mn['views_24h'])} views (líder {fmt_num(mn.get('top_views', 0))})"
+                    items.append({
+                        "ts": t_ms,
+                        "kind": "trend",
+                        "badge": badge,
+                        "title": term,
+                        "summary": summary,
+                        "url": mn.get("top_url") or search_url,
+                        "search_url": search_url,
+                        "coins": (a.get("coins") or [])[:4],
+                    })
+                elif atype == "coin":
+                    ca = a.get("coin") or ""
+                    ci = by_ca.get(ca) or {}
+                    lbl = f"${ci['symbol']}" if ci.get("symbol") else (ca[:6] + "…" + ca[-4:] if len(ca) > 10 else ca)
+                    items.append({
+                        "ts": t_ms,
+                        "kind": "coin",
+                        "badge": "🪙 Coin de trend",
+                        "title": f"{lbl} ({term})",
+                        "summary": f"Coin nueva asociada al trend {term}",
+                        "ca": ca,
+                        "url": f"https://gmgn.ai/sol/token/{ca}" if ca else search_url,
+                        "dex_url": f"https://dexscreener.com/solana/{ca}" if ca else "",
+                        "search_url": search_url,
+                    })
+        except Exception:
+            pass
+    # 2) Alerts del collector / fastwatch (bonding / dex_paid)
+    if TG_STATE.exists():
+        try:
+            tg = json.loads(TG_STATE.read_text())
+            for entry in (tg.get("log") or [])[-80:]:
+                ca = entry.get("ca") or ""
+                if not ca:
+                    continue
+                t_ms = int(entry.get("at") or entry.get("event") or 0)
+                k = entry.get("kind") or "coin"
+                ci = by_ca.get(ca) or {}
+                sym = ci.get("symbol") or ""
+                nm = ci.get("name") or ""
+                title = (f"${sym} · {nm}".strip(" ·") if sym else nm) or (ca[:6] + "…" + ca[-4:])
+                mc_str = f" · MC ${fmt_num(ci['mc'])}" if ci.get("mc") else ""
+                badge = "🎓 Bonding" if k == "bonding" else ("💎 DEX Paid" if k == "dex_paid" else f"🪙 {k}")
+                summary = ("Graduada (bonding completado)" if k == "bonding" else "DEX Paid detectado") + mc_str
+                items.append({
+                    "ts": t_ms,
+                    "kind": "coin",
+                    "badge": badge,
+                    "title": title,
+                    "summary": summary,
+                    "ca": ca,
+                    "url": f"https://gmgn.ai/sol/token/{ca}",
+                    "dex_url": f"https://dexscreener.com/solana/{ca}",
+                })
+        except Exception:
+            pass
+    items.sort(key=lambda x: -(x.get("ts") or 0))
+    return items[:limit]
+
+def export_web_trends(st, summary=None, coins_by=None):
+    """Exporta web/trends.json atómicamente con todos los trends enriquecidos y avisos de Telegram."""
+    by_ca, all_coins = _load_web_coins_index()
+    coins_by = coins_by or {}
+    terms = st.get("terms") or {}
+    trends_out = []
+    seen_gk = set()
+
+    def _coin_list(gk, term_str, p):
+        res_c = []
+        seen_ca = set()
+        for c in (coins_by.get(gk) or []):
+            ca = c.get("ca")
+            if ca and ca not in seen_ca:
+                seen_ca.add(ca)
+                res_c.append({
+                    "ca": ca,
+                    "symbol": c.get("symbol") or "",
+                    "name": c.get("name") or "",
+                    "mc": c.get("mc"),
+                    "vol24": c.get("vol24"),
+                    "gmgn": f"https://gmgn.ai/sol/token/{ca}",
+                    "dexscreener": f"https://dexscreener.com/solana/{ca}",
+                    "pumpfun": f"https://pump.fun/coin/{ca}",
+                })
+        for ca in (p.get("coins_alerted") or []):
+            if ca and ca not in seen_ca:
+                seen_ca.add(ca)
+                ci = by_ca.get(ca) or {"ca": ca, "symbol": "", "name": "", "mc": None, "vol24": None,
+                                       "gmgn": f"https://gmgn.ai/sol/token/{ca}",
+                                       "dexscreener": f"https://dexscreener.com/solana/{ca}",
+                                       "pumpfun": f"https://pump.fun/coin/{ca}"}
+                res_c.append(ci)
+        if not res_c and term_str:
+            tn = S.norm(term_str)
+            if len(tn) >= 4:
+                for ci in all_coins:
+                    if tn in S.norm(ci["symbol"]) or tn in S.norm(ci["name"]):
+                        if ci["ca"] not in seen_ca:
+                            seen_ca.add(ci["ca"])
+                            res_c.append(ci)
+                            if len(res_c) >= 3:
+                                break
+        return res_c[:4]
+
+    def _trend_entry(gk, p, extra_src=None):
+        mn = p.get("monid") or {}
+        if not mn or mn.get("empty"):
+            return None
+        term = p.get("term") or gk
+        v_level, v_label, v_reason = eval_viral_rules(mn)
+        badge = _badge_for(v_label)
+        vids_n = int(mn.get("videos_24h") or 0)
+        views_24h = int(mn.get("views_24h") or 0)
+        likes_24h = int(mn.get("likes_24h") or 0)
+        shares_24h = int(mn.get("shares_24h") or 0)
+        avg_views = int(mn.get("avg_views") if mn.get("avg_views") is not None else (round(views_24h / vids_n) if vids_n else 0))
+        avg_likes = int(mn.get("avg_likes") if mn.get("avg_likes") is not None else (round(likes_24h / vids_n) if vids_n else 0))
+        avg_shares = int(mn.get("avg_shares") if mn.get("avg_shares") is not None else (round(shares_24h / vids_n) if vids_n else 0))
+        avg_like_ratio = float(mn.get("avg_like_ratio") if mn.get("avg_like_ratio") is not None else (round(likes_24h / views_24h, 4) if views_24h > 0 else 0.0))
+        top_by_views = mn.get("top_by_views") or []
+        top_by_likes = mn.get("top_by_likes") or []
+        if not top_by_views and mn.get("top_url"):
+            fallback_v = {
+                "views": int(mn.get("top_views") or 0),
+                "likes": int(mn.get("top_likes") or 0),
+                "like_ratio": float(mn.get("top_like_ratio") or 0.0),
+                "shares": int(mn.get("top_shares") or 0),
+                "url": mn.get("top_url") or "",
+                "desc": "",
+                "author": "",
+                "created_iso": None,
+            }
+            top_by_views = [fallback_v]
+            top_by_likes = [fallback_v]
+        srcs = list(dict.fromkeys((p.get("src") or []) + ([extra_src] if extra_src else [])))
+        q_enc = urllib.parse.quote(monid_query_term(term))
+        return {
+            "term": term,
+            "level": v_level,
+            "badge": badge,
+            "reason": v_reason or "",
+            "sources": srcs,
+            "countries": p.get("countries") or [],
+            "videos_24h": vids_n,
+            "videos_50k": int(mn.get("videos_50k") or 0),
+            "views_24h": views_24h,
+            "likes_24h": likes_24h,
+            "shares_24h": shares_24h,
+            "avg_views": avg_views,
+            "avg_likes": avg_likes,
+            "avg_shares": avg_shares,
+            "avg_like_ratio": avg_like_ratio,
+            "top_views": int(mn.get("top_views") or 0),
+            "top_likes": int(mn.get("top_likes") or 0),
+            "top_shares": int(mn.get("top_shares") or 0),
+            "top_like_ratio": float(mn.get("top_like_ratio") or 0.0),
+            "top_url": mn.get("top_url") or "",
+            "search_url": f"https://www.tiktok.com/search?q={q_enc}",
+            "monid_updated_ms": mn.get("t") or p.get("last_seen_ms") or 0,
+            "top_by_views": top_by_views[:5],
+            "top_by_likes": top_by_likes[:5],
+            "coins": _coin_list(gk, term, p),
+        }
+
+    for gk, p in terms.items():
+        ent = _trend_entry(gk, p)
+        if ent:
+            seen_gk.add(gk)
+            trends_out.append(ent)
+
+    # Trends manuales guardados (si existe data/manual_trends.json)
+    if MANUAL_TRENDS_F.exists():
+        try:
+            manual_list = json.loads(MANUAL_TRENDS_F.read_text())
+            if isinstance(manual_list, dict):
+                manual_list = list(manual_list.values())
+            for item in (manual_list or []):
+                if not isinstance(item, dict):
+                    continue
+                mterm = item.get("term") or ""
+                mgk = S.norm(mterm)
+                if not mterm or mgk in seen_gk:
+                    continue
+                if "monid" in item:
+                    ent = _trend_entry(mgk, item, extra_src="manual")
+                else:
+                    # ya viene en formato exportado
+                    ent = dict(item)
+                    ent.setdefault("sources", ["manual"])
+                    if "manual" not in ent["sources"]:
+                        ent["sources"].append("manual")
+                if ent:
+                    seen_gk.add(mgk)
+                    trends_out.append(ent)
+        except Exception:
+            pass
+
+    trends_out.sort(key=lambda x: (-int(x.get("level") or 0), -_badge_rank(x.get("badge") or ""), -int(x.get("views_24h") or 0), -int(x.get("top_views") or 0)))
+
+    if summary is None and LATEST_F.exists():
+        try:
+            summary = json.loads(LATEST_F.read_text())
+        except Exception:
+            summary = {}
+    summary = summary or {}
+    mq_info = summary.get("monid") or {}
+    mq_st = monid_quota(st)
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    payload = {
+        "updated_at": now_iso,
+        "updated_ms": int(summary.get("t") or now_ms()),
+        "pass_num": int(summary.get("pass") or st.get("passes") or 0),
+        "monid_day_calls": int(mq_info.get("day_calls") if mq_info.get("day_calls") is not None else mq_st.get("day_calls", 0)),
+        "monid_max_day": MONID_MAX_DAY,
+        "errors": summary.get("errors") or [],
+        "trends": trends_out[:100],
+        "telegram_alerts": _build_telegram_alerts(by_ca, limit=50),
+    }
+    tmp = WEB_TRENDS_F.parent / ".trends.json.tmp"
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+    os.replace(tmp, WEB_TRENDS_F)
+    return payload
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "pass"
     if cmd == "pass":
         run_pass()
+    elif cmd == "export":
+        p = export_web_trends(load_state())
+        print(json.dumps({"trends": len(p["trends"]), "telegram_alerts": len(p["telegram_alerts"]), "updated_at": p["updated_at"]}))
     elif cmd == "status":
         print(LATEST_F.read_text() if LATEST_F.exists() else "sin pasadas")
     elif cmd == "tgtest":

@@ -421,7 +421,7 @@
     const fp = $("#forgetPin"); if (fp) fp.onclick = () => { localStorage.removeItem(LS_PIN); toast("PIN olvidado: se pedirá la próxima vez"); };
   }
 
-  function render() { renderMeta(); renderCoins(); renderTrends(); renderSources(); renderLearned(); }
+  function render() { window.TTR_DATA_DIAG = { generated_at: DATA && (DATA.generated_at || DATA.generated_ms), coins: (DATA && DATA.coins) ? DATA.coins.length : 0 }; renderMeta(); renderCoins(); renderTrends(); renderSources(); renderLearned(); }
 
   // ---------- eventos
   document.addEventListener("click", async (e) => {
@@ -462,12 +462,12 @@
   });
   function switchTab(t) {
     document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === t));
-    ["coins", "top", "search", "trends", "learned", "sources"].forEach((x) => ($("#tab-" + x).hidden = x !== t));
+    ["coins", "top", "search", "trends", "alerts", "learned", "sources"].forEach((x) => { const el = $("#tab-" + x); if (el) el.hidden = x !== t; });
   }
   ["#q", "#sort", "#mcmin", "#mcmax", "#agemax", "#liqmin", "#hideInactive", "#groupClones", "#onlyNew", "#onlyPaid", "#onlyDevHot", "#showHidden"].forEach((s) =>
     $(s).addEventListener("input", () => { saveFilters(); DATA && renderCoins(); }));
   $("#resetF").onclick = () => { ["#mcmin", "#mcmax", "#agemax", "#liqmin"].forEach((s) => ($(s).value = "")); saveFilters(); renderCoins(); };
-  $("#reload").onclick = () => { load(); toast("Recargando…"); };
+  $("#reload").onclick = () => { load(); if (window.TTR_RELOAD_TRENDS) window.TTR_RELOAD_TRENDS(); toast("Recargando…"); };
 
   restoreFilters();
   load();
